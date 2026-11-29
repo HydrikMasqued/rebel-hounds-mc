@@ -137,6 +137,19 @@ if ($ext === 'html' || $ext === 'htm') {
         },
         $html);
     header('Content-Type: text/html; charset=utf-8');
+    // slim back-link bar so opened archives are not a dead end
+    $bar = '<div style="position:sticky;top:0;z-index:99;background:#141013;'
+         . 'border-bottom:2px solid #D62D37;padding:11px 18px;'
+         . "font-family:'Segoe UI',Arial,sans-serif\">"
+         . '<a href="/portal-owner.html" style="color:#ef8a91;'
+         . 'text-decoration:none;font-size:13px;letter-spacing:.6px">'
+         . '&larr; BACK TO CHAT ARCHIVES</a></div>';
+    if (preg_match('/<body[^>]*>/i', $html, $m, PREG_OFFSET_CAPTURE)) {
+        $pos = $m[0][1] + strlen($m[0][0]);
+        $html = substr($html, 0, $pos) . $bar . substr($html, $pos);
+    } else {
+        $html = $bar . $html;
+    }
     echo $html;
     exit;
 }
