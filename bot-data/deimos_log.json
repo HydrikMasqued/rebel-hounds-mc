@@ -1,14 +1,4 @@
 [
-  "2026-11-27 04:29:14,092 - utils.database - INFO - Initializing database tables",
-  "2026-11-27 04:29:14,096 - utils.jobs - INFO - job 1795753754-9cf2 started: maintenance nightly backup + export retention",
-  "2026-11-27 04:29:14,160 - utils.backup - INFO - backup written: gatekeeper-2026-11-27-nightly.zip (466.0 KB, 11 database(s))",
-  "2026-11-27 04:29:14,186 - utils.database - INFO - Database tables initialized successfully",
-  "2026-11-27 04:29:14,187 - __main__ - INFO - Database initialized for guild: 𝐑𝐞𝐛𝐞𝐥 𝐇𝐨𝐮𝐧𝐝𝐬 𝐌𝐨𝐭𝐨𝐫𝐜𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 (ID: 889005510286786601)",
-  "2026-11-27 04:29:14,187 - utils.database - INFO - Initializing database tables",
-  "2026-11-27 04:29:14,192 - utils.database - INFO - Database tables initialized successfully",
-  "2026-11-27 04:29:14,192 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
-  "2026-11-27 04:29:14,192 - utils.database - INFO - Initializing database tables",
-  "2026-11-27 04:29:14,197 - utils.database - INFO - Database tables initialized successfully",
   "2026-11-27 04:29:14,197 - __main__ - INFO - Database initialized for guild: RHMC Branches (ID: 1564805719717318787)",
   "2026-11-27 04:29:14,197 - utils.database - INFO - Initializing database tables",
   "2026-11-27 04:29:14,205 - utils.database - INFO - Database tables initialized successfully",
@@ -198,5 +188,15 @@
   "2026-11-29 15:32:53,669 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:15:32:53 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-11-29 15:32:53,794 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:15:32:53 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-11-29 15:32:53,811 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:15:32:53 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
-  "2026-11-29 16:06:25,437 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 221688c043d541e047a6da845da25a27."
+  "2026-11-29 16:06:25,437 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 221688c043d541e047a6da845da25a27.",
+  "2026-11-29 16:35:49,793 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:16:35:49 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 16:35:49,923 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:16:35:49 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 16:35:49,954 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:16:35:49 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 16:40:46,223 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 221688c043d541e047a6da845da25a27.",
+  "2026-11-29 17:36:18,319 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:17:36:18 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 17:36:19,733 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:17:36:19 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 17:36:19,919 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:17:36:19 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 18:38:14,767 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:18:38:14 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 18:38:14,918 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:18:38:14 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-11-29 18:38:14,948 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:18:38:14 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\""
 ]
