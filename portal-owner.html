@@ -134,6 +134,7 @@
         <button class="owner-tab" data-tab="logs">Logs</button>
         <button class="owner-tab" data-tab="analytics">Analytics</button>
         <button class="owner-tab" data-tab="archived">Archived</button>
+        <button class="owner-tab" data-tab="chatarchives">Chat Archives</button>
       </div>
 
       <!-- Overview Tab -->
@@ -283,6 +284,14 @@
         <div class="portal-section">
           <h3 class="portal-section-title" style="display:flex;align-items:center;gap:0.5rem;">ARCHIVED PROSPECTS <button class="refresh-btn" id="refreshArchived">Refresh</button></h3>
           <div id="archivedContent" style="overflow-x:auto;">Loading archived prospects...</div>
+        </div>
+      </div>
+
+      <!-- Chat Archives Tab -->
+      <div class="owner-tab-panel" id="tab-chatarchives">
+        <div class="portal-section">
+          <h3 class="portal-section-title" style="display:flex;align-items:center;gap:0.5rem;">CHAT ARCHIVES <button class="refresh-btn" id="refreshChatArchives">Refresh</button></h3>
+          <div id="chatArchivesContent" style="overflow-x:auto;">Loading chat archives...</div>
         </div>
       </div>
 
@@ -992,6 +1001,57 @@
 
       document.getElementById('refreshArchived').addEventListener('click', function() {
         loadArchived();
+      });
+
+      function loadChatArchives() {
+        var el = document.getElementById('chatArchivesContent');
+        el.innerHTML = 'Loading...';
+        function rhEnc(s) {
+          return btoa(unescape(encodeURIComponent(s)))
+            .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+        }
+        fetch('archive-view.php?action=list&t=' + Date.now()).then(function(r) { return r.json(); }).then(function(d) {
+          var items = (d && d.exports) ? d.exports : (Array.isArray(d) ? d : []);
+          if (!items.length) {
+            el.innerHTML = '<div style="padding:1rem;color:var(--muted);">No chat archives yet. Run /chat-export on Discord and they appear here.</div>';
+            return;
+          }
+          var html = '<table class="log-table"><thead><tr><th>Export</th><th>Date</th><th>Messages</th><th>Media</th><th></th></tr></thead><tbody>';
+          items.forEach(function(x) {
+            html += '<tr>';
+            html += '<td>' + esc(x.title || x.name || '') + '</td>';
+            html += '<td>' + esc(fmt(x.date || x.created)) + '</td>';
+            html += '<td>' + esc(x.messages || 0) + '</td>';
+            html += '<td>' + esc(x.media || 0) + '</td>';
+            html += '<td><a href="archive-view.php?f=' + rhEnc(x.name + '/index.html') + '">Open</a>';
+            if (x.zip) {
+              html += ' &middot; <a href="archive-view.php?f=' + rhEnc(x.zip) + '">Zip</a>';
+            }
+            html += '</td></tr>';
+          });
+          html += '</tbody></table>';
+          el.innerHTML = html;
+        }).catch(function() {
+          el.innerHTML = '<div style="padding:1rem;color:var(--muted);">Unable to load chat archives.</div>';
+        });
+      }
+
+      document.getElementById('refreshChatArchives').addEventListener('click', function() {
+        loadChatArchives();
+      });
+
+      var chatArchivesLoaded = false;
+      var chatArchivesTab = document.querySelector('.owner-tab[data-tab="chatarchives"]');
+      if (chatArchivesTab) {
+        chatArchivesTab.addEventListener('click', function() {
+          if (!chatArchivesLoaded) { chatArchivesLoaded = true; loadChatArchives(); }
+        });
+      }
+      window.addEventListener('patchAuthChange', function(e) {
+        if (e.detail && e.detail.authed && !chatArchivesLoaded) {
+          chatArchivesLoaded = true;
+          loadChatArchives();
+        }
       });
 
       window.addEventListener('patchAuthChange', function(e) {

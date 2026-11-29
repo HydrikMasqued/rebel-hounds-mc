@@ -1,0 +1,145 @@
+<?php
+/**
+ * Rebel Hounds MC - Chat archives (Owner only).
+ *
+ *   archive-view.php?action=list          JSON index of every export
+ *   archive-view.php?f=<export>/<file>    one file from an export
+ *   archive-view.php/<export>/<file>      same, path form (used by <base>)
+ *
+ * Every archive file is served through this script so nothing under
+ * exports/ is fetchable without an owner session. HTML pages get a
+ * <base> tag injected so their media keeps loading through this script.
+ */
+
+require_once __DIR__ . '/auth-require.php';
+requireRole('owner');
+
+// exports live OUTSIDE the web root (private/exports) - nothing is
+// fetchable directly; everything goes through this gate
+$base = dirname(__DIR__) . '/private/exports';
+if (!is_dir($base)) {
+    @mkdir($base, 0755, true);
+}
+$base = realpath($base);
+if ($base === false) {
+    http_response_code(500);
+    echo 'exports dir unavailable';
+    exit;
+}
+
+header('Cache-Control: private, no-store');
+
+function mimeFor($path) {
+    $ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+    $map = [
+        'html' => 'text/html; charset=utf-8',
+        'htm'  => 'text/html; charset=utf-8',
+        'css'  => 'text/css',
+        'js'   => 'application/javascript',
+        'json' => 'application/json',
+        'png'  => 'image/png',
+        'jpg'  => 'image/jpeg',
+        'jpeg' => 'image/jpeg',
+        'gif'  => 'image/gif',
+        'webp' => 'image/webp',
+        'svg'  => 'image/svg+xml',
+        'mp4'  => 'video/mp4',
+        'webm' => 'video/webm',
+        'mp3'  => 'audio/mpeg',
+        'txt'  => 'text/plain',
+        'zip'  => 'application/zip',
+    ];
+    return isset($map[$ext]) ? $map[$ext] : 'application/octet-stream';
+}
+
+$action = isset($_GET['action']) ? $_GET['action'] : '';
+
+if ($action === 'list') {
+    header('Content-Type: application/json; charset=utf-8');
+    $index = $base . '/index.json';
+    if (is_file($index)) {
+        echo file_get_contents($index);
+    } else {
+        echo json_encode(['exports' => []]);
+    }
+    exit;
+}
+
+/* ---- resolve the requested file: ?f= first, then PATH_INFO ----
+   f may be base64url-encoded (preferred: some hosts block URLs that
+   contain file extensions) or a plain path. */
+$f = isset($_GET['f']) ? rawurldecode($_GET['f']) : '';
+if ($f === '' && isset($_SERVER['PATH_INFO'])) {
+    $f = rawurldecode($_SERVER['PATH_INFO']);
+}
+$f = str_replace('\\', '/', $f);
+$f = ltrim($f, '/');
+if ($f !== '' && preg_match('#^[A-Za-z0-9_-]+$#', $f)) {
+    $pad = strlen($f) % 4;
+    if ($pad) {
+        $f .= str_repeat('=', 4 - $pad);
+    }
+    $dec = base64_decode(strtr($f, '-_', '+/'), true);
+    if ($dec !== false && $dec !== '') {
+        $f = str_replace('\\', '/', $dec);
+    }
+}
+
+if ($f === '' || strpos($f, '..') !== false
+        || preg_match('#^[a-zA-Z]:#', $f)) {
+    http_response_code(400);
+    echo 'bad path';
+    exit;
+}
+
+$path = realpath($base . DIRECTORY_SEPARATOR . $f);
+if ($path === false || strpos($path, $base) !== 0 || !is_file($path)) {
+    http_response_code(404);
+    echo 'not found';
+    exit;
+}
+
+$ext = strtolower(pathinfo($path, PATHINFO_EXTENSION));
+if ($ext === 'html' || $ext === 'htm') {
+    // rewrite every relative link to keep loading through this gate -
+    // encoded so no file extensions appear in any URL (hosts with strict
+    // WAFs reject them)
+    $dir = dirname($f);
+    if ($dir === '.' || $dir === '') {
+        $dir = '';
+    }
+    $html = file_get_contents($path);
+    $html = preg_replace_callback(
+        '/(src|href)\s*=\s*["\']([^"\']+)["\']/i',
+        function ($m) use ($dir) {
+            $u = $m[2];
+            if ($u === '' ||
+                    preg_match('#^(https?:|mailto:|data:|javascript:|#)#i',
+                               $u)) {
+                return $m[0];
+            }
+            $rel = str_replace('\\', '/', urldecode($u));
+            $path = ($dir === '' ? '' : $dir . '/') . $rel;
+            $parts = [];
+            foreach (explode('/', $path) as $seg) {
+                if ($seg === '' || $seg === '.') {
+                    continue;
+                }
+                if ($seg === '..') {
+                    array_pop($parts);
+                    continue;
+                }
+                $parts[] = $seg;
+            }
+            $enc = rtrim(strtr(base64_encode(implode('/', $parts)),
+                               '+/', '-_'), '=');
+            return $m[1] . '="archive-view.php?f=' . $enc . '"';
+        },
+        $html);
+    header('Content-Type: text/html; charset=utf-8');
+    echo $html;
+    exit;
+}
+
+header('Content-Type: ' . mimeFor($path));
+readfile($path);
