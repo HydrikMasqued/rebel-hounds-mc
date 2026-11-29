@@ -26,6 +26,21 @@ function fail($code, $msg) {
     exit;
 }
 
+function wipe_dir($dir) {
+    foreach (scandir($dir) as $it) {
+        if ($it === '.' || $it === '..') {
+            continue;
+        }
+        $p = $dir . '/' . $it;
+        if (is_dir($p)) {
+            wipe_dir($p);
+            @rmdir($p);
+        } else {
+            @unlink($p);
+        }
+    }
+}
+
 try {
     if ($_SERVER['REQUEST_METHOD'] === 'GET' &&
             (isset($_GET['ping']) || isset($_GET['action']))) {
@@ -64,6 +79,36 @@ try {
     if (!is_dir($target)) {
         @mkdir($target, 0755, true);
     }
+    // fresh=1 replaces a previous bundle of the same name
+    if ((isset($_POST['fresh']) ? $_POST['fresh'] : '') === '1') {
+        wipe_dir($target);
+    }
+
+    $count = 0;
+    $mode = isset($_POST['mode']) ? (string)$_POST['mode'] : 'zip';
+    if ($mode === 'file') {
+        // one chunk of a big file, appended in order (offset must match
+        // the current size on disk)
+        $path = isset($_POST['path']) ? (string)$_POST['path'] : '';
+        $offset = (int)(isset($_POST['offset']) ? $_POST['offset'] : -1);
+        if ($path === '' || strpos($path, '..') !== false
+                || !preg_match('#^[A-Za-z0-9._ \-/]+$#', $path)
+                || substr($path, -1) === '/') {
+            fail(400, 'bad path');
+        }
+        $dest = $target . '/' . $path;
+        $cur = is_file($dest) ? (int)filesize($dest) : 0;
+        if ($offset !== $cur) {
+            fail(400, 'bad offset');
+        }
+        $data = file_get_contents($_FILES['file']['tmp_name']);
+        if ($data === false) {
+            fail(400, 'no data');
+        }
+        @mkdir(dirname($dest), 0755, true);
+        file_put_contents($dest, $data, FILE_APPEND);
+        $count = 1;
+    } else {
 
     $zip = new ZipArchive();
     if ($zip->open($_FILES['file']['tmp_name']) !== true) {
@@ -92,6 +137,8 @@ try {
         }
     }
     $zip->close();
+
+    }
 
     // keep the Owner page's index current
     $index = [];

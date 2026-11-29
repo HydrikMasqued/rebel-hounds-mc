@@ -94,6 +94,37 @@ if ($f === '' || strpos($f, '..') !== false
 
 $path = realpath($base . DIRECTORY_SEPARATOR . $f);
 if ($path === false || strpos($path, $base) !== 0 || !is_file($path)) {
+    // <name>.zip with no stored zip: build it from the folder so the
+    // Zip link always works (bundles arrive in several parts)
+    if (preg_match('#^([A-Za-z0-9][A-Za-z0-9._-]{0,90})\.zip$#', $f, $m)) {
+        $dir = $base . DIRECTORY_SEPARATOR . $m[1];
+        if (is_dir($dir)) {
+            $tmp = tempnam(sys_get_temp_dir(), 'zip');
+            $z = new ZipArchive();
+            if ($z->open($tmp, ZipArchive::OVERWRITE) === true) {
+                $it = new RecursiveIteratorIterator(
+                    new RecursiveDirectoryIterator(
+                        $dir, FilesystemIterator::SKIP_DOTS),
+                    RecursiveIteratorIterator::LEAVES_ONLY);
+                foreach ($it as $file) {
+                    if (!$file->isFile()) {
+                        continue;
+                    }
+                    $rel = substr($file->getPathname(), strlen($dir) + 1);
+                    $z->addFile($file->getPathname(),
+                                str_replace('\\', '/', $rel));
+                }
+                $z->close();
+                header('Content-Type: application/zip');
+                header('Content-Disposition: attachment; filename="'
+                       . $m[1] . '.zip"');
+                readfile($tmp);
+                @unlink($tmp);
+                exit;
+            }
+            @unlink($tmp);
+        }
+    }
     http_response_code(404);
     echo 'not found';
     exit;
