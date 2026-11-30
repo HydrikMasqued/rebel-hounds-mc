@@ -1,5 +1,4 @@
 [
-  "2026-11-30 04:27:10,241 - utils.church_database - INFO - Church database connection closed",
   "2026-11-30 04:27:10,245 - utils.loa_database - INFO - LOA database connection closed",
   "2026-11-30 04:27:10,247 - utils.playtime_database - INFO - Playtime database connection closed",
   "2026-11-30 04:27:10,254 - __main__ - INFO - Bot shutdown complete",
@@ -198,5 +197,6 @@
   "2026-11-30 09:32:21,514 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 09:37:21,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 09:42:21,574 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-11-30 09:47:21,724 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-11-30 09:47:21,724 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 09:52:21,664 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
