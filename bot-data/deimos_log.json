@@ -1,6 +1,4 @@
 [
-  "2026-11-29 20:09:18,531 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
-  "2026-11-29 20:09:19,741 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-11-29 20:40:48,635 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:20:40:48 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-11-29 20:40:48,933 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:20:40:48 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-11-29 20:40:48,943 - aiohttp.access - INFO - 127.0.0.1 [29/Nov/2026:20:40:48 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://promise-montana-essex-purposes.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
@@ -198,5 +196,7 @@
   "2026-11-30 05:39:11,359 - aiohttp.access - INFO - 127.0.0.1 [30/Nov/2026:05:39:11 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
   "2026-11-30 05:42:21,456 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 05:47:21,547 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-11-30 05:52:21,464 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-11-30 05:52:21,464 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 05:55:31,664 - aiohttp.access - INFO - 127.0.0.1 [30/Nov/2026:05:55:31 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-11-30 05:57:21,405 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
