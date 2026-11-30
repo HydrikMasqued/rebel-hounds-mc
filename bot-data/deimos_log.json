@@ -1,5 +1,4 @@
 [
-  "2026-11-29 21:51:50,342 - utils.loa_notifications - INFO - Updated membership status for Barry Wolfram (ID: 1158839908966871050) - LOA: True",
   "2026-11-29 21:51:50,342 - utils.loa_notifications - WARNING - LOA notification channel 1336076859166691449 not found in guild 889005510286786601",
   "2026-11-29 21:51:50,887 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-11-29 21:53:15,585 - cogs.website_sync - INFO - [website_sync] sync dispatched (db-change)",
@@ -198,5 +197,6 @@
   "2026-11-30 06:12:21,417 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 06:17:21,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 06:22:21,532 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-11-30 06:27:21,638 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-11-30 06:27:21,638 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 06:32:21,400 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
