@@ -1,6 +1,4 @@
 [
-  "2026-11-30 04:37:16,875 - __main__ - INFO - Successfully loaded cogs.chat_archive",
-  "2026-11-30 04:37:16,888 - cogs.web_dashboard - INFO - Dashboard web server listening on port 5028",
   "2026-11-30 04:37:16,891 - utils.tunnel - INFO - cloudflared tunnel starting",
   "2026-11-30 04:37:16,891 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
   "2026-11-30 04:37:16,902 - utils.checkin_database - INFO - Checkin database initialized",
@@ -198,5 +196,7 @@
   "2026-11-30 16:33:28,485 - aiohttp.access - INFO - 127.0.0.1 [30/Nov/2026:16:33:28 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"RecordedFuture Global Inventory Crawler\"",
   "2026-11-30 16:36:14,168 - aiohttp.access - INFO - 127.0.0.1 [30/Nov/2026:16:36:14 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-11-30 16:37:21,554 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-11-30 16:42:21,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-11-30 16:42:21,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 16:47:21,501 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 16:47:32,108 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 2fbf4f4b1bb9a720e74524f7e605f2aa."
 ]
