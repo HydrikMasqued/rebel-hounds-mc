@@ -1,5 +1,4 @@
 [
-  "2026-11-30 04:37:15,870 - discord.client - WARNING - davey is not installed, voice will NOT be supported",
   "2026-11-30 04:37:15,870 - utils.database - INFO - Database manager initialized with path: data/thanatos.db",
   "2026-11-30 04:37:15,870 - __main__ - INFO - Database manager initialized",
   "2026-11-30 04:37:15,871 - __main__ - INFO - Time parser initialized",
@@ -198,5 +197,6 @@
   "2026-11-30 09:52:21,664 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 09:57:21,527 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 10:02:21,579 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-11-30 10:07:21,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-11-30 10:07:21,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-11-30 10:12:21,667 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
