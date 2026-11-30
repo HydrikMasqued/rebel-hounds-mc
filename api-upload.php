@@ -19,6 +19,10 @@ ini_set('display_errors', '0');
 
 $SECRET = 'RHX7-upload-9f3c2b8e41d6';   // shared with the bot's config
 
+// big bundles unpack slowly - this endpoint has no execution cap
+set_time_limit(0);
+@ini_set('memory_limit', '512M');
+
 function fail($code, $msg) {
     http_response_code($code);
     header('Content-Type: application/json');
