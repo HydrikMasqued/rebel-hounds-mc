@@ -1,5 +1,4 @@
 [
-  "2026-11-30 20:47:21,829 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 20:52:21,651 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 20:57:21,557 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-11-30 21:02:21,637 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-01 00:26:52,206 - cogs.command_menu - INFO - Command menu panel refreshed",
   "2026-12-01 00:26:53,054 - cogs.action_panel - INFO - Action panel (reports) refreshed",
   "2026-12-01 00:26:54,173 - cogs.action_panel - INFO - Action panel (tasks) refreshed",
-  "2026-12-01 00:26:55,338 - cogs.action_panel - INFO - Action panel (setup) refreshed"
+  "2026-12-01 00:26:55,338 - cogs.action_panel - INFO - Action panel (setup) refreshed",
+  "2026-12-01 00:31:47,367 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
