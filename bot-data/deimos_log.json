@@ -1,6 +1,4 @@
 [
-  "2026-12-01 01:14:05,675 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/manage?guild=889005510286786601&kind=loa HTTP/1.1\" 200 575 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:14:05,678 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/manage?guild=889005510286786601&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:14:05,698 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/archives HTTP/1.1\" 200 6987 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:17:30,327 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 01:21:52,842 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:52 +0000] \"GET /api/guild-data?guild=1396144378271109221 HTTP/1.1\" 200 1860 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +196,7 @@
   "2026-12-01 08:41:00,047 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:41:00 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-12-01 08:42:30,601 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 08:44:49,327 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:44:49 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
-  "2026-12-01 08:47:30,411 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 08:47:30,411 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 08:49:22,559 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:49:22 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-01 08:52:30,412 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
