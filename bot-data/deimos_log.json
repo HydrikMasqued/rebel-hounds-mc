@@ -1,7 +1,4 @@
 [
-  "2026-12-01 01:21:53,898 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805973367984128&kind=tasks HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:53,937 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/guild-data?guild=1564959749676597258 HTTP/1.1\" 200 3858 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:53,940 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/config?guild=1564959749676597258 HTTP/1.1\" 200 1660 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,015 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1564959749676597258&kind=tasks HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,015 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1564959749676597258&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,016 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1564959749676597258&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +195,8 @@
   "2026-12-01 10:22:30,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 10:27:30,708 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 10:32:30,535 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 10:37:30,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 10:37:30,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 10:40:58,039 - aiohttp.access - INFO - 85.217.140.19 [01/Dec/2026:10:40:58 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-01 10:40:58,080 - aiohttp.access - INFO - 85.217.140.19 [01/Dec/2026:10:40:58 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-01 10:42:30,523 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
