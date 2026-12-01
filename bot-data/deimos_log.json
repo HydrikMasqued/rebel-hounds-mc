@@ -1,7 +1,4 @@
 [
-  "2026-12-01 01:13:19,009 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:13:19 +0000] \"GET /login HTTP/1.1\" 302 541 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:14:05,265 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:03 +0000] \"GET /callback?code=AZ7w1BobKdhTYjrCKIe0yVLaWsEEWB&state=eyJuIjoiWDRtUVVvX21SY1lvYmpOU1VuUUhoNHBkIiwiciI6Imh0dHBzOi8vc2ltcGx5LWNvbXBsZXRlLXBhdGNoLWdyYW5kLnRyeWNsb3VkZmxhcmUuY29tIiwidCI6MTc5NjA4NzU5OX0.8cpkEd7ThIbHpRo17XBgJ1kP5quf4OjTA-GCBFNracA HTTP/1.1\" 302 333 \"https://discord.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:14:05,347 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET / HTTP/1.1\" 200 29745 \"https://discord.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:14:05,526 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/me HTTP/1.1\" 200 1075 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:14:05,588 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/guild-data?guild=889005510286786601 HTTP/1.1\" 200 31817 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:14:05,591 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:14:05 +0000] \"GET /api/config?guild=889005510286786601 HTTP/1.1\" 200 1815 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +195,8 @@
   "2026-12-01 08:29:29,222 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:29:29 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
   "2026-12-01 08:32:30,534 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 08:34:10,408 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:34:10 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
-  "2026-12-01 08:34:10,409 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:34:10 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\""
+  "2026-12-01 08:34:10,409 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:34:10 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-01 08:37:30,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 08:37:45,394 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:37:45 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"RecordedFuture Global Inventory Crawler\"",
+  "2026-12-01 08:39:21,354 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:39:21 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\""
 ]
