@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:12:25,565 - utils.church_database - INFO - Shared church database connection established",
   "2026-12-01 01:12:25,570 - utils.church_database - INFO - Church database tables initialized successfully",
   "2026-12-01 01:12:25,570 - __main__ - INFO - Successfully loaded cogs.meetings",
   "2026-12-01 01:12:25,574 - utils.loa_database - INFO - LOA database manager initialized with path: data/loa.db",
@@ -198,5 +197,6 @@
   "2026-12-01 02:14:43,352 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:02:14:43 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
   "2026-12-01 02:14:43,356 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:02:14:43 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
   "2026-12-01 02:17:30,366 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 02:22:30,637 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 02:22:30,637 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 02:27:30,412 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
