@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:12:29,267 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
   "2026-12-01 01:12:29,267 - utils.database - INFO - Initializing database tables",
   "2026-12-01 01:12:29,271 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-01 01:12:29,272 - __main__ - INFO - Database initialized for guild: RHMC Branches (ID: 1564805719717318787)",
@@ -198,5 +197,6 @@
   "2026-12-01 06:37:30,400 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 06:42:30,507 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 06:47:30,474 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 06:52:30,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 06:52:30,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 06:57:30,373 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
