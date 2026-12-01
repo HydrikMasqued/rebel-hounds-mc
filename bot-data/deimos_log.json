@@ -1,7 +1,4 @@
 [
-  "2026-12-01 01:12:25,558 - cogs.church_tracker - INFO - Church confirmation expiry task started",
-  "2026-12-01 01:12:25,559 - __main__ - INFO - Successfully loaded cogs.church_tracker",
-  "2026-12-01 01:12:25,562 - utils.church_database - INFO - Church database manager initialized with path: data/church.db",
   "2026-12-01 01:12:25,563 - utils.church_database - INFO - Initializing church database tables",
   "2026-12-01 01:12:25,565 - utils.church_database - INFO - Shared church database connection established",
   "2026-12-01 01:12:25,570 - utils.church_database - INFO - Church database tables initialized successfully",
@@ -198,5 +195,8 @@
   "2026-12-01 01:57:31,148 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 02:02:30,368 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 02:07:30,351 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 02:12:30,375 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 02:12:30,375 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 02:14:43,352 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:02:14:43 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-01 02:14:43,356 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:02:14:43 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-01 02:17:30,366 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
