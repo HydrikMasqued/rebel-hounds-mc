@@ -1,6 +1,4 @@
 [
-  "2026-12-01 01:21:53,085 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/archives HTTP/1.1\" 200 6987 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:53,151 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805719717318787&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,151 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805719717318787&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,156 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805719717318787&kind=tasks HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,318 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/archives HTTP/1.1\" 200 6987 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +196,7 @@
   "2026-12-01 09:07:30,560 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 09:12:30,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 09:17:30,477 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 09:22:30,505 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 09:22:30,505 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 09:27:30,577 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 09:28:56,078 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 98eff8ba99dac63834ba06de02d10754."
 ]
