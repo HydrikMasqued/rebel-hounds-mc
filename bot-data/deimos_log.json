@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:12:25,689 - __main__ - INFO - LOA expiration check task started",
   "2026-12-01 01:12:25,690 - utils.api - INFO - Thanatos API running on port 8080",
   "2026-12-01 01:12:25,690 - __main__ - INFO - API server started",
   "2026-12-01 01:12:26,124 - __main__ - INFO - Force synced 49 global slash command(s)",
@@ -198,5 +197,6 @@
   "2026-12-01 05:27:30,450 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 05:32:30,401 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 05:37:30,316 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 05:42:30,517 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 05:42:30,517 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 05:47:30,397 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
