@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:21:52,934 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:52 +0000] \"GET /api/config?guild=1564805719717318787 HTTP/1.1\" 200 1660 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,062 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1396144378271109221&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,067 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1396144378271109221&kind=tasks HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,073 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1396144378271109221&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +197,6 @@
   "2026-12-01 08:59:11,242 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:59:11 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-12-01 08:59:12,013 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:59:12 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-12-01 08:59:12,017 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:08:59:12 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
-  "2026-12-01 09:02:30,878 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 09:02:30,878 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 09:07:30,560 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
