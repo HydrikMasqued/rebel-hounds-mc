@@ -1,6 +1,4 @@
 [
-  "2026-12-01 07:17:30,625 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 07:22:30,739 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:27:29,136 - cogs.loa_system - INFO - Expiring 1 LOA(s)",
   "2026-12-01 07:27:29,147 - utils.loa_notifications - INFO - Updated membership status for James 'Jay' Guerrero (ID: 181143017619587073) - LOA: False",
   "2026-12-01 07:27:29,149 - utils.loa_notifications - WARNING - LOA notification channel 1336076859166691449 not found in guild 889005510286786601",
@@ -198,5 +196,7 @@
   "2026-12-01 21:22:30,938 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:27:30,563 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:32:30,396 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 21:37:30,525 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 21:37:30,525 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 21:40:43,743 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 98eff8ba99dac63834ba06de02d10754.",
+  "2026-12-01 21:42:30,490 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
