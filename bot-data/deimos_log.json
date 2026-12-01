@@ -1,5 +1,4 @@
 [
-  "2026-12-01 00:26:46,276 - cogs.playtime_tracker - INFO - Automatically reset monthly data for guild RHMC Development",
   "2026-12-01 00:26:46,277 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-01 00:26:46,277 - utils.playtime_database - INFO - Reset monthly data for guild 1564959749676597258, month 2026-12",
   "2026-12-01 00:26:46,278 - cogs.playtime_tracker - INFO - Automatically reset monthly data for guild RHMC Deathsquad",
@@ -198,5 +197,6 @@
   "2026-12-01 00:57:59,070 - cogs.action_panel - INFO - Action panel (reports) refreshed",
   "2026-12-01 00:58:00,091 - cogs.action_panel - INFO - Action panel (tasks) refreshed",
   "2026-12-01 00:58:01,129 - cogs.action_panel - INFO - Action panel (setup) refreshed",
-  "2026-12-01 01:02:53,304 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 01:02:53,304 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 01:07:53,493 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
