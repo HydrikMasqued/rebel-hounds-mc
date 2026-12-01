@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:21:53,569 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805973367984128&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,570 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/manage?guild=1564805973367984128&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,730 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/guild-data?guild=1564805973367984128 HTTP/1.1\" 200 7265 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:53,733 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:53 +0000] \"GET /api/config?guild=1564805973367984128 HTTP/1.1\" 200 1660 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +197,6 @@
   "2026-12-01 09:47:30,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 09:52:30,614 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 09:57:30,549 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 10:02:30,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 10:02:30,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 10:07:30,466 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
