@@ -1,6 +1,4 @@
 [
-  "2026-12-01 01:12:29,272 - utils.database - INFO - Initializing database tables",
-  "2026-12-01 01:12:29,277 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-01 01:12:29,277 - __main__ - INFO - Database initialized for guild: RHMC Development (ID: 1564805973367984128)",
   "2026-12-01 01:12:29,277 - utils.database - INFO - Initializing database tables",
   "2026-12-01 01:12:29,281 - utils.database - INFO - Database tables initialized successfully",
@@ -198,5 +196,7 @@
   "2026-12-01 06:57:30,373 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:02:30,474 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:07:30,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 07:12:30,423 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 07:12:30,423 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 07:15:13,191 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 98eff8ba99dac63834ba06de02d10754.",
+  "2026-12-01 07:17:30,625 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
