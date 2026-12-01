@@ -1,5 +1,4 @@
 [
-  "2026-12-01 07:27:29,724 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-12-01 07:27:30,368 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:32:30,420 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:37:30,530 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-01 21:42:30,490 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:47:30,674 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:52:30,502 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 21:57:30,562 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 21:57:30,562 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 22:02:30,628 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
