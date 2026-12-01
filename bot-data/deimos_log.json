@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:12:36,045 - cogs.action_panel - INFO - Action panel (reports) refreshed",
   "2026-12-01 01:12:36,831 - cogs.action_panel - INFO - Action panel (tasks) refreshed",
   "2026-12-01 01:12:37,771 - cogs.action_panel - INFO - Action panel (setup) refreshed",
   "2026-12-01 01:13:07,596 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:13:07 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +197,6 @@
   "2026-12-01 08:02:30,517 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 08:07:30,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 08:12:30,435 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 08:17:30,580 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 08:17:30,580 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 08:22:30,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
