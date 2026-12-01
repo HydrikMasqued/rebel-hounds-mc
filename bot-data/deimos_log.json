@@ -1,8 +1,4 @@
 [
-  "2026-12-01 01:21:54,015 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1564959749676597258&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:54,016 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1564959749676597258&kind=reports HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:54,031 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/archives HTTP/1.1\" 200 6987 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
-  "2026-12-01 01:21:54,655 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/guild-data?guild=1566034199066968136 HTTP/1.1\" 200 6456 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,658 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/config?guild=1566034199066968136 HTTP/1.1\" 200 1660 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,759 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/archives HTTP/1.1\" 200 6987 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
   "2026-12-01 01:21:54,759 - aiohttp.access - INFO - 127.0.0.1 [01/Dec/2026:01:21:54 +0000] \"GET /api/manage?guild=1566034199066968136&kind=loa HTTP/1.1\" 200 171 \"https://simply-complete-patch-grand.trycloudflare.com/\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/157.0.0.0 Safari/537.36\"",
@@ -198,5 +194,9 @@
   "2026-12-01 10:40:58,039 - aiohttp.access - INFO - 85.217.140.19 [01/Dec/2026:10:40:58 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-01 10:40:58,080 - aiohttp.access - INFO - 85.217.140.19 [01/Dec/2026:10:40:58 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-01 10:42:30,523 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 10:47:30,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 10:47:30,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 10:51:51,369 - aiohttp.access - INFO - 104.152.52.112 [01/Dec/2026:10:51:51 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2026-12-01 10:51:51,554 - aiohttp.access - INFO - 104.152.52.120 [01/Dec/2026:10:51:51 +0000] \"GET / HTTP/1.1\" 200 29764 \"-\" \"curl/7.61.1\"",
+  "2026-12-01 10:51:51,836 - aiohttp.access - INFO - 104.152.52.120 [01/Dec/2026:10:51:51 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
+  "2026-12-01 10:52:30,542 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
