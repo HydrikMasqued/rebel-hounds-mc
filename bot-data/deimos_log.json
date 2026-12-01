@@ -1,9 +1,4 @@
 [
-  "2026-12-01 01:12:29,277 - utils.database - INFO - Initializing database tables",
-  "2026-12-01 01:12:29,281 - utils.database - INFO - Database tables initialized successfully",
-  "2026-12-01 01:12:29,282 - __main__ - INFO - Database initialized for guild: RHMC Deathsquad (ID: 1564959749676597258)",
-  "2026-12-01 01:12:29,282 - utils.database - INFO - Initializing database tables",
-  "2026-12-01 01:12:29,286 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-01 01:12:29,287 - __main__ - INFO - Database initialized for guild: RHMC Primer Inter Pares (ID: 1566034199066968136)",
   "2026-12-01 01:12:29,915 - cogs.committees - INFO - Committee panel live in #𝐑𝐎𝐋𝐄𝐒",
   "2026-12-01 01:12:30,151 - utils.tunnel - INFO - panel tunnel is live: https://simply-complete-patch-grand.trycloudflare.com",
@@ -198,5 +193,10 @@
   "2026-12-01 07:12:30,423 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 07:15:13,191 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 98eff8ba99dac63834ba06de02d10754.",
   "2026-12-01 07:17:30,625 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 07:22:30,739 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 07:22:30,739 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 07:27:29,136 - cogs.loa_system - INFO - Expiring 1 LOA(s)",
+  "2026-12-01 07:27:29,147 - utils.loa_notifications - INFO - Updated membership status for James 'Jay' Guerrero (ID: 181143017619587073) - LOA: False",
+  "2026-12-01 07:27:29,149 - utils.loa_notifications - WARNING - LOA notification channel 1336076859166691449 not found in guild 889005510286786601",
+  "2026-12-01 07:27:29,724 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
+  "2026-12-01 07:27:30,368 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
