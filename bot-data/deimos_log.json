@@ -1,5 +1,4 @@
 [
-  "2026-12-01 01:12:29,255 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-01 01:12:29,256 - __main__ - INFO - Database initialized for guild: 𝐑𝐞𝐛𝐞𝐥 𝐇𝐨𝐮𝐧𝐝𝐬 𝐌𝐨𝐭𝐨𝐫𝐜𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 (ID: 889005510286786601)",
   "2026-12-01 01:12:29,256 - utils.database - INFO - Initializing database tables",
   "2026-12-01 01:12:29,266 - utils.database - INFO - Database tables initialized successfully",
@@ -198,5 +197,6 @@
   "2026-12-01 06:17:30,389 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 06:22:30,451 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 06:27:30,425 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 06:32:30,418 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-01 06:32:30,418 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-01 06:37:30,400 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
