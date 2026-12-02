@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,423 - utils.church_database - INFO - Church database tables initialized successfully",
   "2026-12-01 22:52:13,423 - __main__ - INFO - Successfully loaded cogs.meetings",
   "2026-12-01 22:52:13,446 - utils.loa_database - INFO - LOA database manager initialized with path: data/loa.db",
   "2026-12-01 22:52:13,449 - utils.loa_database - INFO - Initializing LOA database tables",
@@ -198,5 +197,6 @@
   "2026-12-02 07:27:18,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 07:32:18,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 07:37:18,644 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 07:42:18,773 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 07:42:18,773 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 07:47:18,739 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
