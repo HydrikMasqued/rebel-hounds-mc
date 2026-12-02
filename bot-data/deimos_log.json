@@ -1,6 +1,4 @@
 [
-  "2026-12-01 22:52:13,522 - cogs.tasks - INFO - Task persistent views registered",
-  "2026-12-01 22:52:13,522 - __main__ - INFO - Successfully loaded cogs.tasks",
   "2026-12-01 22:52:13,530 - __main__ - INFO - Successfully loaded cogs.prospect_vote",
   "2026-12-01 22:52:13,552 - __main__ - INFO - Successfully loaded cogs.reports",
   "2026-12-01 22:52:13,601 - cogs.board - INFO - Board cog initialized",
@@ -198,5 +196,7 @@
   "2026-12-02 09:17:18,830 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 09:22:18,965 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 09:27:18,655 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 09:32:18,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 09:32:18,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 09:37:18,683 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 09:39:11,139 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8."
 ]
