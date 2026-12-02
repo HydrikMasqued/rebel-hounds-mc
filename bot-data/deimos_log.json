@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,399 - __main__ - INFO - Successfully loaded cogs.church_tracker",
   "2026-12-01 22:52:13,415 - utils.church_database - INFO - Church database manager initialized with path: data/church.db",
   "2026-12-01 22:52:13,415 - utils.church_database - INFO - Initializing church database tables",
   "2026-12-01 22:52:13,418 - utils.church_database - INFO - Shared church database connection established",
@@ -198,5 +197,6 @@
   "2026-12-02 07:10:27,548 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
   "2026-12-02 07:12:18,545 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 07:17:19,963 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 07:22:19,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 07:22:19,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 07:27:18,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
