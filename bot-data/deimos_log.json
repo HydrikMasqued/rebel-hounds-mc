@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,499 - utils.playtime_database - INFO - Playtime database manager initialized with path: data/playtime.db",
   "2026-12-01 22:52:13,500 - utils.playtime_database - INFO - Initializing playtime database tables",
   "2026-12-01 22:52:13,501 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-01 22:52:13,504 - utils.playtime_database - INFO - Database migration check complete",
@@ -198,5 +197,6 @@
   "2026-12-02 08:32:18,846 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:37:18,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:42:18,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 08:47:18,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 08:47:18,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 08:52:18,600 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
