@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,371 - utils.church_database - INFO - Initializing church database tables",
   "2026-12-01 22:52:13,373 - utils.church_database - INFO - Shared church database connection established",
   "2026-12-01 22:52:13,397 - utils.church_database - INFO - Church database tables initialized successfully",
   "2026-12-01 22:52:13,397 - cogs.church_tracker - INFO - Church database initialized",
@@ -198,5 +197,6 @@
   "2026-12-02 06:42:18,540 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 06:47:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 06:52:18,566 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 06:57:18,542 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 06:57:18,542 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 07:02:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
