@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,730 - utils.api - INFO - Thanatos API running on port 8080",
   "2026-12-01 22:52:13,730 - __main__ - INFO - API server started",
   "2026-12-01 22:52:14,087 - __main__ - INFO - Force synced 49 global slash command(s)",
   "2026-12-01 22:52:14,635 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: deeebcf5d501f73fdbf0e68cfeb373a8).",
@@ -198,5 +197,6 @@
   "2026-12-02 10:32:18,611 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 10:37:18,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 10:42:18,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 10:47:18,579 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 10:47:18,579 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 10:52:18,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
