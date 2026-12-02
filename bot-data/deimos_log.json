@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,492 - cogs.city_checkin - INFO - Persistent checkin views registered",
   "2026-12-01 22:52:13,492 - __main__ - INFO - Successfully loaded cogs.city_checkin",
   "2026-12-01 22:52:13,499 - utils.playtime_database - INFO - Playtime database manager initialized with path: data/playtime.db",
   "2026-12-01 22:52:13,500 - utils.playtime_database - INFO - Initializing playtime database tables",
@@ -198,5 +197,6 @@
   "2026-12-02 08:22:18,769 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:27:18,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:32:18,846 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 08:37:18,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 08:37:18,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 08:42:18,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
