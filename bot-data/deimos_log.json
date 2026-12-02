@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,467 - __main__ - INFO - Successfully loaded cogs.website_sync",
   "2026-12-01 22:52:13,488 - cogs.city_checkin - INFO - City checkin cog initialized",
   "2026-12-01 22:52:13,492 - utils.checkin_database - INFO - Checkin database initialized",
   "2026-12-01 22:52:13,492 - cogs.city_checkin - INFO - Persistent checkin views registered",
@@ -198,5 +197,6 @@
   "2026-12-02 08:07:18,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:12:18,673 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 08:17:18,730 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 08:22:18,769 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 08:22:18,769 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 08:27:18,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
