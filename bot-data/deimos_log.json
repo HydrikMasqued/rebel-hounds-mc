@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,303 - cogs.playtime_tracker - INFO - Playtime tracker initialized with dual-channel support",
   "2026-12-01 22:52:13,303 - utils.playtime_database - INFO - Initializing playtime database tables",
   "2026-12-01 22:52:13,305 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-01 22:52:13,308 - utils.playtime_database - INFO - Database migration check complete",
@@ -198,5 +197,6 @@
   "2026-12-02 05:42:18,636 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 05:47:18,693 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 05:52:18,574 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 05:57:18,616 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 05:57:18,616 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 06:02:18,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
