@@ -1,6 +1,4 @@
 [
-  "2026-12-01 22:52:13,714 - cogs.web_dashboard - INFO - Dashboard web server listening on port 5028",
-  "2026-12-01 22:52:13,717 - utils.tunnel - INFO - cloudflared tunnel starting",
   "2026-12-01 22:52:13,717 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
   "2026-12-01 22:52:13,729 - utils.checkin_database - INFO - Checkin database initialized",
   "2026-12-01 22:52:13,729 - __main__ - INFO - Successfully loaded cogs.events",
@@ -198,5 +196,7 @@
   "2026-12-02 10:09:46,991 - aiohttp.access - INFO - 85.217.149.41 [02/Dec/2026:10:09:46 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-02 10:12:18,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 10:17:18,659 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 10:22:19,032 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 10:22:19,032 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 10:26:24,599 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-02 10:27:18,669 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
