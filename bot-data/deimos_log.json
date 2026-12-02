@@ -1,6 +1,4 @@
 [
-  "2026-12-01 21:37:30,525 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-01 21:40:43,743 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 98eff8ba99dac63834ba06de02d10754.",
   "2026-12-01 21:42:30,490 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:47:30,674 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-01 21:52:30,502 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-02 01:52:18,574 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 01:57:18,458 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 02:02:18,700 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 02:07:18,499 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 02:07:18,499 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 02:11:58,468 - aiohttp.access - INFO - 127.0.0.1 [02/Dec/2026:02:11:58 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"RecordedFuture Global Inventory Crawler\"",
+  "2026-12-02 02:12:18,653 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
