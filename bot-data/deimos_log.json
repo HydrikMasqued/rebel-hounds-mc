@@ -1,6 +1,4 @@
 [
-  "2026-12-01 22:52:13,397 - utils.church_database - INFO - Church database tables initialized successfully",
-  "2026-12-01 22:52:13,397 - cogs.church_tracker - INFO - Church database initialized",
   "2026-12-01 22:52:13,398 - cogs.church_tracker - INFO - Church vote + control views registered",
   "2026-12-01 22:52:13,398 - cogs.church_tracker - INFO - Church confirmation expiry task started",
   "2026-12-01 22:52:13,399 - __main__ - INFO - Successfully loaded cogs.church_tracker",
@@ -198,5 +196,7 @@
   "2026-12-02 06:52:18,566 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 06:57:18,542 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 07:02:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 07:07:18,669 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 07:07:18,669 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 07:10:27,548 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-02 07:12:18,545 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
