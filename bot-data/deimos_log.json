@@ -1,5 +1,4 @@
 [
-  "2026-12-01 22:52:13,370 - utils.church_database - INFO - Church database manager initialized with path: data/church.db",
   "2026-12-01 22:52:13,370 - cogs.church_tracker - INFO - Church tracker initialized",
   "2026-12-01 22:52:13,371 - utils.church_database - INFO - Initializing church database tables",
   "2026-12-01 22:52:13,373 - utils.church_database - INFO - Shared church database connection established",
@@ -198,5 +197,6 @@
   "2026-12-02 06:32:18,614 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 06:37:18,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 06:42:18,540 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 06:47:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-02 06:47:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-02 06:52:18,566 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
