@@ -1,6 +1,4 @@
 [
-  "2026-12-02 10:52:18,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-02 10:57:18,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 11:02:18,679 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 11:07:18,789 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-02 11:12:18,860 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-03 01:57:18,682 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 02:02:18,600 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 02:07:18,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-03 02:12:18,587 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-03 02:12:18,587 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-03 02:16:01,902 - aiohttp.access - INFO - 127.0.0.1 [03/Dec/2026:02:16:01 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
+  "2026-12-03 02:17:18,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
