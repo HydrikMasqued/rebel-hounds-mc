@@ -1,5 +1,4 @@
 [
-  "2026-12-03 22:40:03,469 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
   "2026-12-03 22:42:18,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 22:47:18,761 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 22:52:17,309 - utils.jobs - INFO - job 1796338337-af1a started: maintenance nightly backup + export retention",
@@ -198,5 +197,6 @@
   "2026-12-04 12:57:18,700 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-04 13:02:18,673 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-04 13:07:18,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-04 13:12:18,633 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-04 13:12:18,633 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-04 13:17:18,684 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
