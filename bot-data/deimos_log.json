@@ -1,5 +1,4 @@
 [
-  "2026-12-03 10:57:18,751 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 11:02:18,903 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 11:07:18,843 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-03 11:12:18,730 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-04 01:47:18,599 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-04 01:48:49,190 - utils.loa_notifications - INFO - Updated membership status for Olivia Reks (Newton) (ID: 1045815013614559313) - LOA: True",
   "2026-12-04 01:48:49,191 - utils.loa_notifications - WARNING - LOA notification channel 1336076859166691449 not found in guild 889005510286786601",
-  "2026-12-04 01:48:49,998 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073"
+  "2026-12-04 01:48:49,998 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
+  "2026-12-04 01:52:18,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
