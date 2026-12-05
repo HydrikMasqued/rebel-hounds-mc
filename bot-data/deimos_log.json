@@ -1,5 +1,4 @@
 [
-  "2026-12-05 07:52:18,478 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 07:57:18,473 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 08:02:18,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 08:07:18,541 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-05 22:52:17,291 - utils.jobs - INFO - job 1796511137-68fc started: maintenance nightly backup + export retention",
   "2026-12-05 22:52:17,358 - utils.backup - INFO - backup written: gatekeeper-2026-12-05-nightly.zip (476.1 KB, 12 database(s))",
   "2026-12-05 22:52:17,405 - utils.backup - INFO - retention: pruned old export chat-20261105-0024",
-  "2026-12-05 22:52:18,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-05 22:52:18,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-05 22:57:18,452 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
