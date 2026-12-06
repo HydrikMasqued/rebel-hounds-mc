@@ -1,13 +1,4 @@
 [
-  "2026-12-06 08:07:18,654 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:12:18,509 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:17:18,622 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:22:18,664 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:27:18,526 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:32:18,566 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:37:18,527 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:42:18,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 08:47:18,590 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 08:52:18,438 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 08:57:18,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 09:02:18,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +189,14 @@
   "2026-12-06 22:32:18,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 22:37:18,614 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 22:42:18,636 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 22:47:18,482 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-06 22:47:18,482 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 22:52:17,302 - utils.jobs - INFO - job 1796597537-30c8 started: maintenance nightly backup + export retention",
+  "2026-12-06 22:52:17,371 - utils.backup - INFO - backup written: gatekeeper-2026-12-06-nightly.zip (479.2 KB, 12 database(s))",
+  "2026-12-06 22:52:17,372 - utils.backup - INFO - retention: pruned old export archived-2-20261106-0251",
+  "2026-12-06 22:52:17,377 - utils.backup - INFO - retention: pruned old export archived-3-20261106-0242",
+  "2026-12-06 22:52:17,378 - utils.backup - INFO - retention: pruned old export archived-2-20261106-0242",
+  "2026-12-06 22:52:17,415 - utils.backup - INFO - retention: pruned old export archived-1-20261106-0143",
+  "2026-12-06 22:52:17,456 - utils.backup - INFO - retention: pruned old export archived-1-20261106-0251",
+  "2026-12-06 22:52:17,462 - utils.backup - INFO - retention: pruned old export archived-3-20261106-0251",
+  "2026-12-06 22:52:18,726 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
