@@ -1,6 +1,4 @@
 [
-  "2026-12-05 09:07:18,653 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-05 09:10:50,952 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
   "2026-12-05 09:12:18,404 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 09:17:18,540 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 09:22:18,609 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-05 23:52:18,577 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 23:57:18,530 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 00:02:18,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 00:07:18,629 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-06 00:07:18,629 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 00:11:48,224 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-06 00:12:18,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
