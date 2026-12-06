@@ -1,8 +1,4 @@
 [
-  "2026-12-05 23:37:18,377 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-05 23:42:18,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-05 23:47:18,566 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-05 23:52:18,577 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-05 23:57:18,530 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 00:02:18,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 00:07:18,629 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +194,9 @@
   "2026-12-06 14:42:18,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 14:47:18,551 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 14:52:18,595 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 14:57:18,613 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-06 14:57:18,613 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 15:00:08,001 - cogs.membership - INFO - Updated member Spesh with rank Full Patch",
+  "2026-12-06 15:00:10,070 - cogs.membership - INFO - Updated member Spesh with rank Full Patch",
+  "2026-12-06 15:02:18,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 15:02:55,302 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8."
 ]
