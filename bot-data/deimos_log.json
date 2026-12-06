@@ -1,5 +1,4 @@
 [
-  "2026-12-06 05:37:18,786 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 05:42:18,430 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 05:47:18,561 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 05:52:18,589 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-06 20:02:22,657 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-06 20:02:23,566 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-06 20:02:24,434 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
-  "2026-12-06 20:02:25,593 - cogs.treasury - INFO - Treasury: no rates set — no obligations created"
+  "2026-12-06 20:02:25,593 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-06 20:07:18,622 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
