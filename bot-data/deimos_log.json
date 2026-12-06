@@ -1,6 +1,4 @@
 [
-  "2026-12-06 02:22:18,483 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 02:26:12,719 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
   "2026-12-06 02:27:18,696 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 02:32:18,557 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 02:37:18,801 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-06 17:07:18,581 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 17:12:18,626 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 17:17:18,544 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-06 17:22:18,452 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-06 17:22:18,452 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 17:27:18,643 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-06 17:27:47,876 - cogs.membership - INFO - Updated member 𝕯𝖊𝖆𝖓. with rank Full Patch"
 ]
