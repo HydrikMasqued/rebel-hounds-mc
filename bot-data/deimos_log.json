@@ -1,5 +1,4 @@
 [
-  "2026-12-06 22:52:17,456 - utils.backup - INFO - retention: pruned old export archived-1-20261106-0251",
   "2026-12-06 22:52:17,462 - utils.backup - INFO - retention: pruned old export archived-3-20261106-0251",
   "2026-12-06 22:52:18,726 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 22:57:18,510 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-07 14:07:18,779 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 14:12:18,779 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 14:17:18,646 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-07 14:22:18,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-07 14:22:18,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-07 14:27:18,751 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
