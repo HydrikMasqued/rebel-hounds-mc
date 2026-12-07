@@ -1,5 +1,4 @@
 [
-  "2026-12-06 20:28:35,384 - utils.loa_notifications - WARNING - LOA notification channel 1336076859166691449 not found in guild 889005510286786601",
   "2026-12-06 20:28:35,709 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-12-06 20:32:18,610 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-06 20:37:18,539 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-07 11:12:18,625 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 11:17:18,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 11:22:18,938 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-07 11:27:18,618 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-07 11:27:18,618 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-07 11:32:18,675 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
