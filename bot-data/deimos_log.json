@@ -1,8 +1,4 @@
 [
-  "2026-12-08 07:07:18,601 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-08 07:09:21,127 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
-  "2026-12-08 07:12:18,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-08 07:17:18,572 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 07:22:18,636 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 07:27:18,600 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 07:32:18,628 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +194,9 @@
   "2026-12-08 22:37:18,878 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 22:42:18,794 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 22:47:18,682 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-08 22:47:22,653 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8."
+  "2026-12-08 22:47:22,653 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-08 22:52:17,286 - utils.jobs - INFO - job 1796770337-0b61 started: maintenance nightly backup + export retention",
+  "2026-12-08 22:52:17,356 - utils.backup - INFO - backup written: gatekeeper-2026-12-08-nightly.zip (479.2 KB, 12 database(s))",
+  "2026-12-08 22:52:17,357 - utils.backup - INFO - retention: pruned old export Not-the-Furher-Bunker-20261108-1057",
+  "2026-12-08 22:52:18,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
