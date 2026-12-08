@@ -1,5 +1,4 @@
 [
-  "2026-12-07 16:32:18,859 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 16:37:18,795 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-07 16:41:56,347 - aiohttp.access - INFO - 185.223.235.24 [07/Dec/2026:16:41:56 +0000] \"GET / HTTP/1.1\" 200 29764 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-07 16:41:56,389 - aiohttp.access - INFO - 185.223.235.24 [07/Dec/2026:16:41:56 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
@@ -198,5 +197,6 @@
   "2026-12-08 06:37:18,662 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 06:42:18,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 06:47:18,537 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-08 06:52:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-08 06:52:18,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-08 06:57:18,611 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
