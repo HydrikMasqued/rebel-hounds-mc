@@ -1,5 +1,4 @@
 [
-  "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
@@ -198,5 +197,6 @@
   "2026-12-09 16:37:18,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:42:19,028 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:47:18,768 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:52:18,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-09 16:52:18,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-09 16:57:18,915 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
