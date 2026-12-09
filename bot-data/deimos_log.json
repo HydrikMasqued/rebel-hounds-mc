@@ -1,5 +1,4 @@
 [
-  "2026-12-08 17:57:18,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 18:02:18,695 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-08 18:02:51,141 - aiohttp.access - INFO - 85.217.140.36 [08/Dec/2026:18:02:51 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-08 18:02:51,159 - aiohttp.access - INFO - 85.217.140.36 [08/Dec/2026:18:02:51 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
@@ -198,5 +197,6 @@
   "2026-12-09 06:47:18,529 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 06:52:18,567 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 06:57:18,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 07:02:18,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-09 07:02:18,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-09 07:07:18,681 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
