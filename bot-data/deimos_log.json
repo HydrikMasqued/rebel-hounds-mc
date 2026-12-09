@@ -1,5 +1,4 @@
 [
-  "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
@@ -198,5 +197,6 @@
   "2026-12-09 16:27:18,911 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:32:19,027 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:34:30,955 - aiohttp.access - INFO - 85.217.140.28 [09/Dec/2026:16:34:30 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
-  "2026-12-09 16:34:30,983 - aiohttp.access - INFO - 85.217.140.28 [09/Dec/2026:16:34:30 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\""
+  "2026-12-09 16:34:30,983 - aiohttp.access - INFO - 85.217.140.28 [09/Dec/2026:16:34:30 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-09 16:37:18,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
