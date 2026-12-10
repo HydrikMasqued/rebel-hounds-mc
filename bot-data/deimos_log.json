@@ -1,6 +1,4 @@
 [
-  "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
   "      ^",
@@ -198,5 +196,7 @@
   "2026-12-10 16:42:18,589 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 16:47:18,643 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 16:52:18,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-10 16:57:19,046 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-10 16:57:19,046 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 17:00:00,977 - cogs.membership - INFO - Updated member Zeus livin with rank Full Patch",
+  "2026-12-10 17:02:18,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
