@@ -1,6 +1,4 @@
 [
-  "2026-12-10 02:50:54,113 - aiohttp.server - ERROR - Error handling request from 66.132.159.111",
-  "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
@@ -198,5 +196,7 @@
   "2026-12-10 16:22:18,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 16:27:18,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 16:32:18,868 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-10 16:37:18,645 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-10 16:37:18,645 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 16:41:42,251 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-10 16:42:18,589 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
