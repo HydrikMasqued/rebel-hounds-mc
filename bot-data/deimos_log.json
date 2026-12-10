@@ -1,6 +1,4 @@
 [
-  "2026-12-10 01:32:18,541 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-10 01:37:18,573 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 01:42:18,550 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 01:47:18,522 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 01:52:18,613 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-10 15:07:18,722 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 15:12:18,662 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 15:17:18,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-10 15:22:18,669 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-10 15:22:18,669 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 15:27:18,931 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 15:29:14,565 - cogs.membership - INFO - Updated member [𝐑𝐇𝐌𝐂] Kano with rank Full Patch"
 ]
