@@ -1,12 +1,4 @@
 [
-  "2026-12-09 16:07:18,992 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:12:19,022 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:17:18,790 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:22:18,598 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:27:18,911 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:32:19,027 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-09 16:34:30,955 - aiohttp.access - INFO - 85.217.140.28 [09/Dec/2026:16:34:30 +0000] \"GET / HTTP/1.1\" 200 29745 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
-  "2026-12-09 16:34:30,983 - aiohttp.access - INFO - 85.217.140.28 [09/Dec/2026:16:34:30 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-09 16:37:18,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:42:19,028 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-09 16:47:18,768 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +190,13 @@
   "2026-12-10 05:52:18,508 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 05:57:18,458 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-10 06:02:18,893 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-10 06:07:18,516 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-10 06:07:18,516 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 06:12:18,593 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-10 06:12:35,137 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET / HTTP/1.1\" 200 29764 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,158 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,175 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,176 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,177 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET / HTTP/1.1\" 200 29764 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,177 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-10 06:12:35,190 - aiohttp.access - INFO - 81.19.219.233 [10/Dec/2026:06:12:35 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\""
 ]
