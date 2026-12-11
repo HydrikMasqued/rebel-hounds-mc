@@ -1,5 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
@@ -198,5 +197,6 @@
   "2026-12-11 17:37:18,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-11 17:42:18,811 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-11 17:46:03,420 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
-  "2026-12-11 17:47:18,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-11 17:47:18,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-11 17:52:18,718 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
