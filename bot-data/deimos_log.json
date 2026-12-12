@@ -1,6 +1,4 @@
 [
-  "2026-12-12 17:45:07,879 - utils.playtime_database - INFO - Initializing playtime database tables",
-  "2026-12-12 17:45:07,881 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-12 17:45:07,884 - utils.playtime_database - INFO - Database migration check complete",
   "2026-12-12 17:45:07,885 - utils.playtime_database - INFO - Playtime database tables initialized successfully",
   "2026-12-12 17:45:07,885 - cogs.playtime_tracker - INFO - Playtime database initialized",
@@ -198,5 +196,7 @@
   "2026-12-12 23:40:10,259 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-12 23:40:10,259 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-12 23:40:13,352 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
-  "2026-12-12 23:40:14,497 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-12 23:40:14,497 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-12 23:43:30,410 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 2f0896bfb6ab69707f49bb485d457bba.",
+  "2026-12-12 23:45:14,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
