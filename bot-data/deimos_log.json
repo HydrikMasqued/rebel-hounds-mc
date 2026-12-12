@@ -1,5 +1,4 @@
 [
-  "2026-12-12 17:45:07,287 - discord.client - INFO - logging in using static token",
   "2026-12-12 17:45:07,820 - utils.database - INFO - Initializing database tables",
   "2026-12-12 17:45:07,823 - utils.database - INFO - Shared database connection established",
   "2026-12-12 17:45:07,828 - utils.database - INFO - Database tables initialized successfully",
@@ -198,5 +197,6 @@
   "2026-12-12 23:15:14,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 23:20:14,518 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 23:25:14,520 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-12 23:30:14,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-12 23:30:14,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-12 23:35:14,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
