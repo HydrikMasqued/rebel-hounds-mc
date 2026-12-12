@@ -1,10 +1,4 @@
 [
-  "2026-12-11 19:44:20,406 - aiohttp.access - INFO - 85.217.149.16 [11/Dec/2026:19:44:20 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
-  "2026-12-11 19:47:18,755 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-11 19:52:21,272 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-11 19:57:18,937 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-11 20:02:18,471 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-11 20:07:18,618 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-11 20:12:18,505 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-11 20:17:18,453 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-11 20:22:18,587 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +192,11 @@
   "2026-12-12 09:02:18,472 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 09:07:18,382 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 09:12:18,462 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-12 09:17:18,632 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-12 09:17:18,632 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-12 09:21:09,264 - discord.gateway - INFO - Shard ID None has successfully RESUMED session deeebcf5d501f73fdbf0e68cfeb373a8.",
+  "2026-12-12 09:22:18,143 - aiohttp.access - INFO - 91.231.89.159 [12/Dec/2026:09:22:18 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2026-12-12 09:22:18,395 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-12 09:22:22,602 - aiohttp.access - INFO - 91.231.89.254 [12/Dec/2026:09:22:22 +0000] \"GET / HTTP/1.1\" 200 29764 \"-\" \"Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0\"",
+  "2026-12-12 09:25:20,789 - aiohttp.access - INFO - 91.196.152.31 [12/Dec/2026:09:25:20 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0\"",
+  "2026-12-12 09:27:18,325 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
