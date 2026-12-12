@@ -203,8 +203,11 @@ if ($ext === 'html' || $ext === 'htm') {
     }
     $rewrite = function ($m) use ($dir) {
         $u = $m[2];
+        // "~" delimiters: the pattern itself contains "#", which ended a
+        // "#"-delimited pattern early and made this check fail for every
+        // link, so external links were rewritten into dead archive paths
         if ($u === '' ||
-                preg_match('#^(https?:|mailto:|data:|javascript:|#)#i',
+                preg_match('~^(https?:|mailto:|data:|javascript:|#)~i',
                            $u)) {
             return $m[0];
         }
@@ -272,4 +275,29 @@ if ($ext === 'html' || $ext === 'htm') {
 }
 
 header('Content-Type: ' . mimeFor($path));
-readfile($path);
+// Send the file in 1 MB pieces. readfile() failed on files over about
+// 500 MB on this host (the PHP worker reset the connection and the
+// visitor got a 503); a plain read loop does not.
+$fh = fopen($path, 'rb');
+if ($fh === false) {
+    http_response_code(500);
+    echo 'could not open the file';
+    exit;
+}
+if (function_exists('set_time_limit')) {
+    @set_time_limit(0);
+}
+while (ob_get_level() > 0) {
+    if (!@ob_end_flush()) {
+        break;
+    }
+}
+while (!feof($fh)) {
+    $chunk = fread($fh, 1048576);
+    if ($chunk === false || $chunk === '') {
+        break;
+    }
+    echo $chunk;
+    flush();
+}
+fclose($fh);
