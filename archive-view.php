@@ -105,8 +105,10 @@ if ($path === false || strpos($path, $base) !== 0 || !is_file($path)) {
         if (is_dir($dir)) {
             // The zip is built as a temporary copy of the bundle, so
             // measure first: a multi-gigabyte bundle would fill the
-            // server's temp space and take the whole host down.
-            $zipLimit = 1024 * 1024 * 1024;
+            // server's temp space and take the whole host down. The temp
+            // copy counts against the hosting account's disk quota, which
+            // PHP cannot see, so keep this well under the free space.
+            $zipLimit = 250 * 1024 * 1024;
             $it = new RecursiveIteratorIterator(
                 new RecursiveDirectoryIterator(
                     $dir, FilesystemIterator::SKIP_DOTS),
