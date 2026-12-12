@@ -99,30 +99,86 @@ if ($path === false || strpos($path, $base) !== 0 || !is_file($path)) {
     if (preg_match('#^([A-Za-z0-9][A-Za-z0-9._-]{0,90})\.zip$#', $f, $m)) {
         $dir = $base . DIRECTORY_SEPARATOR . $m[1];
         if (is_dir($dir)) {
-            $tmp = tempnam(sys_get_temp_dir(), 'zip');
+            // The zip is built as a temporary copy of the bundle, so
+            // measure first: a multi-gigabyte bundle would fill the
+            // server's temp space and take the whole host down.
+            $zipLimit = 1024 * 1024 * 1024;
+            $it = new RecursiveIteratorIterator(
+                new RecursiveDirectoryIterator(
+                    $dir, FilesystemIterator::SKIP_DOTS),
+                RecursiveIteratorIterator::LEAVES_ONLY);
+            $items = [];
+            $total = 0;
+            foreach ($it as $file) {
+                if (!$file->isFile()) {
+                    continue;
+                }
+                $total += $file->getSize();
+                if ($total > $zipLimit) {
+                    break;
+                }
+                $items[] = $file->getPathname();
+            }
+            if ($total > $zipLimit) {
+                http_response_code(413);
+                header('Content-Type: text/plain; charset=utf-8');
+                echo 'This archive is too large to download as a single '
+                   . 'zip. Open it and save the files you need instead.';
+                exit;
+            }
+            $free = function_exists('disk_free_space')
+                ? @disk_free_space(sys_get_temp_dir()) : false;
+            if ($free !== false && $free < ($total * 2) + 536870912) {
+                http_response_code(503);
+                header('Content-Type: text/plain; charset=utf-8');
+                echo 'The server is short of temporary space right now. '
+                   . 'Try the zip again later, or open the archive.';
+                exit;
+            }
+            $tmp = @tempnam(sys_get_temp_dir(), 'zip');
+            if (!is_string($tmp) || $tmp === '') {
+                http_response_code(503);
+                header('Content-Type: text/plain; charset=utf-8');
+                echo 'The server could not prepare the zip right now. '
+                   . 'Try again later, or open the archive.';
+                exit;
+            }
+            // remove the temp copy however the request ends (timeout,
+            // dropped connection, error) - never leave it behind
+            register_shutdown_function(function () use ($tmp) {
+                if (!is_string($tmp) || $tmp === '') {
+                    return;
+                }
+                $left = glob($tmp . '.*');
+                if (!is_array($left)) {
+                    $left = [];
+                }
+                $left[] = $tmp;
+                foreach ($left as $p) {
+                    if (is_file($p)) {
+                        @unlink($p);
+                    }
+                }
+            });
+            if (function_exists('set_time_limit')) {
+                @set_time_limit(300);
+            }
             $z = new ZipArchive();
             if ($z->open($tmp, ZipArchive::OVERWRITE) === true) {
-                $it = new RecursiveIteratorIterator(
-                    new RecursiveDirectoryIterator(
-                        $dir, FilesystemIterator::SKIP_DOTS),
-                    RecursiveIteratorIterator::LEAVES_ONLY);
-                foreach ($it as $file) {
-                    if (!$file->isFile()) {
-                        continue;
-                    }
-                    $rel = substr($file->getPathname(), strlen($dir) + 1);
-                    $z->addFile($file->getPathname(),
-                                str_replace('\\', '/', $rel));
+                foreach ($items as $full) {
+                    $rel = str_replace('\\', '/',
+                                       substr($full, strlen($dir) + 1));
+                    $z->addFile($full, $rel);
+                    // media is already compressed: store, do not deflate
+                    $z->setCompressionName($rel, ZipArchive::CM_STORE);
                 }
                 $z->close();
                 header('Content-Type: application/zip');
                 header('Content-Disposition: attachment; filename="'
                        . $m[1] . '.zip"');
                 readfile($tmp);
-                @unlink($tmp);
                 exit;
             }
-            @unlink($tmp);
         }
     }
     http_response_code(404);

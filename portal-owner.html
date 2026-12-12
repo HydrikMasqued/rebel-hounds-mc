@@ -1010,7 +1010,15 @@
           return btoa(unescape(encodeURIComponent(s)))
             .replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
         }
-        fetch('archive-view.php?action=list&t=' + Date.now()).then(function(r) { return r.json(); }).then(function(d) {
+        fetch('archive-view.php?action=list&t=' + Date.now()).then(function(r) {
+          if (r.status === 401 || r.status === 403) {
+            el.innerHTML = '<div style="padding:1rem;color:var(--muted);">Your sign-in is no longer active. Sign in again to see the chat archives.</div>';
+            return null;
+          }
+          if (!r.ok) { throw new Error('http ' + r.status); }
+          return r.json();
+        }).then(function(d) {
+          if (d === null) { return; }
           var items = (d && d.exports) ? d.exports : (Array.isArray(d) ? d : []);
           if (!items.length) {
             el.innerHTML = '<div style="padding:1rem;color:var(--muted);">No chat archives yet. Run /chat-export on Discord and they appear here.</div>';
