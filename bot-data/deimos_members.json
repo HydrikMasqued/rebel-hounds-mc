@@ -9,7 +9,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-10 01:42:00.224398"
+    "updated_at": "2026-12-05 07:48:14.095998"
   },
   {
     "id": 4,
@@ -21,7 +21,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-13 19:30:56.004228"
+    "updated_at": "2026-12-10 14:54:38.976699"
   },
   {
     "id": 5,
@@ -33,7 +33,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-12 02:27:41.563399"
+    "updated_at": "2026-12-05 07:48:14.098055"
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-22 17:13:16.894174"
+    "updated_at": "2026-12-05 07:48:14.096623"
   },
   {
     "id": 10,
@@ -57,7 +57,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-13 09:43:01.277262"
+    "updated_at": "2026-12-10 17:14:19.629997"
   },
   {
     "id": 14,
@@ -69,7 +69,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-10 01:42:00.208403"
+    "updated_at": "2026-12-05 07:48:14.110300"
   },
   {
     "id": 17,
@@ -81,19 +81,19 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-11-10 01:42:00.223816"
+    "updated_at": "2026-12-05 07:48:14.097412"
   },
   {
     "id": 365,
     "guild_id": 889005510286786600,
     "user_id": 1045815013614559400,
-    "discord_name": "Olivia Newton",
+    "discord_name": "Olivia Reks (Newton)",
     "discord_username": "bdillon97",
     "rank": "Road Captain",
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-11-25 02:34:30",
-    "updated_at": "2026-11-22 18:58:46.897548"
+    "updated_at": "2026-12-09 01:48:47.281453"
   },
   {
     "id": 436,
@@ -105,7 +105,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-12-08 23:39:53",
-    "updated_at": "2026-11-10 02:34:22.180811"
+    "updated_at": "2026-12-05 07:48:14.112967"
   },
   {
     "id": 782,
@@ -117,7 +117,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-02-09 09:58:45",
-    "updated_at": "2026-11-10 01:42:00.213216"
+    "updated_at": "2026-12-05 07:48:14.102495"
   },
   {
     "id": 1000,
@@ -129,7 +129,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-03-22 05:15:09",
-    "updated_at": "2026-11-10 01:42:00.210583"
+    "updated_at": "2026-12-05 07:48:14.099311"
   },
   {
     "id": 1175,
@@ -141,7 +141,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-10 00:01:39",
-    "updated_at": "2026-11-10 01:42:00.223288"
+    "updated_at": "2026-12-05 07:48:14.095169"
   },
   {
     "id": 1178,
@@ -153,7 +153,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-14 03:21:03",
-    "updated_at": "2026-11-13 14:17:04.689387"
+    "updated_at": "2026-12-05 07:48:14.101854"
   },
   {
     "id": 1188,
@@ -165,7 +165,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-18 11:14:05",
-    "updated_at": "2026-11-10 01:42:00.213807"
+    "updated_at": "2026-12-05 07:48:14.103758"
   },
   {
     "id": 1189,
@@ -177,7 +177,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-18 11:14:23",
-    "updated_at": "2026-11-10 01:42:00.216954"
+    "updated_at": "2026-12-05 07:48:14.106913"
   },
   {
     "id": 1209,
@@ -189,7 +189,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-02 07:27:53",
-    "updated_at": "2026-11-10 01:42:00.219822"
+    "updated_at": "2026-12-05 07:48:14.108954"
   },
   {
     "id": 1237,
@@ -201,7 +201,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-05 00:35:46",
-    "updated_at": "2026-11-10 01:42:00.222162"
+    "updated_at": "2026-12-10 17:00:00.976739"
   },
   {
     "id": 1297,
@@ -213,7 +213,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-18 22:03:24",
-    "updated_at": "2026-11-15 22:43:59.770520"
+    "updated_at": "2026-12-10 15:43:00.081293"
   },
   {
     "id": 1321,
@@ -225,7 +225,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-20 06:50:39",
-    "updated_at": "2026-11-10 01:42:00.221039"
+    "updated_at": "2026-12-05 07:48:14.111036"
   },
   {
     "id": 1413,
@@ -237,7 +237,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-12 16:20:30",
-    "updated_at": "2026-11-13 13:08:13.794807"
+    "updated_at": "2026-12-10 16:19:48.700922"
   },
   {
     "id": 1416,
@@ -249,19 +249,19 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-16 12:07:57",
-    "updated_at": "2026-11-10 01:42:00.207851"
+    "updated_at": "2026-12-05 07:48:14.103121"
   },
   {
     "id": 1420,
     "guild_id": 889005510286786600,
     "user_id": 1537997564950089700,
-    "discord_name": "[𝐑𝐇𝐌𝐂] KcDaProblem",
+    "discord_name": "[𝐑𝐇𝐌𝐂] Kano",
     "discord_username": "j4xx.kryt",
     "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
+    "status": "LOA",
+    "is_on_loa": 1,
     "created_at": "2026-08-19 20:39:46",
-    "updated_at": "2026-11-13 08:28:23.604535"
+    "updated_at": "2026-12-10 15:29:14.564963"
   },
   {
     "id": 1452,
@@ -273,7 +273,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-25 18:59:35",
-    "updated_at": "2026-11-10 01:42:00.216380"
+    "updated_at": "2026-12-05 07:48:14.106325"
   },
   {
     "id": 1453,
@@ -285,31 +285,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-26 22:15:07",
-    "updated_at": "2026-11-10 01:42:00.221597"
-  },
-  {
-    "id": 1523,
-    "guild_id": 889005510286786600,
-    "user_id": 1105925237247316000,
-    "discord_name": "Raven \"Free Bird\" Wolfram",
-    "discord_username": "ravenmj420",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-09-05 13:43:46",
-    "updated_at": "2026-11-22 15:24:46.044383"
-  },
-  {
-    "id": 1524,
-    "guild_id": 889005510286786600,
-    "user_id": 1158839908966871000,
-    "discord_name": "Barry Wolfram",
-    "discord_username": "lactose.the.intolerant6969",
-    "rank": "Full Patch",
-    "status": "LOA",
-    "is_on_loa": 1,
-    "created_at": "2026-09-05 13:44:06",
-    "updated_at": "2026-11-29 21:51:50.341488"
+    "updated_at": "2026-12-05 07:48:14.111647"
   },
   {
     "id": 1525,
@@ -321,7 +297,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-09-05 13:44:18",
-    "updated_at": "2026-11-10 01:42:00.206732"
+    "updated_at": "2026-12-10 14:52:28.668665"
   },
   {
     "id": 1526,
@@ -333,7 +309,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-09-05 13:44:27",
-    "updated_at": "2026-11-10 01:42:00.219119"
+    "updated_at": "2026-12-10 15:58:35.216823"
   },
   {
     "id": 1567,
@@ -345,7 +321,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-09-06 16:37:50",
-    "updated_at": "2026-11-10 01:42:00.214898"
+    "updated_at": "2026-12-05 07:48:14.105030"
   },
   {
     "id": 1656,
@@ -357,6 +333,18 @@
     "status": "LOA",
     "is_on_loa": 1,
     "created_at": "2026-09-26 03:35:54",
-    "updated_at": "2026-11-14 22:21:55.858540"
+    "updated_at": "2026-12-10 14:54:24.924682"
+  },
+  {
+    "id": 1953,
+    "guild_id": 889005510286786600,
+    "user_id": 743661253351702500,
+    "discord_name": "𝕯𝖊𝖆𝖓.",
+    "discord_username": "crxwnofthxrns",
+    "rank": "Full Patch",
+    "status": "Active",
+    "is_on_loa": 0,
+    "created_at": "2026-12-06 01:23:14",
+    "updated_at": "2026-12-06 17:27:47.875749"
   }
 ]
