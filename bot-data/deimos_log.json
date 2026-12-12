@@ -1,5 +1,4 @@
 [
-  "2026-12-12 17:45:07,284 - utils.database - INFO - Database manager initialized with path: data/thanatos.db",
   "2026-12-12 17:45:07,284 - __main__ - INFO - Database manager initialized",
   "2026-12-12 17:45:07,285 - __main__ - INFO - Time parser initialized",
   "2026-12-12 17:45:07,285 - __main__ - INFO - LOA notification manager initialized",
@@ -198,5 +197,6 @@
   "2026-12-12 22:50:14,469 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 22:55:14,485 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-12 22:55:16,345 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 2f0896bfb6ab69707f49bb485d457bba.",
-  "2026-12-12 23:00:14,648 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-12 23:00:14,648 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-12 23:05:14,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
