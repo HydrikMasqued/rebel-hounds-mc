@@ -45,7 +45,11 @@ function mimeFor($path) {
         'svg'  => 'image/svg+xml',
         'mp4'  => 'video/mp4',
         'webm' => 'video/webm',
+        'mov'  => 'video/quicktime',
+        'mkv'  => 'video/x-matroska',
         'mp3'  => 'audio/mpeg',
+        'ogg'  => 'audio/ogg',
+        'wav'  => 'audio/wav',
         'txt'  => 'text/plain',
         'zip'  => 'application/zip',
     ];
@@ -195,35 +199,30 @@ if ($ext === 'html' || $ext === 'htm') {
     if ($dir === '.' || $dir === '') {
         $dir = '';
     }
-    $html = file_get_contents($path);
-    $html = preg_replace_callback(
-        '/(src|href)\s*=\s*["\']([^"\']+)["\']/i',
-        function ($m) use ($dir) {
-            $u = $m[2];
-            if ($u === '' ||
-                    preg_match('#^(https?:|mailto:|data:|javascript:|#)#i',
-                               $u)) {
-                return $m[0];
+    $rewrite = function ($m) use ($dir) {
+        $u = $m[2];
+        if ($u === '' ||
+                preg_match('#^(https?:|mailto:|data:|javascript:|#)#i',
+                           $u)) {
+            return $m[0];
+        }
+        $rel = str_replace('\\', '/', urldecode($u));
+        $path = ($dir === '' ? '' : $dir . '/') . $rel;
+        $parts = [];
+        foreach (explode('/', $path) as $seg) {
+            if ($seg === '' || $seg === '.') {
+                continue;
             }
-            $rel = str_replace('\\', '/', urldecode($u));
-            $path = ($dir === '' ? '' : $dir . '/') . $rel;
-            $parts = [];
-            foreach (explode('/', $path) as $seg) {
-                if ($seg === '' || $seg === '.') {
-                    continue;
-                }
-                if ($seg === '..') {
-                    array_pop($parts);
-                    continue;
-                }
-                $parts[] = $seg;
+            if ($seg === '..') {
+                array_pop($parts);
+                continue;
             }
-            $enc = rtrim(strtr(base64_encode(implode('/', $parts)),
-                               '+/', '-_'), '=');
-            return $m[1] . '="archive-view.php?f=' . $enc . '"';
-        },
-        $html);
-    header('Content-Type: text/html; charset=utf-8');
+            $parts[] = $seg;
+        }
+        $enc = rtrim(strtr(base64_encode(implode('/', $parts)),
+                           '+/', '-_'), '=');
+        return $m[1] . '="archive-view.php?f=' . $enc . '"';
+    };
     // slim back-link bar so opened archives are not a dead end
     $bar = '<div style="position:sticky;top:0;z-index:99;background:#141013;'
          . 'border-bottom:2px solid #D62D37;padding:11px 18px;'
@@ -231,13 +230,42 @@ if ($ext === 'html' || $ext === 'htm') {
          . '<a href="/portal-owner.html" style="color:#ef8a91;'
          . 'text-decoration:none;font-size:13px;letter-spacing:.6px">'
          . '&larr; BACK TO CHAT ARCHIVES</a></div>';
-    if (preg_match('/<body[^>]*>/i', $html, $m, PREG_OFFSET_CAPTURE)) {
-        $pos = $m[0][1] + strlen($m[0][0]);
-        $html = substr($html, 0, $pos) . $bar . substr($html, $pos);
-    } else {
-        $html = $bar . $html;
+    // Stream the page line by line. The largest exports are bigger than
+    // PHP's memory limit, so the file is never loaded whole.
+    $fh = fopen($path, 'rb');
+    if ($fh === false) {
+        http_response_code(500);
+        echo 'could not open the archive page';
+        exit;
     }
-    echo $html;
+    $probe = fread($fh, 65536);
+    $hasBody = is_string($probe)
+        && preg_match('/<body[^>]*>/i', $probe) === 1;
+    rewind($fh);
+    if (function_exists('set_time_limit')) {
+        @set_time_limit(300);
+    }
+    header('Content-Type: text/html; charset=utf-8');
+    $barDone = false;
+    if (!$hasBody) {
+        echo $bar;
+        $barDone = true;
+    }
+    while (($line = fgets($fh)) !== false) {
+        $out = preg_replace_callback(
+            '/(src|href)\s*=\s*["\']([^"\']+)["\']/i', $rewrite, $line);
+        if ($out === null) {
+            $out = $line;
+        }
+        if (!$barDone && preg_match('/<body[^>]*>/i', $out, $bm,
+                                    PREG_OFFSET_CAPTURE) === 1) {
+            $pos = $bm[0][1] + strlen($bm[0][0]);
+            $out = substr($out, 0, $pos) . $bar . substr($out, $pos);
+            $barDone = true;
+        }
+        echo $out;
+    }
+    fclose($fh);
     exit;
 }
 
