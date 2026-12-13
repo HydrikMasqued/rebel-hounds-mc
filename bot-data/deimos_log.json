@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:50,271 - cogs.web_dashboard - INFO - Dashboard web server listening on port 5028",
   "2026-12-13 05:01:50,272 - utils.tunnel - INFO - cloudflared tunnel starting",
   "2026-12-13 05:01:50,272 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
   "2026-12-13 05:01:50,277 - utils.checkin_database - INFO - Checkin database initialized",
@@ -198,5 +197,6 @@
   "2026-12-13 13:26:54,891 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 13:31:54,908 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 13:36:54,697 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 13:41:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 13:41:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 13:46:54,860 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
