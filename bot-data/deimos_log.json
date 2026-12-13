@@ -1,5 +1,4 @@
 [
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
@@ -198,5 +197,6 @@
   "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
   "2026-12-13 16:21:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 16:26:54,785 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 16:26:54,785 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 16:31:54,859 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
