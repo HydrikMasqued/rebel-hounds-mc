@@ -212,20 +212,35 @@ if ($action === 'restore' && $m === 'POST') {
     jout(['success' => true, 'restored' => $restored]);
 }
 
-/* ---- site settings (announcement banner) ---- */
+/* ---- site settings (announcement banner + seasonal theme) ---- */
 if ($action === 'settings') {
     if ($m === 'GET') {
-        jout(['announcement' => getSetting($pdo, 'announcement', ['enabled' => false, 'text' => ''])]);
+        jout([
+            'announcement' => getSetting($pdo, 'announcement', ['enabled' => false, 'text' => '']),
+            'theme' => getSetting($pdo, 'theme', ['mode' => 'none']),
+        ]);
     }
     if ($m === 'POST') {
         $raw = file_get_contents('php://input');
         $body = json_decode($raw, true);
-        if (!is_array($body) || !isset($body['announcement']) || !is_array($body['announcement'])) jerr('Invalid data');
-        $a = $body['announcement'];
-        $text = isset($a['text']) ? trim((string)$a['text']) : '';
-        if (function_exists('mb_substr')) $text = mb_substr($text, 0, 500); else $text = substr($text, 0, 500);
-        putSetting($pdo, 'announcement', ['enabled' => !empty($a['enabled']), 'text' => $text]);
-        logAdminAction($pdo, 'settings_update', 'Announcement ' . (empty($a['enabled']) ? 'disabled' : 'enabled') . ' (' . strlen($text) . ' chars)');
+        if (!is_array($body)) jerr('Invalid data');
+        $saved = [];
+        if (isset($body['announcement'])) {
+            if (!is_array($body['announcement'])) jerr('Invalid data');
+            $a = $body['announcement'];
+            $text = isset($a['text']) ? trim((string)$a['text']) : '';
+            if (function_exists('mb_substr')) $text = mb_substr($text, 0, 500); else $text = substr($text, 0, 500);
+            putSetting($pdo, 'announcement', ['enabled' => !empty($a['enabled']), 'text' => $text]);
+            $saved[] = 'announcement (' . (empty($a['enabled']) ? 'disabled' : 'enabled') . ')';
+        }
+        if (isset($body['theme'])) {
+            $mode = (is_array($body['theme']) && isset($body['theme']['mode'])) ? (string)$body['theme']['mode'] : (string)$body['theme'];
+            if (!in_array($mode, ['none', 'christmas', 'halloween'], true)) jerr('Invalid theme');
+            putSetting($pdo, 'theme', ['mode' => $mode]);
+            $saved[] = 'theme=' . $mode;
+        }
+        if (!$saved) jerr('Invalid data');
+        logAdminAction($pdo, 'settings_update', implode(', ', $saved));
         jout(['success' => true]);
     }
 }

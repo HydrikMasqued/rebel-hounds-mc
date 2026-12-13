@@ -195,6 +195,35 @@
             <div id="announcementMsg" style="font-size:0.78rem;"></div>
           </div>
         </div>
+        <div class="portal-section">
+          <h3 class="portal-section-title">BLOG ANNOUNCEMENTS (DEIMOS BOT)</h3>
+          <p style="font-size:0.78rem;color:var(--muted);margin:0 0 0.6rem;">When a blog is posted, the Deimos Bot announces it in this channel. Set it here or in Discord with <strong>/blogchannel</strong>. Channel ID: right-click the channel in Discord (Developer Mode) and Copy Channel ID.</p>
+          <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0.6rem;">
+            <input type="text" id="blogChannelId" placeholder="Discord channel ID (digits)" style="background:var(--dark-2);border:1px solid var(--border);color:var(--text);padding:0.5rem 0.7rem;border-radius:6px;font-size:0.85rem;">
+            <input type="text" id="blogPing" placeholder="Ping text (e.g. @everyone)" style="background:var(--dark-2);border:1px solid var(--border);color:var(--text);padding:0.5rem 0.7rem;border-radius:6px;font-size:0.85rem;">
+          </div>
+          <div style="margin-top:0.6rem;">
+            <input type="password" id="blogBotToken" placeholder="Deimos bot token (leave blank to keep current)" autocomplete="off" style="width:100%;background:var(--dark-2);border:1px solid var(--border);color:var(--text);padding:0.5rem 0.7rem;border-radius:6px;font-size:0.85rem;">
+            <div id="blogTokenStatus" style="font-size:0.72rem;color:var(--muted);margin-top:0.3rem;"></div>
+          </div>
+          <div style="display:flex;align-items:center;gap:1rem;margin-top:0.6rem;flex-wrap:wrap;">
+            <label style="font-size:0.8rem;color:var(--muted);display:flex;align-items:center;gap:0.4rem;"><input type="checkbox" id="blogEnabled"> Announcements enabled</label>
+            <button class="refresh-btn" id="saveBlogBtn" style="border-color:var(--primary);color:var(--primary);">Save Channel</button>
+            <button class="refresh-btn" id="testBlogBtn">Send Test</button>
+            <div id="blogMsg" style="font-size:0.78rem;"></div>
+          </div>
+        </div>
+        <div class="portal-section">
+          <h3 class="portal-section-title">SEASONAL THEME</h3>
+          <p style="font-size:0.78rem;color:var(--muted);margin:0 0 0.6rem;">Decorates the whole website with falling snow (Christmas) or bats and pumpkins (Halloween).</p>
+          <div style="display:flex;gap:1rem;align-items:center;flex-wrap:wrap;">
+            <label style="font-size:0.85rem;color:var(--text);display:flex;align-items:center;gap:0.4rem;"><input type="radio" name="siteTheme" value="none"> Off</label>
+            <label style="font-size:0.85rem;color:var(--text);display:flex;align-items:center;gap:0.4rem;"><input type="radio" name="siteTheme" value="christmas"> Christmas</label>
+            <label style="font-size:0.85rem;color:var(--text);display:flex;align-items:center;gap:0.4rem;"><input type="radio" name="siteTheme" value="halloween"> Halloween</label>
+            <button class="refresh-btn" id="saveThemeBtn" style="border-color:var(--primary);color:var(--primary);">Save Theme</button>
+            <div id="themeMsg" style="font-size:0.78rem;"></div>
+          </div>
+        </div>
       </div>
 
       <!-- Backup Tab -->
@@ -320,6 +349,7 @@
   </footer>
 
   <script src="auth-widget.js"></script>
+  <script src="theme.js?v=1"></script>
   <script src="portal.js?v=6"></script>
   <script src="track.js"></script>
   <script>
@@ -649,6 +679,22 @@
           var a = (d && d.announcement) ? d.announcement : {};
           document.getElementById('announcementText').value = a.text || '';
           document.getElementById('announcementEnabled').checked = !!a.enabled;
+          var mode = (d && d.theme && d.theme.mode) ? d.theme.mode : 'none';
+          var radio = document.querySelector('input[name="siteTheme"][value="' + mode + '"]');
+          if (radio) radio.checked = true;
+        }).catch(function() {});
+
+        fetch('api-blog-config.php?t=' + Date.now()).then(function(r) { return r.json(); }).then(function(d) {
+          if (d && !d.error) {
+            document.getElementById('blogChannelId').value = d.channel_id || '';
+            document.getElementById('blogPing').value = d.ping || '';
+            document.getElementById('blogEnabled').checked = d.enabled !== false;
+            var ts = document.getElementById('blogTokenStatus');
+            if (ts) {
+              if (d.token && d.token.configured) { ts.textContent = 'Bot token: configured (' + d.token.source + ').'; ts.style.color = 'var(--primary)'; }
+              else { ts.textContent = 'Bot token: NOT configured - paste the Deimos bot token below so announcements post as the bot.'; ts.style.color = '#e67e22'; }
+            }
+          }
         }).catch(function() {});
       }
 
@@ -705,6 +751,55 @@
       });
 
       document.getElementById('refreshSettings').addEventListener('click', loadSettings);
+
+      document.getElementById('saveBlogBtn').addEventListener('click', function() {
+        var msg = document.getElementById('blogMsg');
+        var channel = (document.getElementById('blogChannelId').value || '').trim();
+        var ping = (document.getElementById('blogPing').value || '').trim();
+        var token = (document.getElementById('blogBotToken').value || '').trim();
+        var enabled = document.getElementById('blogEnabled').checked;
+        if (enabled && !/^\d{15,22}$/.test(channel)) { msg.textContent = 'Channel ID must be 15-22 digits (right-click the channel in Discord, Copy Channel ID).'; msg.style.color = '#e74c3c'; return; }
+        var payload = { channel_id: channel, ping: ping, enabled: enabled };
+        if (token) payload.bot_token = token;
+        msg.textContent = 'Saving...'; msg.style.color = 'var(--muted)';
+        fetch('api-blog-config.php', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify(payload)
+        }).then(function(r) { return r.json(); }).then(function(d) {
+          if (d && d.error) { msg.textContent = d.error; msg.style.color = '#e74c3c'; return; }
+          msg.textContent = 'Blog channel saved.'; msg.style.color = 'var(--primary)';
+          if (token) document.getElementById('blogBotToken').value = '';
+          loadSettings();
+        }).catch(function() { msg.textContent = 'Save failed - try again.'; msg.style.color = '#e74c3c'; });
+      });
+
+      document.getElementById('testBlogBtn').addEventListener('click', function() {
+        var msg = document.getElementById('blogMsg');
+        msg.textContent = 'Sending test...'; msg.style.color = 'var(--muted)';
+        fetch('api-discord-test.php?t=' + Date.now()).then(function(r) { return r.json(); }).then(function(d) {
+          if (d && d.success) { msg.textContent = 'Test sent via ' + ((d.detail && d.detail.via) || 'bot') + ' - check Discord.'; msg.style.color = 'var(--primary)'; }
+          else {
+            var why = (d && d.detail && d.detail.reason) ? d.detail.reason : 'failed';
+            msg.textContent = 'Test failed: ' + why; msg.style.color = '#e74c3c';
+          }
+        }).catch(function() { msg.textContent = 'Test failed - try again.'; msg.style.color = '#e74c3c'; });
+      });
+
+      document.getElementById('saveThemeBtn').addEventListener('click', function() {
+        var msg = document.getElementById('themeMsg');
+        var checked = document.querySelector('input[name="siteTheme"]:checked');
+        var mode = checked ? checked.value : 'none';
+        msg.textContent = 'Saving...'; msg.style.color = 'var(--muted)';
+        fetch('api-admin.php?action=settings', {
+          method: 'POST', headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ theme: { mode: mode } })
+        }).then(function(r) { return r.json(); }).then(function(d) {
+          if (d && d.error) { msg.textContent = d.error; msg.style.color = '#e74c3c'; return; }
+          msg.textContent = 'Theme saved: ' + mode + '.'; msg.style.color = 'var(--primary)';
+          try { localStorage.setItem('rhmc_theme_mode', mode); } catch (e) {}
+          if (typeof window.__rhmcApplyTheme === 'function') window.__rhmcApplyTheme(mode);
+        }).catch(function() { msg.textContent = 'Save failed - try again.'; msg.style.color = '#e74c3c'; });
+      });
 
       /* ===== Backup / Restore ===== */
       function loadBackup() {
