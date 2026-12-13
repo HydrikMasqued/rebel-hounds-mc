@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:53,765 - utils.database - INFO - Initializing database tables",
   "2026-12-13 05:01:53,770 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-13 05:01:53,770 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
   "2026-12-13 05:01:53,771 - utils.database - INFO - Initializing database tables",
@@ -198,5 +197,6 @@
   "2026-12-13 14:46:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 14:51:54,929 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 14:56:54,744 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:01:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 15:01:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 15:06:54,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
