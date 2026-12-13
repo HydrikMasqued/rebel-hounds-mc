@@ -1,5 +1,4 @@
 [
-  "2026-12-12 17:45:13,497 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
   "2026-12-12 17:45:13,497 - utils.database - INFO - Initializing database tables",
   "2026-12-12 17:45:13,501 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-12 17:45:13,502 - __main__ - INFO - Database initialized for guild: RHMC Branches (ID: 1564805719717318787)",
@@ -198,5 +197,6 @@
   "2026-12-13 04:06:10,995 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-13 04:06:10,995 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-13 04:10:14,499 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 04:15:14,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 04:15:14,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 04:20:14,534 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
