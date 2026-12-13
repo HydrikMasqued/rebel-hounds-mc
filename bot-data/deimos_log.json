@@ -1,5 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
@@ -198,5 +197,6 @@
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/webhook/async_.py\", line 224, in request",
   "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
-  "2026-12-13 16:21:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 16:21:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 16:26:54,785 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
