@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:49,564 - utils.database - INFO - Database manager initialized with path: data/thanatos.db",
   "2026-12-13 05:01:49,564 - __main__ - INFO - Database manager initialized",
   "2026-12-13 05:01:49,565 - __main__ - INFO - Time parser initialized",
   "2026-12-13 05:01:49,565 - __main__ - INFO - LOA notification manager initialized",
@@ -198,5 +197,6 @@
   "2026-12-13 08:41:54,764 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 08:46:54,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 08:51:54,749 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 08:56:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 08:56:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 09:01:54,825 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
