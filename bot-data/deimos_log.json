@@ -1,8 +1,4 @@
 [
-  "2026-12-13 05:01:50,194 - __main__ - INFO - Successfully loaded cogs.city_checkin",
-  "2026-12-13 05:01:50,195 - utils.playtime_database - INFO - Playtime database manager initialized with path: data/playtime.db",
-  "2026-12-13 05:01:50,195 - utils.playtime_database - INFO - Initializing playtime database tables",
-  "2026-12-13 05:01:50,197 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-13 05:01:50,199 - utils.playtime_database - INFO - Database migration check complete",
   "2026-12-13 05:01:50,200 - utils.playtime_database - INFO - Playtime database tables initialized successfully",
   "2026-12-13 05:01:50,203 - utils.checkin_database - INFO - Checkin database initialized",
@@ -198,5 +194,9 @@
   "2026-12-13 11:51:54,763 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 11:56:54,801 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 12:01:54,826 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 12:06:54,764 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 12:06:54,764 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 12:10:04,509 - aiohttp.access - INFO - 104.152.52.112 [13/Dec/2026:12:10:04 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2026-12-13 12:10:04,692 - aiohttp.access - INFO - 104.152.52.101 [13/Dec/2026:12:10:04 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
+  "2026-12-13 12:10:04,966 - aiohttp.access - INFO - 104.152.52.101 [13/Dec/2026:12:10:04 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
+  "2026-12-13 12:11:54,979 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
