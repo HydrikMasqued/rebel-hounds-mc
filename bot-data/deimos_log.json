@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:50,182 - __main__ - INFO - Successfully loaded cogs.committees",
   "2026-12-13 05:01:50,183 - __main__ - INFO - Successfully loaded cogs.website_sync",
   "2026-12-13 05:01:50,187 - __main__ - INFO - Successfully loaded cogs.blog_channel",
   "2026-12-13 05:01:50,190 - cogs.city_checkin - INFO - City checkin cog initialized",
@@ -198,5 +197,6 @@
   "2026-12-13 11:23:38,015 - aiohttp.access - INFO - 127.0.0.1 [13/Dec/2026:11:23:38 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://producers-number-universal-previews.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
   "2026-12-13 11:26:54,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 11:31:54,974 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 11:36:54,822 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 11:36:54,822 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 11:41:54,791 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
