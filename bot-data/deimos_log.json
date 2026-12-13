@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:50,091 - __main__ - INFO - Database initialized in setup hook",
   "2026-12-13 05:01:50,095 - utils.loa_database - INFO - LOA database manager initialized with path: /home/container/data/loa.db",
   "2026-12-13 05:01:50,095 - cogs.loa_system - INFO - LOASystem cog initialized",
   "2026-12-13 05:01:50,095 - utils.loa_database - INFO - Initializing LOA database tables",
@@ -198,5 +197,6 @@
   "2026-12-13 09:31:54,747 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 09:36:54,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 09:41:54,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 09:46:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 09:46:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 09:51:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
