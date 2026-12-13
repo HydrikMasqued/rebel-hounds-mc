@@ -1,1 +1,29 @@
-[]
+[
+  {
+    "user_id": 743661253351702500,
+    "user_name": "crxwnofthxrns",
+    "vital_seconds": 18283,
+    "elyxir_seconds": 0,
+    "total_seconds": 18283,
+    "session_count": 2,
+    "discord_name": "𝕯𝖊𝖆𝖓."
+  },
+  {
+    "user_id": 399697875002458100,
+    "user_name": "lunaskribbs",
+    "vital_seconds": 18267,
+    "elyxir_seconds": 0,
+    "total_seconds": 18267,
+    "session_count": 1,
+    "discord_name": "Donna “ Luna “ Willow"
+  },
+  {
+    "user_id": 613414403131310100,
+    "user_name": "twistedjay98",
+    "vital_seconds": 4462,
+    "elyxir_seconds": 0,
+    "total_seconds": 4462,
+    "session_count": 1,
+    "discord_name": "twistedjay98"
+  }
+]

@@ -1,1 +1,18 @@
-[]
+[
+  {
+    "guild_id": 889005510286786600,
+    "user_id": 743661253351702500,
+    "user_name": "crxwnofthxrns",
+    "join_time": "2026-12-13T01:09:58.036041+00:00",
+    "created_at": "2026-12-13 01:09:58",
+    "channel_type": "vital"
+  },
+  {
+    "guild_id": 889005510286786600,
+    "user_id": 399697875002458100,
+    "user_name": "lunaskribbs",
+    "join_time": "2026-12-13T01:15:20.872893+00:00",
+    "created_at": "2026-12-13 01:15:20",
+    "channel_type": "vital"
+  }
+]
