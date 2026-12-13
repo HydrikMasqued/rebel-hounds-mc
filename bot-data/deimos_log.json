@@ -1,6 +1,4 @@
 [
-  "2026-12-12 17:45:08,084 - utils.api - INFO - Thanatos API running on port 8080",
-  "2026-12-12 17:45:08,084 - __main__ - INFO - API server started",
   "2026-12-12 17:45:09,232 - __main__ - INFO - Force synced 49 global slash command(s)",
   "2026-12-12 17:45:10,761 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2f0896bfb6ab69707f49bb485d457bba).",
   "2026-12-12 17:45:12,159 - utils.tunnel - INFO - panel tunnel is live: https://cathedral-throwing-thin-retrieval.trycloudflare.com",
@@ -198,5 +196,7 @@
   "2026-12-13 03:10:14,559 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 03:15:14,516 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 03:20:14,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 03:25:14,483 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 03:25:14,483 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 03:30:14,534 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 03:31:54,696 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 2f0896bfb6ab69707f49bb485d457bba."
 ]
