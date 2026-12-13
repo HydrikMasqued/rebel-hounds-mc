@@ -1,7 +1,4 @@
 [
-  "2026-12-13 05:01:50,279 - __main__ - INFO - API server started",
-  "2026-12-13 05:01:50,659 - __main__ - INFO - Force synced 50 global slash command(s)",
-  "2026-12-13 05:01:51,044 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b260d2f3ede1dc67984ff0d6d242b2d9).",
   "2026-12-13 05:01:53,429 - utils.tunnel - INFO - panel tunnel is live: https://producers-number-universal-previews.trycloudflare.com",
   "2026-12-13 05:01:53,430 - cogs.web_dashboard - INFO - dashboard address is now https://producers-number-universal-previews.trycloudflare.com",
   "2026-12-13 05:01:53,663 - __main__ - INFO - Gatekeeper#9516 has landed! (ID: 1408590443608019035)",
@@ -198,5 +195,8 @@
   "2026-12-13 14:01:54,852 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 14:06:54,997 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 14:11:54,839 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 14:16:54,831 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 14:16:54,831 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 14:21:42,535 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-13 14:21:42,535 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-13 14:21:54,785 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
