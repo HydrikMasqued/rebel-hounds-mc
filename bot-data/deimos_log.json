@@ -1,10 +1,4 @@
 [
-  "2026-12-12 17:45:13,392 - __main__ - INFO - Bot is ready and connected to 6 guild(s)",
-  "2026-12-12 17:45:13,393 - utils.database - INFO - Initializing database tables",
-  "2026-12-12 17:45:13,397 - utils.jobs - INFO - job 1797097513-8dc9 started: maintenance nightly backup + export retention",
-  "2026-12-12 17:45:13,459 - utils.backup - INFO - backup written: gatekeeper-2026-12-12-nightly.zip (466.9 KB, 12 database(s))",
-  "2026-12-12 17:45:13,486 - utils.database - INFO - Database tables initialized successfully",
-  "2026-12-12 17:45:13,487 - __main__ - INFO - Database initialized for guild: 𝐑𝐞𝐛𝐞𝐥 𝐇𝐨𝐮𝐧𝐝𝐬 𝐌𝐨𝐭𝐨𝐫𝐜𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 (ID: 889005510286786601)",
   "2026-12-12 17:45:13,487 - utils.database - INFO - Initializing database tables",
   "2026-12-12 17:45:13,497 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-12 17:45:13,497 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
@@ -198,5 +192,11 @@
   "2026-12-13 03:40:14,576 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 03:45:14,386 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 03:50:14,582 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 03:55:14,522 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 03:55:14,522 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 04:00:14,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 04:05:14,530 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 04:06:10,994 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 4462 seconds",
+  "2026-12-13 04:06:10,995 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 1h 14m",
+  "2026-12-13 04:06:10,995 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-13 04:06:10,995 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
