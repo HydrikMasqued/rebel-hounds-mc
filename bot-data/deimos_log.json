@@ -1,9 +1,4 @@
 [
-  "2026-12-13 05:01:53,770 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
-  "2026-12-13 05:01:53,771 - utils.database - INFO - Initializing database tables",
-  "2026-12-13 05:01:53,780 - utils.database - INFO - Database tables initialized successfully",
-  "2026-12-13 05:01:53,780 - __main__ - INFO - Database initialized for guild: RHMC Branches (ID: 1564805719717318787)",
-  "2026-12-13 05:01:53,780 - utils.database - INFO - Initializing database tables",
   "2026-12-13 05:01:53,784 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-13 05:01:53,785 - __main__ - INFO - Database initialized for guild: RHMC Development (ID: 1564805973367984128)",
   "2026-12-13 05:01:53,785 - utils.database - INFO - Initializing database tables",
@@ -198,5 +193,10 @@
   "2026-12-13 14:56:54,744 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 15:01:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 15:06:54,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:11:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 15:11:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 15:16:54,769 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 15:17:16,744 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 3334 seconds",
+  "2026-12-13 15:17:16,744 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 55m",
+  "2026-12-13 15:17:16,745 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-13 15:17:16,745 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
