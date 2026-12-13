@@ -1,5 +1,4 @@
 [
-  "2026-12-13 05:01:50,083 - utils.database - INFO - Initializing database tables",
   "2026-12-13 05:01:50,086 - utils.database - INFO - Shared database connection established",
   "2026-12-13 05:01:50,091 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-13 05:01:50,091 - __main__ - INFO - Database initialized in setup hook",
@@ -198,5 +197,6 @@
   "2026-12-13 09:16:54,792 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 09:21:54,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 09:26:54,777 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 09:31:54,747 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 09:31:54,747 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 09:36:54,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
