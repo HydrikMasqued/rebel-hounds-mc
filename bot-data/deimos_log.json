@@ -1,6 +1,4 @@
 [
-  "2026-12-12 17:45:13,502 - __main__ - INFO - Database initialized for guild: RHMC Branches (ID: 1564805719717318787)",
-  "2026-12-12 17:45:13,502 - utils.database - INFO - Initializing database tables",
   "2026-12-12 17:45:13,505 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-12 17:45:13,505 - __main__ - INFO - Database initialized for guild: RHMC Development (ID: 1564805973367984128)",
   "2026-12-12 17:45:13,506 - utils.database - INFO - Initializing database tables",
@@ -198,5 +196,7 @@
   "2026-12-13 04:15:14,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 04:20:14,534 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 04:25:14,579 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 04:30:14,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 04:30:14,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-13 04:32:59,754 - aiohttp.access - INFO - 127.0.0.1 [13/Dec/2026:04:32:59 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-13 04:35:14,489 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
