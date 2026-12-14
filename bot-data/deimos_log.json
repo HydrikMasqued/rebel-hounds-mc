@@ -1,5 +1,4 @@
 [
-  "2026-12-13 19:51:54,811 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 19:56:54,879 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 20:01:53,694 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-13 20:01:54,709 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
@@ -198,5 +197,6 @@
   "2026-12-14 07:17:56,571 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-14 07:21:55,095 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 07:26:54,924 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 07:31:54,883 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 07:31:54,883 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 07:36:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
