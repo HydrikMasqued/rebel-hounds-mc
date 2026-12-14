@@ -1,6 +1,4 @@
 [
-  "2026-12-13 11:11:54,783 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 11:16:54,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 11:18:06,684 - aiohttp.access - INFO - 127.0.0.1 [13/Dec/2026:11:18:06 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\"",
   "2026-12-13 11:20:35,922 - aiohttp.access - INFO - 127.0.0.1 [13/Dec/2026:11:20:35 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-12-13 11:21:54,791 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-13 23:41:54,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 23:46:54,856 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 23:51:54,740 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 23:56:54,909 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-13 23:56:54,909 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 00:01:53,678 - cogs.city_checkin - INFO - Weekly check-in reset - new week calendars posted (old weeks archived in DB) — reset weekday 0, 00:00 UTC",
+  "2026-12-14 00:01:54,899 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
