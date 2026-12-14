@@ -1,9 +1,4 @@
 [
-  "2026-12-13 19:16:54,920 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 19:21:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 19:26:54,752 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 19:31:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 19:36:54,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 19:41:54,931 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 19:42:45,825 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-13 19:46:54,975 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-14 06:56:54,970 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 07:01:54,976 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 07:06:54,900 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 07:11:54,836 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 07:11:54,836 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 07:16:54,925 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 07:17:56,570 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 4015 seconds",
+  "2026-12-14 07:17:56,570 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 1h 6m",
+  "2026-12-14 07:17:56,571 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-14 07:17:56,571 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
