@@ -1,6 +1,4 @@
 [
-  "2026-12-13 20:01:54,709 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
-  "2026-12-13 20:01:54,824 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 20:01:55,800 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-13 20:01:56,662 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-13 20:01:57,419 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
@@ -198,5 +196,7 @@
   "2026-12-14 07:31:54,883 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 07:36:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 07:41:55,022 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 07:46:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 07:46:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 07:51:55,031 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 07:53:14,423 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9."
 ]
