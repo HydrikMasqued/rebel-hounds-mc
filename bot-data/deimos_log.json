@@ -1,5 +1,4 @@
 [
-  "2026-12-14 05:19:20,613 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-14 05:21:54,826 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 05:22:54,818 - utils.playtime_database - INFO - Started vital session for user 1425481575419613376 in guild 889005510286786601",
   "2026-12-14 05:22:54,819 - cogs.playtime_tracker - INFO - Started vital playtime tracking for swizzy188 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
@@ -198,5 +197,6 @@
   "2026-12-14 15:46:54,999 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 15:51:55,037 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 15:56:55,256 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 16:01:55,111 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 16:01:55,111 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 16:06:55,011 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
