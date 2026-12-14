@@ -1,5 +1,4 @@
 [
-  "2026-12-13 23:56:54,909 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 00:01:53,678 - cogs.city_checkin - INFO - Weekly check-in reset - new week calendars posted (old weeks archived in DB) — reset weekday 0, 00:00 UTC",
   "2026-12-14 00:01:54,899 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 00:06:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-14 11:36:55,037 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 11:41:54,941 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 11:46:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 11:51:54,935 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 11:51:54,935 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 11:56:54,984 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
