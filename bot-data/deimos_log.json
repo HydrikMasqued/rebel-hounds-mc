@@ -1,7 +1,4 @@
 [
-  "2026-12-14 02:37:57,784 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 1h 14m",
-  "2026-12-14 02:37:57,784 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-14 02:37:57,784 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-14 02:41:54,841 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 02:44:00,125 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-14 02:46:54,779 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-14 13:46:54,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 13:51:54,902 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 13:54:14,786 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-14 13:56:54,994 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 13:56:54,994 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 14:01:28,416 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-14 14:01:28,416 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-14 14:01:54,871 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
