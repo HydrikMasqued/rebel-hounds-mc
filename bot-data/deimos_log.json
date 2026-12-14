@@ -1,7 +1,4 @@
 [
-  "2026-12-13 15:36:55,070 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:41:54,973 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:46:54,723 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 15:51:54,958 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 15:56:54,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 16:01:54,820 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-14 04:16:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 04:21:54,991 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 04:26:54,851 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 04:31:54,873 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 04:31:54,873 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 04:36:18,156 - utils.playtime_database - INFO - Started vital session for user 1425481575419613376 in guild 889005510286786601",
+  "2026-12-14 04:36:18,156 - cogs.playtime_tracker - INFO - Started vital playtime tracking for swizzy188 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-14 04:36:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
