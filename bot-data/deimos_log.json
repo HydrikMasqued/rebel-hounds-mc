@@ -1,6 +1,4 @@
 [
-  "2026-12-13 16:06:54,790 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 16:11:54,786 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 16:16:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 16:17:19,163 - utils.loa_notifications - INFO - Updated membership status for Denis Mack (ID: 613414403131310092) - LOA: True",
   "2026-12-13 16:17:19,164 - utils.admin_channel - WARNING - Configured channel 1336076859166691449 no longer exists in guild 889005510286786601 - falling back",
@@ -198,5 +196,7 @@
   "2026-12-14 04:36:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 04:41:54,752 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 04:46:54,824 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 04:51:54,768 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 04:51:54,768 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 04:54:37,924 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-14 04:56:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
