@@ -1,9 +1,4 @@
 [
-  "2026-12-13 14:56:54,744 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:01:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:06:54,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:11:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-13 15:16:54,769 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-13 15:17:16,744 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 3334 seconds",
   "2026-12-13 15:17:16,744 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 55m",
   "2026-12-13 15:17:16,745 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
@@ -198,5 +193,10 @@
   "2026-12-14 03:21:54,919 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 03:26:54,817 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 03:31:54,824 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 03:36:54,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 03:36:54,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 03:41:43,761 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 5363 seconds",
+  "2026-12-14 03:41:43,761 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 1h 29m",
+  "2026-12-14 03:41:43,762 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-14 03:41:43,762 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-14 03:41:54,815 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
