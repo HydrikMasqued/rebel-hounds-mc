@@ -1,11 +1,4 @@
 [
-  "    await item.callback(interaction)",
-  "  File \"/home/container/cogs/loa_system.py\", line 202, in confirm_btn",
-  "    await interaction.response.edit_message(embed=embed, view=self)",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/interactions.py\", line 1234, in edit_message",
-  "    data = await adapter.create_interaction_response(",
-  "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/webhook/async_.py\", line 224, in request",
   "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
   "2026-12-13 16:21:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +191,12 @@
   "2026-12-14 05:01:55,022 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 05:06:55,013 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 05:11:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 05:16:54,813 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-14 05:16:54,813 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 05:19:20,612 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 2582 seconds",
+  "2026-12-14 05:19:20,613 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 0h 43m",
+  "2026-12-14 05:19:20,613 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-14 05:19:20,613 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-14 05:21:54,826 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-14 05:22:54,818 - utils.playtime_database - INFO - Started vital session for user 1425481575419613376 in guild 889005510286786601",
+  "2026-12-14 05:22:54,819 - cogs.playtime_tracker - INFO - Started vital playtime tracking for swizzy188 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
