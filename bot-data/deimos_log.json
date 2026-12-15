@@ -1,12 +1,4 @@
 [
-  "2026-12-14 20:36:54,837 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 20:41:54,909 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 20:46:54,861 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 20:48:29,056 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-14 20:51:54,915 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 20:56:54,948 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 21:01:55,078 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 21:06:55,080 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 21:11:54,913 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 21:16:54,917 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 21:21:55,286 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +190,13 @@
   "2026-12-15 05:52:34,068 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-15 05:52:35,298 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
   "2026-12-15 05:56:55,048 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 06:01:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-15 06:01:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 06:06:18,924 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:18 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:18,986 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:18 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:19,029 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:19 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:19,030 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:19 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:19,031 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:19 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:19,031 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:19 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:19,072 - aiohttp.access - INFO - 194.88.98.86 [15/Dec/2026:06:06:19 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-15 06:06:54,864 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
