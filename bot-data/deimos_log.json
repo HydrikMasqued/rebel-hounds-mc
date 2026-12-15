@@ -1,6 +1,4 @@
 [
-  "2026-12-15 07:36:55,053 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 07:41:55,029 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 07:46:54,893 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 07:51:54,975 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 07:56:55,162 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-15 20:16:54,908 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 20:21:54,897 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 20:26:54,954 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 20:31:54,836 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-15 20:31:54,836 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 20:34:53,986 - cogs.events - INFO - event #1 purged (retention window over)",
+  "2026-12-15 20:36:54,856 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
