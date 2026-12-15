@@ -1,15 +1,4 @@
 [
-  "2026-12-14 13:06:55,012 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:11:55,038 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:16:55,079 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:21:55,154 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:26:55,475 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:31:55,136 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:36:55,147 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:41:55,175 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:46:54,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:51:54,902 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-14 13:54:14,786 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-14 13:56:54,994 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-14 14:01:28,416 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-14 14:01:28,416 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
@@ -198,5 +187,16 @@
   "2026-12-15 00:26:54,815 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 00:31:53,769 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-15 00:31:54,939 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 00:36:55,048 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-15 00:36:55,048 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 00:39:48,399 - utils.playtime_database - INFO - Started vital session for user 1045815013614559313 in guild 889005510286786601",
+  "2026-12-15 00:39:48,399 - cogs.playtime_tracker - INFO - Started vital playtime tracking for bdillon97 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-15 00:39:56,984 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
+  "2026-12-15 00:39:56,984 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-15 00:40:01,965 - utils.playtime_database - INFO - Started vital session for user 1425481575419613376 in guild 889005510286786601",
+  "2026-12-15 00:40:01,965 - cogs.playtime_tracker - INFO - Started vital playtime tracking for swizzy188 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-15 00:40:06,666 - utils.playtime_database - INFO - Started vital session for user 743661253351702579 in guild 889005510286786601",
+  "2026-12-15 00:40:06,666 - cogs.playtime_tracker - INFO - Started vital playtime tracking for crxwnofthxrns in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-15 00:40:08,170 - utils.playtime_database - INFO - Started vital session for user 399697875002458122 in guild 889005510286786601",
+  "2026-12-15 00:40:08,170 - cogs.playtime_tracker - INFO - Started vital playtime tracking for lunaskribbs in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-15 00:41:54,825 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
