@@ -1,10 +1,4 @@
 [
-  "Traceback (most recent call last):",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
-  "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-  "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
   "      ^",
@@ -198,5 +192,11 @@
   "2026-12-15 01:31:55,072 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 01:36:54,971 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 01:41:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 01:46:54,835 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-15 01:46:54,835 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 01:50:15,683 - utils.playtime_database - INFO - Ended vital session for user 743661253351702579: 4209 seconds",
+  "2026-12-15 01:50:15,683 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for crxwnofthxrns: 1h 10m",
+  "2026-12-15 01:50:15,684 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-15 01:50:15,684 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-15 01:51:54,736 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 01:52:34,866 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9."
 ]
