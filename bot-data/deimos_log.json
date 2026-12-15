@@ -1,9 +1,4 @@
 [
-  "2026-12-15 09:56:54,992 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 09:56:56,834 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-15 10:01:54,970 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 10:06:55,369 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 10:11:55,332 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 10:16:54,954 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 10:21:54,898 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 10:26:54,883 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-15 22:01:41,209 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-15 22:01:54,878 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 22:06:55,067 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 22:11:54,949 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-15 22:11:54,949 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 22:16:55,150 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-15 22:17:33,548 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 1804 seconds",
+  "2026-12-15 22:17:33,548 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 0h 30m",
+  "2026-12-15 22:17:33,548 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-15 22:17:33,548 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
