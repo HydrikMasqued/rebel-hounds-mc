@@ -1,7 +1,4 @@
 [
-  "2026-12-16 09:41:54,967 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 09:46:54,944 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 09:48:50,389 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-16 09:51:54,834 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 09:56:54,963 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 10:01:54,982 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-16 20:31:55,040 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 20:36:55,452 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 20:41:54,950 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 20:46:55,045 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-16 20:46:55,045 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 20:49:06,018 - aiohttp.access - INFO - 85.217.140.33 [16/Dec/2026:20:49:06 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-16 20:49:06,043 - aiohttp.access - INFO - 85.217.140.33 [16/Dec/2026:20:49:06 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-16 20:51:54,958 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
