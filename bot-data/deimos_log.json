@@ -1,7 +1,4 @@
 [
-  "2026-12-15 19:01:54,931 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 19:06:54,876 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 19:11:54,824 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 19:13:43,486 - aiohttp.access - INFO - 85.217.140.19 [15/Dec/2026:19:13:43 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-15 19:13:43,542 - aiohttp.access - INFO - 85.217.140.19 [15/Dec/2026:19:13:43 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-15 19:16:54,853 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-16 05:31:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 05:36:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 05:41:54,852 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 05:44:13,931 - aiohttp.access - INFO - 69.5.169.133 [16/Dec/2026:05:44:13 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\""
+  "2026-12-16 05:44:13,931 - aiohttp.access - INFO - 69.5.169.133 [16/Dec/2026:05:44:13 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-16 05:46:54,818 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 05:47:36,475 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-16 05:49:25,267 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9."
 ]
