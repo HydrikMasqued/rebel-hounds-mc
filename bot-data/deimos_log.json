@@ -1,9 +1,4 @@
 [
-  "2026-12-15 20:10:20,805 - utils.playtime_database - INFO - Started vital session for user 1045815013614559313 in guild 889005510286786601",
-  "2026-12-15 20:10:20,805 - cogs.playtime_tracker - INFO - Started vital playtime tracking for bdillon97 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-15 20:11:54,912 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 20:16:54,908 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-15 20:21:54,897 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 20:26:54,954 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 20:31:54,836 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-15 20:34:53,986 - cogs.events - INFO - event #1 purged (retention window over)",
@@ -198,5 +193,10 @@
   "2026-12-16 06:16:54,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 06:21:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 06:26:55,101 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 06:31:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-16 06:31:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 06:34:29,648 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 20821 seconds",
+  "2026-12-16 06:34:29,648 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 5h 47m",
+  "2026-12-16 06:34:29,648 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-16 06:34:29,649 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-16 06:36:54,886 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
