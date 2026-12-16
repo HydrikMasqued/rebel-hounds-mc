@@ -1,9 +1,4 @@
 [
-  "2026-12-16 05:52:03,092 - aiohttp.access - INFO - 77.67.26.125 [16/Dec/2026:05:52:03 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-16 05:52:03,093 - aiohttp.access - INFO - 77.67.26.125 [16/Dec/2026:05:52:03 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-16 05:52:03,093 - aiohttp.access - INFO - 77.67.26.125 [16/Dec/2026:05:52:03 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-16 05:52:03,094 - aiohttp.access - INFO - 77.67.26.125 [16/Dec/2026:05:52:03 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-16 05:52:03,118 - aiohttp.access - INFO - 77.67.26.125 [16/Dec/2026:05:52:03 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-16 05:56:54,788 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 06:01:54,890 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 06:06:55,122 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-16 16:59:36,500 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
   "2026-12-16 16:59:36,500 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-16 17:01:55,205 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 17:06:55,086 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-16 17:06:55,086 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 17:11:54,971 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 17:12:40,954 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 784 seconds",
+  "2026-12-16 17:12:40,955 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 0h 13m",
+  "2026-12-16 17:12:40,955 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-16 17:12:40,955 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
