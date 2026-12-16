@@ -1,5 +1,4 @@
 [
-  "2026-12-15 16:17:23,666 - cogs.loa_system - INFO - Expiring 1 LOA(s)",
   "2026-12-15 16:17:23,671 - utils.loa_notifications - INFO - Updated membership status for Denis Mack (ID: 613414403131310092) - LOA: False",
   "2026-12-15 16:17:24,316 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
   "2026-12-15 16:17:24,873 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
@@ -198,5 +197,6 @@
   "2026-12-16 02:31:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 02:36:54,755 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 02:41:54,899 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 02:46:54,978 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-16 02:46:54,978 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-16 02:51:55,003 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
