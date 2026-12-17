@@ -1,6 +1,4 @@
 [
-  "2026-12-16 22:28:56,113 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for bdillon97: 0h 1m",
-  "2026-12-16 22:28:56,113 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-16 22:28:56,113 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-16 22:31:54,851 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 22:34:20,217 - utils.playtime_database - INFO - Started vital session for user 1045815013614559313 in guild 889005510286786601",
@@ -198,5 +196,7 @@
   "2026-12-17 08:41:54,960 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 08:46:55,004 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 08:51:55,034 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 08:56:54,950 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 08:56:54,950 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 08:59:17,044 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-17 09:01:54,886 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
