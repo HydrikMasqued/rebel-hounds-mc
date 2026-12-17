@@ -1,8 +1,4 @@
 [
-  "2026-12-16 23:54:53,955 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-16 23:54:53,956 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-16 23:54:53,957 - utils.playtime_database - INFO - Recorded weekly notification for user 1045815013614559313 in guild 889005510286786601 (week 2026-51)",
-  "2026-12-16 23:54:53,957 - cogs.playtime_tracker - INFO - User bdillon97 reached 4h weekly requirement!",
   "2026-12-16 23:54:54,261 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-16 23:54:54,261 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-16 23:54:56,832 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
@@ -198,5 +194,9 @@
   "2026-12-17 11:21:54,817 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 11:26:54,826 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 11:31:55,242 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 11:36:55,001 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 11:36:55,001 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 11:41:54,900 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 11:42:19,052 - aiohttp.access - INFO - 104.152.52.227 [17/Dec/2026:11:42:19 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2026-12-17 11:42:19,238 - aiohttp.access - INFO - 104.152.52.219 [17/Dec/2026:11:42:19 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
+  "2026-12-17 11:42:19,512 - aiohttp.access - INFO - 104.152.52.219 [17/Dec/2026:11:42:19 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\""
 ]
