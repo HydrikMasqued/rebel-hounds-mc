@@ -1,8 +1,4 @@
 [
-  "2026-12-16 19:06:54,950 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 19:11:55,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 19:16:55,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-16 19:19:42,649 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-16 19:21:54,988 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 19:26:54,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 19:31:54,873 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +194,9 @@
   "2026-12-17 04:48:42,244 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-17 04:48:42,244 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-17 04:51:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 04:56:55,011 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 04:56:55,011 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 05:01:53,667 - utils.jobs - INFO - job 1797483713-415e started: maintenance nightly backup + export retention",
+  "2026-12-17 05:01:53,837 - utils.backup - INFO - backup written: gatekeeper-2026-12-17-nightly.zip (678.0 KB, 12 database(s))",
+  "2026-12-17 05:01:53,839 - utils.backup - INFO - retention: pruned old export chat-20261116-2134",
+  "2026-12-17 05:01:54,964 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
