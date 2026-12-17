@@ -1,6 +1,4 @@
 [
-  "2026-12-16 23:54:56,832 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
-  "2026-12-16 23:56:55,120 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 00:01:55,058 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 00:02:28,277 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-17 00:02:28,277 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
@@ -198,5 +196,7 @@
   "2026-12-17 11:42:19,238 - aiohttp.access - INFO - 104.152.52.219 [17/Dec/2026:11:42:19 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
   "2026-12-17 11:42:19,512 - aiohttp.access - INFO - 104.152.52.219 [17/Dec/2026:11:42:19 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
   "2026-12-17 11:46:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 11:51:55,008 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 11:51:55,008 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 11:55:57,338 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-17 11:56:54,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
