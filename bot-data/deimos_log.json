@@ -1,5 +1,4 @@
 [
-  "2026-12-17 07:26:54,737 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 07:31:54,821 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 07:36:54,852 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 07:41:54,835 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-17 20:21:54,971 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 20:26:55,461 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 20:31:55,129 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 20:36:54,965 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 20:36:54,965 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 20:41:54,910 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
