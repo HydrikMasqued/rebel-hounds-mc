@@ -1,6 +1,4 @@
 [
-  "2026-12-16 23:44:47,143 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-16 23:46:54,790 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 23:51:54,830 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-16 23:53:05,412 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 6784 seconds",
   "2026-12-16 23:53:05,412 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 1h 53m",
@@ -198,5 +196,7 @@
   "2026-12-17 10:41:55,356 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 10:46:55,258 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 10:51:54,761 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 10:56:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-17 10:56:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-17 11:01:51,360 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-17 11:01:54,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
