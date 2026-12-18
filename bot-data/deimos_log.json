@@ -1,14 +1,4 @@
 [
-  "2026-12-17 16:51:05,480 - aiohttp.access - INFO - 66.132.172.197 [17/Dec/2026:16:51:05 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-17 16:51:41,141 - aiohttp.access - INFO - 66.132.172.197 [17/Dec/2026:16:51:41 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
-  "2026-12-17 16:51:42,496 - aiohttp.access - INFO - 66.132.172.197 [17/Dec/2026:16:51:42 +0000] \"GET /robots.txt HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-17 16:51:55,126 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 16:56:54,861 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 17:01:54,877 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 17:02:28,136 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-17 17:06:55,051 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 17:11:54,921 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 17:16:54,813 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 17:21:54,812 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 17:26:54,955 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 17:31:54,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +188,15 @@
   "2026-12-18 03:25:00,498 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-18 03:25:00,498 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-18 03:26:54,884 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 03:31:54,974 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 03:31:54,974 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 03:36:54,755 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 03:37:37,955 - utils.playtime_database - INFO - Ended vital session for user 391042658912567296: 7732 seconds",
+  "2026-12-18 03:37:37,956 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 2h 8m",
+  "2026-12-18 03:37:37,956 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-18 03:37:37,956 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-18 03:37:37,957 - utils.playtime_database - INFO - Recorded weekly notification for user 391042658912567296 in guild 889005510286786601 (week 2026-51)",
+  "2026-12-18 03:37:37,957 - cogs.playtime_tracker - INFO - User d.bennett31 reached 4h weekly requirement!",
+  "2026-12-18 03:37:38,195 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-18 03:37:38,195 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-18 03:37:39,355 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073"
 ]
