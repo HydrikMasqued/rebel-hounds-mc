@@ -1,5 +1,4 @@
 [
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
@@ -198,5 +197,6 @@
   "2026-12-18 02:58:30,114 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-18 03:01:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 03:06:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 03:11:54,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 03:11:54,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 03:16:54,715 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
