@@ -1,9 +1,4 @@
 [
-  "2026-12-17 16:21:54,913 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 16:26:54,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 16:31:55,031 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 16:36:54,938 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 16:40:39,217 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-17 16:41:55,225 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 16:45:41,275 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
   "2026-12-17 16:45:41,275 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
@@ -198,5 +193,10 @@
   "2026-12-18 02:36:54,745 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 02:41:21,395 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-18 02:41:21,396 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-18 02:41:55,189 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 02:41:55,189 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 02:46:54,903 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 02:48:05,163 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 6799 seconds",
+  "2026-12-18 02:48:05,164 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 1h 53m",
+  "2026-12-18 02:48:05,164 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-18 02:48:05,164 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
