@@ -1,8 +1,4 @@
 [
-  "2026-12-18 03:56:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 04:00:21,462 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-18 04:01:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 04:06:54,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 04:09:00,591 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 12326 seconds",
   "2026-12-18 04:09:00,592 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 3h 25m",
   "2026-12-18 04:09:00,592 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
@@ -198,5 +194,9 @@
   "2026-12-18 16:36:54,938 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 16:41:54,955 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 16:46:54,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 16:51:54,850 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 16:51:54,850 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 16:56:27,691 - utils.loa_notifications - INFO - Updated membership status for William Xander Reks (ID: 367316570180943892) - LOA: True",
+  "2026-12-18 16:56:28,582 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
+  "2026-12-18 16:56:28,928 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
+  "2026-12-18 16:56:54,879 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
