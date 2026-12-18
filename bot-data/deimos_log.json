@@ -1,9 +1,4 @@
 [
-  "2026-12-17 17:51:54,871 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 17:56:54,926 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 18:01:54,880 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 18:06:54,870 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-17 18:09:43,646 - utils.playtime_database - INFO - Started vital session for user 287694223707340800 in guild 889005510286786601",
   "2026-12-17 18:09:43,646 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-17 18:11:54,953 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 18:16:54,964 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-18 03:51:54,694 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 03:56:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 04:00:21,462 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-18 04:01:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 04:01:54,778 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 04:06:54,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 04:09:00,591 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 12326 seconds",
+  "2026-12-18 04:09:00,592 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 3h 25m",
+  "2026-12-18 04:09:00,592 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-18 04:09:00,592 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
