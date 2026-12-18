@@ -1,6 +1,4 @@
 [
-  "2026-12-17 23:34:57,681 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-17 23:34:57,681 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-17 23:36:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 23:41:54,898 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-17 23:46:54,969 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-18 10:26:55,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 10:29:12,610 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-18 10:31:54,924 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 10:36:54,811 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 10:36:54,811 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 10:41:54,873 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 10:44:40,844 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9."
 ]
