@@ -1,5 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
@@ -198,5 +197,6 @@
   "2026-12-18 02:58:30,114 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-18 02:58:30,114 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-18 03:01:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 03:06:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-18 03:06:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-18 03:11:54,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
