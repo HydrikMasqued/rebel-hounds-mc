@@ -1,9 +1,4 @@
 [
-  "2026-12-19 09:36:54,857 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 09:41:54,746 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 09:46:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 09:51:54,751 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 09:56:54,741 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:01:54,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:06:54,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:11:54,810 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-19 22:49:27,682 - cogs.church_tracker - INFO - Church: thorikan joined the Roundtable VC (session 13)",
   "2026-12-19 22:51:54,867 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 22:53:32,947 - utils.church_database - INFO - Opened church interval for wicked1667 in session 13",
-  "2026-12-19 22:53:32,948 - cogs.church_tracker - INFO - Church: wicked1667 joined the Roundtable VC (session 13)"
+  "2026-12-19 22:53:32,948 - cogs.church_tracker - INFO - Church: wicked1667 joined the Roundtable VC (session 13)",
+  "2026-12-19 22:56:35,957 - utils.church_database - INFO - Opened church interval for rushy313 in session 13",
+  "2026-12-19 22:56:35,957 - cogs.church_tracker - INFO - Church: rushy313 joined the Roundtable VC (session 13)",
+  "2026-12-19 22:56:55,237 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-19 22:57:48,726 - utils.church_database - INFO - Closed church interval for user 294127733401976832 after 72s",
+  "2026-12-19 22:57:48,727 - cogs.church_tracker - INFO - Church: rushy313 left the Roundtable VC after 1m 12s (session 13)"
 ]
