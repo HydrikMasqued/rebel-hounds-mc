@@ -1,7 +1,4 @@
 [
-  "2026-12-18 14:21:55,126 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 14:26:55,025 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-18 14:31:54,887 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 14:36:54,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 14:41:54,965 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-18 14:46:54,931 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-19 03:01:54,988 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 03:06:54,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 03:11:54,684 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 03:16:54,709 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-19 03:16:54,709 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-19 03:20:03,303 - aiohttp.access - INFO - 127.0.0.1 [19/Dec/2026:03:20:03 +0000] \"HEAD / HTTP/1.1\" 200 155 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
+  "2026-12-19 03:20:03,400 - aiohttp.access - INFO - 127.0.0.1 [19/Dec/2026:03:20:03 +0000] \"HEAD / HTTP/1.1\" 200 155 \"http://engineers-assisted-robust-invitations.trycloudflare.com\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
+  "2026-12-19 03:21:54,737 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
