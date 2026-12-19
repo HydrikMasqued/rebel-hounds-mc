@@ -1,7 +1,4 @@
 [
-  "2026-12-19 10:26:54,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 10:31:54,922 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 10:36:54,829 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:41:54,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:46:54,730 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:51:54,816 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-19 23:08:46,265 - cogs.church_tracker - INFO - Church: snow3976 joined the Roundtable VC (session 13)",
   "2026-12-19 23:09:24,495 - utils.church_database - INFO - Opened church interval for d.bennett31 in session 13",
   "2026-12-19 23:09:24,496 - cogs.church_tracker - INFO - Church: d.bennett31 joined the Roundtable VC (session 13)",
-  "2026-12-19 23:11:54,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-19 23:11:54,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-19 23:16:54,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-19 23:19:16,315 - utils.church_database - INFO - Opened church interval for nr1dishwasher in session 13",
+  "2026-12-19 23:19:16,316 - cogs.church_tracker - INFO - Church: nr1dishwasher joined the Roundtable VC (session 13)"
 ]
