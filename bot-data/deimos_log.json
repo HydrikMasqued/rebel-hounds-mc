@@ -1,5 +1,4 @@
 [
-  "2026-12-19 10:01:54,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:06:54,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:11:54,810 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 10:16:55,239 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-19 22:56:35,957 - cogs.church_tracker - INFO - Church: rushy313 joined the Roundtable VC (session 13)",
   "2026-12-19 22:56:55,237 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 22:57:48,726 - utils.church_database - INFO - Closed church interval for user 294127733401976832 after 72s",
-  "2026-12-19 22:57:48,727 - cogs.church_tracker - INFO - Church: rushy313 left the Roundtable VC after 1m 12s (session 13)"
+  "2026-12-19 22:57:48,727 - cogs.church_tracker - INFO - Church: rushy313 left the Roundtable VC after 1m 12s (session 13)",
+  "2026-12-19 23:01:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
