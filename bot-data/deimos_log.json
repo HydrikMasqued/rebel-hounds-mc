@@ -1,9 +1,4 @@
 [
-  "2026-12-19 19:36:54,724 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 19:41:54,745 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 19:46:54,877 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 19:51:54,851 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 19:56:54,708 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 20:01:54,745 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 20:06:54,657 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 20:11:54,726 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-20 04:56:13,084 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for snow3976: 3h 10m",
   "2026-12-20 04:56:13,084 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-20 04:56:13,085 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-20 04:56:54,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 04:56:54,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 05:01:53,686 - utils.jobs - INFO - job 1797742913-30a9 started: maintenance nightly backup + export retention",
+  "2026-12-20 05:01:53,826 - utils.backup - INFO - backup written: gatekeeper-2026-12-20-nightly.zip (796.1 KB, 12 database(s))",
+  "2026-12-20 05:01:54,855 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 05:04:08,441 - utils.playtime_database - INFO - Started vital session for user 743661253351702579 in guild 889005510286786601",
+  "2026-12-20 05:04:08,442 - cogs.playtime_tracker - INFO - Started vital playtime tracking for crxwnofthxrns in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
