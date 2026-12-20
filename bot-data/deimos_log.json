@@ -1,9 +1,4 @@
 [
-  "2026-12-20 10:39:56,579 - aiohttp.access - INFO - 66.132.224.237 [20/Dec/2026:10:39:56 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-20 10:39:57,413 - aiohttp.server - ERROR - Error handling request from 66.132.224.237",
-  "Traceback (most recent call last):",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
@@ -198,5 +193,10 @@
   "2026-12-20 22:01:54,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 22:02:57,590 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
   "2026-12-20 22:02:57,590 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-20 22:06:54,685 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 22:06:54,685 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 22:09:37,615 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 1935 seconds",
+  "2026-12-20 22:09:37,615 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 0h 32m",
+  "2026-12-20 22:09:37,616 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 22:09:37,616 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 22:11:54,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
