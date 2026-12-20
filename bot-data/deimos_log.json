@@ -1,9 +1,4 @@
 [
-  "2026-12-19 21:06:54,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 21:11:54,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 21:16:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 21:21:54,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 21:26:54,718 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 21:31:54,744 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 21:36:54,779 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 21:41:54,800 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-20 05:51:54,741 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 05:56:32,159 - utils.playtime_database - INFO - Started vital session for user 1425481575419613376 in guild 889005510286786601",
   "2026-12-20 05:56:32,160 - cogs.playtime_tracker - INFO - Started vital playtime tracking for swizzy188 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-20 05:56:54,697 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 05:56:54,697 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 05:59:09,659 - utils.playtime_database - INFO - Ended vital session for user 743661253351702579: 3301 seconds",
+  "2026-12-20 05:59:09,660 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for crxwnofthxrns: 0h 55m",
+  "2026-12-20 05:59:09,660 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 05:59:09,660 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 06:01:54,788 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
