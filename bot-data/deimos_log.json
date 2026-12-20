@@ -1,7 +1,4 @@
 [
-  "2026-12-20 07:39:09,718 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-20 07:41:54,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:46:54,853 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:51:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:56:54,752 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 08:01:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-20 20:31:54,736 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 20:36:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 20:41:54,961 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 20:46:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 20:46:54,772 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 20:51:54,939 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 20:52:49,081 - utils.playtime_database - INFO - Started vital session for user 181143017619587073 in guild 889005510286786601",
+  "2026-12-20 20:52:49,082 - cogs.playtime_tracker - INFO - Started vital playtime tracking for jayreaper in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
