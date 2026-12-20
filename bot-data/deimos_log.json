@@ -1,9 +1,4 @@
 [
-  "2026-12-19 22:48:56,902 - utils.church_database - INFO - Opened church interval for thorikan in session 13",
-  "2026-12-19 22:48:57,655 - cogs.church_tracker - INFO - Church session 13 started in guild 889005510286786601 with 1 member(s) already present",
-  "2026-12-19 22:49:03,986 - utils.church_database - INFO - Opened church interval for jayreaper in session 13",
-  "2026-12-19 22:49:03,987 - cogs.church_tracker - INFO - Church: jayreaper joined the Roundtable VC (session 13)",
-  "2026-12-19 22:49:26,997 - utils.church_database - INFO - Closed church interval for user 516233696844578846 after 30s",
   "2026-12-19 22:49:26,998 - cogs.church_tracker - INFO - Church: thorikan left the Roundtable VC after 30s (session 13)",
   "2026-12-19 22:49:27,682 - utils.church_database - INFO - Opened church interval for thorikan in session 13",
   "2026-12-19 22:49:27,682 - cogs.church_tracker - INFO - Church: thorikan joined the Roundtable VC (session 13)",
@@ -198,5 +193,10 @@
   "2026-12-20 07:16:54,692 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:21:54,755 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:26:54,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:31:54,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 07:31:54,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 07:36:54,950 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 07:39:09,717 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 6157 seconds",
+  "2026-12-20 07:39:09,717 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for swizzy188: 1h 42m",
+  "2026-12-20 07:39:09,717 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 07:39:09,718 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
