@@ -1,9 +1,4 @@
 [
-  "2026-12-20 10:56:54,670 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 11:01:54,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 11:05:47,805 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-20 11:06:54,789 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 11:11:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 11:16:54,759 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 11:21:54,776 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 11:26:54,720 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-20 22:51:54,828 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 22:56:54,964 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 23:01:55,178 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 23:06:54,749 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 23:06:54,749 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 23:11:54,913 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 23:12:15,743 - utils.playtime_database - INFO - Ended vital session for user 181143017619587073: 7580 seconds",
+  "2026-12-20 23:12:15,744 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for jayreaper: 2h 6m",
+  "2026-12-20 23:12:15,744 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 23:12:15,744 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
