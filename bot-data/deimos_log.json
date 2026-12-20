@@ -1,13 +1,4 @@
 [
-  "2026-12-20 11:46:54,674 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 11:51:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 11:56:54,700 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:01:54,792 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:06:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:11:54,759 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:16:54,722 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:21:54,796 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 12:26:54,808 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 12:31:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 12:36:54,756 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 12:41:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +189,14 @@
   "2026-12-20 23:26:54,757 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 23:31:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 23:36:54,875 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 23:41:54,707 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 23:41:54,707 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 23:44:20,925 - utils.playtime_database - INFO - Ended vital session for user 1045815013614559313: 4927 seconds",
+  "2026-12-20 23:44:20,925 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for bdillon97: 1h 22m",
+  "2026-12-20 23:44:20,926 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 23:44:20,926 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 23:46:32,781 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 6215 seconds",
+  "2026-12-20 23:46:32,782 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 1h 43m",
+  "2026-12-20 23:46:32,782 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 23:46:32,782 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 23:46:54,880 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
