@@ -1,12 +1,4 @@
 [
-  "2026-12-20 06:41:54,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 06:46:54,765 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 06:51:54,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 06:56:54,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:01:54,760 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:06:54,694 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:11:54,949 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 07:14:43,248 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-20 07:16:54,692 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:21:54,755 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 07:26:54,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +190,13 @@
   "2026-12-20 19:41:54,821 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 19:46:54,775 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 19:51:54,732 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:56:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 19:56:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 20:01:53,686 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:01:54,715 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 20:01:54,937 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:01:56,157 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:01:57,373 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:01:59,495 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:02:00,828 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
+  "2026-12-20 20:06:54,732 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
