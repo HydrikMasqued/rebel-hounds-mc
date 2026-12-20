@@ -1,6 +1,4 @@
 [
-  "2026-12-19 16:46:54,913 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-19 16:51:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 16:56:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 17:01:54,728 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-19 17:06:54,803 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-20 03:36:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 03:41:54,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 03:46:54,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 03:51:54,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 03:51:54,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 03:55:08,626 - aiohttp.access - INFO - 5.226.140.46 [20/Dec/2026:03:55:08 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-20 03:56:54,752 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
