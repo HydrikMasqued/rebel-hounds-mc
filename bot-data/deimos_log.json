@@ -1,5 +1,4 @@
 [
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
   "      ^",
@@ -198,5 +197,6 @@
   "2026-12-20 01:48:03,943 - aiohttp.access - INFO - 94.26.69.6 [20/Dec/2026:01:48:03 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36\"",
   "2026-12-20 01:51:46,373 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-20 01:51:54,682 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 01:56:54,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 01:56:54,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 02:01:54,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
