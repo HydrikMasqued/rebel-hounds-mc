@@ -1,14 +1,4 @@
 [
-  "2026-12-20 09:01:54,740 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:06:54,693 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:11:54,728 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:16:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:21:54,848 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:26:54,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:31:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:36:54,865 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:41:54,754 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 09:46:54,750 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 09:51:54,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 09:56:54,745 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 10:01:54,746 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +188,15 @@
   "2026-12-20 21:16:54,868 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 21:20:28,700 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-20 21:21:54,718 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 21:26:54,762 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-20 21:26:54,762 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-20 21:29:24,170 - utils.playtime_database - INFO - Ended vital session for user 361004934184828928: 16862 seconds",
+  "2026-12-20 21:29:24,171 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for snow3976: 4h 41m",
+  "2026-12-20 21:29:24,171 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 21:29:24,171 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 21:29:24,172 - utils.playtime_database - INFO - Recorded weekly notification for user 361004934184828928 in guild 889005510286786601 (week 2026-51)",
+  "2026-12-20 21:29:24,172 - cogs.playtime_tracker - INFO - User snow3976 reached 4h weekly requirement!",
+  "2026-12-20 21:29:24,409 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-20 21:29:24,410 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-20 21:29:27,055 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
+  "2026-12-20 21:31:54,759 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
