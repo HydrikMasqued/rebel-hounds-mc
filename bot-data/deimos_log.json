@@ -1,9 +1,4 @@
 [
-  "2026-12-20 16:51:54,667 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 16:56:23,675 - cogs.loa_system - INFO - Expiring 1 LOA(s)",
-  "2026-12-20 16:56:23,679 - utils.loa_notifications - INFO - Updated membership status for William Xander Reks (ID: 367316570180943892) - LOA: False",
-  "2026-12-20 16:56:24,213 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
-  "2026-12-20 16:56:24,941 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-12-20 16:56:54,817 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 17:01:54,741 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 17:06:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-21 02:21:15,687 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-21 02:21:54,869 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 02:26:54,994 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 02:31:54,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 02:31:54,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 02:35:50,360 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 877 seconds",
+  "2026-12-21 02:35:50,361 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 14m",
+  "2026-12-21 02:35:50,361 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-21 02:35:50,361 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-21 02:36:54,837 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
