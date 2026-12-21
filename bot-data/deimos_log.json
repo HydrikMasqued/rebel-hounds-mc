@@ -1,6 +1,4 @@
 [
-  "2026-12-20 22:01:54,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 22:02:57,590 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
   "2026-12-20 22:02:57,590 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-20 22:06:54,685 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 22:09:37,615 - utils.playtime_database - INFO - Ended vital session for user 1425481575419613376: 1935 seconds",
@@ -198,5 +196,7 @@
   "2026-12-21 09:16:54,854 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 09:21:54,907 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 09:26:54,860 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 09:31:54,901 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 09:31:54,901 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 09:36:54,822 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 09:37:20,885 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9."
 ]
