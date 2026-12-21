@@ -1,18 +1,26 @@
 [
   {
     "guild_id": 889005510286786600,
-    "user_id": 743661253351702500,
-    "user_name": "crxwnofthxrns",
-    "join_time": "2026-12-13T01:09:58.036041+00:00",
-    "created_at": "2026-12-13 01:09:58",
+    "user_id": 361004934184828900,
+    "user_name": "snow3976",
+    "join_time": "2026-12-21T16:44:24.663778+00:00",
+    "created_at": "2026-12-21 16:44:24",
     "channel_type": "vital"
   },
   {
     "guild_id": 889005510286786600,
-    "user_id": 399697875002458100,
-    "user_name": "lunaskribbs",
-    "join_time": "2026-12-13T01:15:20.872893+00:00",
-    "created_at": "2026-12-13 01:15:20",
+    "user_id": 1360830106335187000,
+    "user_name": "serpxntt_",
+    "join_time": "2026-12-21T17:53:51.231471+00:00",
+    "created_at": "2026-12-21 17:53:51",
+    "channel_type": "vital"
+  },
+  {
+    "guild_id": 889005510286786600,
+    "user_id": 391042658912567300,
+    "user_name": "d.bennett31",
+    "join_time": "2026-12-21T18:16:14.995475+00:00",
+    "created_at": "2026-12-21 18:16:14",
     "channel_type": "vital"
   }
 ]

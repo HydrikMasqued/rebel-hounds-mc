@@ -1,29 +1,110 @@
 [
   {
+    "user_id": 613414403131310100,
+    "user_name": "twistedjay98",
+    "vital_seconds": 109022,
+    "elyxir_seconds": 0,
+    "total_seconds": 109022,
+    "session_count": 24,
+    "discord_name": "twistedjay98"
+  },
+  {
+    "user_id": 367316570180943900,
+    "user_name": "panda_alleyway",
+    "vital_seconds": 84371,
+    "elyxir_seconds": 0,
+    "total_seconds": 84371,
+    "session_count": 10,
+    "discord_name": "William Xander Reks"
+  },
+  {
+    "user_id": 1425481575419613400,
+    "user_name": "swizzy188",
+    "vital_seconds": 79221,
+    "elyxir_seconds": 0,
+    "total_seconds": 79221,
+    "session_count": 16,
+    "discord_name": "𝓙𝓣"
+  },
+  {
     "user_id": 743661253351702500,
     "user_name": "crxwnofthxrns",
-    "vital_seconds": 18283,
+    "vital_seconds": 63183,
     "elyxir_seconds": 0,
-    "total_seconds": 18283,
-    "session_count": 2,
+    "total_seconds": 63183,
+    "session_count": 11,
     "discord_name": "𝕯𝖊𝖆𝖓."
+  },
+  {
+    "user_id": 1045815013614559400,
+    "user_name": "bdillon97",
+    "vital_seconds": 32691,
+    "elyxir_seconds": 0,
+    "total_seconds": 32691,
+    "session_count": 6,
+    "discord_name": "Olivia Reks (Newton)"
+  },
+  {
+    "user_id": 391042658912567300,
+    "user_name": "d.bennett31",
+    "vital_seconds": 31169,
+    "elyxir_seconds": 0,
+    "total_seconds": 31169,
+    "session_count": 6,
+    "discord_name": "Jason \"Escobar\" Castle"
+  },
+  {
+    "user_id": 287694223707340800,
+    "user_name": "gingerbean2112",
+    "vital_seconds": 28819,
+    "elyxir_seconds": 0,
+    "total_seconds": 28819,
+    "session_count": 3,
+    "discord_name": "Reggie \"Eddy\" Matthews"
+  },
+  {
+    "user_id": 361004934184828900,
+    "user_name": "snow3976",
+    "vital_seconds": 28319,
+    "elyxir_seconds": 0,
+    "total_seconds": 28319,
+    "session_count": 2,
+    "discord_name": "Ember Davis"
   },
   {
     "user_id": 399697875002458100,
     "user_name": "lunaskribbs",
-    "vital_seconds": 18267,
+    "vital_seconds": 25702,
     "elyxir_seconds": 0,
-    "total_seconds": 18267,
-    "session_count": 1,
+    "total_seconds": 25702,
+    "session_count": 3,
     "discord_name": "Donna “ Luna “ Willow"
   },
   {
-    "user_id": 613414403131310100,
-    "user_name": "twistedjay98",
-    "vital_seconds": 4462,
+    "user_id": 260165392209674240,
+    "user_name": "shepardsky",
+    "vital_seconds": 12722,
     "elyxir_seconds": 0,
-    "total_seconds": 4462,
+    "total_seconds": 12722,
+    "session_count": 2,
+    "discord_name": "Shepard \"Sergeant Stabby\""
+  },
+  {
+    "user_id": 181143017619587070,
+    "user_name": "jayreaper",
+    "vital_seconds": 11164,
+    "elyxir_seconds": 0,
+    "total_seconds": 11164,
+    "session_count": 3,
+    "discord_name": "James 'Jay' Guerrero"
+  },
+  {
+    "user_id": 246750121528655870,
+    "user_name": "joker9204",
+    "vital_seconds": 39,
+    "elyxir_seconds": 0,
+    "total_seconds": 39,
     "session_count": 1,
-    "discord_name": "twistedjay98"
+    "discord_name": "joker9204"
   }
 ]
