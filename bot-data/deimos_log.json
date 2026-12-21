@@ -1,7 +1,4 @@
 [
-  "2026-12-20 12:56:54,740 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 13:01:54,791 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 13:06:54,740 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 13:11:54,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 13:16:54,829 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 13:21:54,686 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-21 00:01:53,677 - cogs.city_checkin - INFO - Weekly check-in reset - new week calendars posted (old weeks archived in DB) — reset weekday 0, 00:00 UTC",
   "2026-12-21 00:01:54,883 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 00:06:54,783 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 00:11:54,728 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 00:11:54,728 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 00:16:14,986 - utils.playtime_database - INFO - Started vital session for user 743661253351702579 in guild 889005510286786601",
+  "2026-12-21 00:16:14,986 - cogs.playtime_tracker - INFO - Started vital playtime tracking for crxwnofthxrns in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-21 00:16:54,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
