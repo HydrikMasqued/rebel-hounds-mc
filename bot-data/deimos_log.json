@@ -1,10 +1,4 @@
 [
-  "2026-12-21 09:31:54,901 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 09:36:54,822 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 09:37:20,885 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-21 09:41:54,837 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 09:46:54,849 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 09:51:54,951 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 09:56:55,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 10:01:55,157 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 10:06:54,873 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +192,11 @@
   "2026-12-21 20:11:42,268 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for snow3976: 3h 27m",
   "2026-12-21 20:11:42,268 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-21 20:11:42,268 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-21 20:11:54,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 20:11:54,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 20:15:36,584 - cogs.membership - INFO - Updated member Ember Davis with rank Secretary",
+  "2026-12-21 20:16:06,405 - cogs.membership - INFO - Updated member Ember Davis with rank Secretary",
+  "2026-12-21 20:16:07,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (roles-changed)",
+  "2026-12-21 20:16:27,658 - cogs.membership - INFO - Updated member [𝐑𝐇𝐌𝐂] Kano with rank Full Patch",
+  "2026-12-21 20:16:28,829 - cogs.membership - INFO - Updated member [𝐑𝐇𝐌𝐂] Kano with rank Full Patch",
+  "2026-12-21 20:16:41,139 - cogs.membership - INFO - Updated member Ember Davis with rank Secretary"
 ]
