@@ -1,5 +1,4 @@
 [
-  "2026-12-20 19:56:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 20:01:53,686 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-20 20:01:54,715 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 20:01:54,937 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
@@ -198,5 +197,6 @@
   "2026-12-21 05:09:16,798 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-21 05:09:16,799 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-21 05:09:16,825 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-21 05:11:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 05:11:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 05:16:54,835 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
