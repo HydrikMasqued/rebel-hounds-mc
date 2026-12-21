@@ -1,13 +1,4 @@
 [
-  "2026-12-20 19:11:54,672 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:16:54,682 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:21:54,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:26:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:31:54,765 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:36:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:41:54,821 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:46:54,775 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-20 19:51:54,732 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 19:56:54,729 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-20 20:01:53,686 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-20 20:01:54,715 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +189,14 @@
   "2026-12-21 05:01:53,689 - utils.jobs - INFO - job 1797829313-1f62 started: maintenance nightly backup + export retention",
   "2026-12-21 05:01:53,820 - utils.backup - INFO - backup written: gatekeeper-2026-12-21-nightly.zip (850.7 KB, 12 database(s))",
   "2026-12-21 05:01:54,909 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 05:06:54,770 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-21 05:06:54,770 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-21 05:09:13,248 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:13 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,727 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,768 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,796 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,796 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,798 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,799 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:09:16,825 - aiohttp.access - INFO - 200.138.46.123 [21/Dec/2026:05:09:16 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-21 05:11:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
