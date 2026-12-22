@@ -1,5 +1,4 @@
 [
-  "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
   "2026-12-21 15:14:33,613 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-21 15:16:54,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-22 02:49:22,664 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-22 02:49:22,664 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-22 02:51:54,885 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 02:56:54,735 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 02:56:54,735 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 03:01:54,776 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
