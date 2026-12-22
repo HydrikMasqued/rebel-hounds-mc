@@ -1,6 +1,4 @@
 [
-  "2026-12-22 05:01:53,819 - utils.backup - INFO - backup written: gatekeeper-2026-12-22-nightly.zip (875.5 KB, 12 database(s))",
-  "2026-12-22 05:01:53,819 - utils.backup - INFO - retention: pruned old export test-20261121-1611",
   "2026-12-22 05:01:54,961 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 05:06:54,854 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 05:07:07,491 - utils.playtime_database - INFO - Ended vital session for user 287694223707340800: 23966 seconds",
@@ -198,5 +196,7 @@
   "2026-12-22 16:36:54,847 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 16:41:54,916 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 16:46:54,987 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 16:51:54,876 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 16:51:54,876 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 16:54:58,782 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-22 16:56:55,335 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
