@@ -1,7 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/interactions.py\", line 1234, in edit_message",
-  "    data = await adapter.create_interaction_response(",
-  "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/webhook/async_.py\", line 224, in request",
   "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
@@ -198,5 +195,8 @@
   "2026-12-22 02:35:01,679 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-22 02:36:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:41:54,839 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 02:46:54,774 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 02:46:54,774 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 02:49:22,664 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-22 02:49:22,664 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-22 02:51:54,885 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
