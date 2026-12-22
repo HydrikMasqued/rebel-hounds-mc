@@ -1,5 +1,4 @@
 [
-  "2026-12-21 15:13:40,651 - discord.ui.view - ERROR - Ignoring exception in view <LOAPreviewView timeout=120 children=2> for item <Button style=<ButtonStyle.danger: 4> url=None disabled=True label='Confirm' emoji=None row=None sku_id=None id=None>",
   "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
   "    await item.callback(interaction)",
@@ -198,5 +197,6 @@
   "2026-12-22 02:06:54,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:11:54,964 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:16:54,861 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 02:21:54,787 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 02:21:54,787 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 02:26:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
