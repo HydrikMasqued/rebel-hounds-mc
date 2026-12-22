@@ -1,5 +1,4 @@
 [
-  "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
   "    await item.callback(interaction)",
   "  File \"/home/container/cogs/loa_system.py\", line 202, in confirm_btn",
@@ -198,5 +197,6 @@
   "2026-12-22 02:11:54,964 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:16:54,861 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:21:54,787 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 02:26:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 02:26:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 02:31:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
