@@ -1,6 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
-  "    await item.callback(interaction)",
   "  File \"/home/container/cogs/loa_system.py\", line 202, in confirm_btn",
   "    await interaction.response.edit_message(embed=embed, view=self)",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/interactions.py\", line 1234, in edit_message",
@@ -198,5 +196,7 @@
   "2026-12-22 02:16:54,861 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:21:54,787 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 02:26:54,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 02:31:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 02:31:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 02:35:01,679 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-22 02:36:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
