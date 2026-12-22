@@ -1,9 +1,4 @@
 [
-  "2026-12-21 17:26:54,897 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 17:31:54,942 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 17:36:55,006 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 17:41:54,870 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-21 17:46:54,966 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 17:51:54,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-21 17:53:51,232 - utils.playtime_database - INFO - Started vital session for user 1360830106335187024 in guild 889005510286786601",
   "2026-12-21 17:53:51,232 - cogs.playtime_tracker - INFO - Started vital playtime tracking for serpxntt_ in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
@@ -198,5 +193,10 @@
   "2026-12-22 03:56:54,832 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 04:01:54,770 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 04:06:54,708 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 04:11:54,818 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-22 04:11:54,818 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 04:16:55,076 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-22 04:19:26,799 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 5404 seconds",
+  "2026-12-22 04:19:26,800 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 1h 30m",
+  "2026-12-22 04:19:26,800 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-22 04:19:26,801 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
