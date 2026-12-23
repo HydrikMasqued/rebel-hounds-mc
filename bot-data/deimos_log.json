@@ -1,7 +1,4 @@
 [
-  "2026-12-23 02:31:05,746 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 7400 seconds",
-  "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 2h 3m",
-  "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-23 02:31:54,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 02:36:59,797 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-23 15:26:06,373 - cogs.playtime_tracker - INFO - Started vital playtime tracking for snow3976 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-23 15:26:50,443 - utils.playtime_database - INFO - Started vital session for user 367316570180943892 in guild 889005510286786601",
   "2026-12-23 15:26:50,443 - cogs.playtime_tracker - INFO - Started vital playtime tracking for panda_alleyway in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-23 15:26:54,881 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-23 15:26:54,881 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-23 15:31:05,364 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-23 15:31:05,364 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-23 15:31:54,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
