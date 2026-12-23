@@ -1,5 +1,4 @@
 [
-  "2026-12-22 10:56:54,925 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 11:01:54,972 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 11:06:54,966 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 11:11:54,999 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-23 00:01:54,857 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 00:06:54,805 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 00:08:50,817 - utils.playtime_database - INFO - Started vital session for user 1045815013614559313 in guild 889005510286786601",
-  "2026-12-23 00:08:50,817 - cogs.playtime_tracker - INFO - Started vital playtime tracking for bdillon97 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
+  "2026-12-23 00:08:50,817 - cogs.playtime_tracker - INFO - Started vital playtime tracking for bdillon97 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-23 00:11:54,767 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
