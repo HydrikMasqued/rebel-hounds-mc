@@ -1,11 +1,4 @@
 [
-  "2026-12-22 12:36:54,934 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 12:41:54,920 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 12:46:54,853 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 12:51:54,888 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 12:56:54,928 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 13:01:55,011 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-22 13:06:55,003 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 13:11:55,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 13:16:55,036 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-22 13:21:54,867 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +191,12 @@
   "2026-12-23 02:28:48,726 - utils.playtime_database - INFO - Ended vital session for user 1045815013614559313: 8397 seconds",
   "2026-12-23 02:28:48,727 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for bdillon97: 2h 19m",
   "2026-12-23 02:28:48,727 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-23 02:28:48,727 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
+  "2026-12-23 02:28:48,727 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-23 02:30:47,540 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-23 02:30:47,540 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-23 02:31:05,746 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 7400 seconds",
+  "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 2h 3m",
+  "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-23 02:31:05,747 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-23 02:31:54,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
