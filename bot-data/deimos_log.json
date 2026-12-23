@@ -1,13 +1,4 @@
 [
-  "2026-12-23 02:59:19,245 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-23 03:01:54,843 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 03:05:16,832 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 2069 seconds",
-  "2026-12-23 03:05:16,833 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 34m",
-  "2026-12-23 03:05:16,833 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-23 03:05:16,833 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-23 03:06:54,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 03:11:54,810 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 03:16:54,825 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 03:21:54,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 03:26:54,749 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 03:31:54,810 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +189,14 @@
   "2026-12-23 15:48:18,371 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 1033 seconds",
   "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 17m",
   "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
+  "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-23 15:51:54,877 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-23 15:52:54,577 - utils.playtime_database - INFO - Ended vital session for user 367316570180943892: 1564 seconds",
+  "2026-12-23 15:52:54,577 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for panda_alleyway: 0h 26m",
+  "2026-12-23 15:52:54,578 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-23 15:52:54,578 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-23 15:52:54,803 - utils.playtime_database - INFO - Ended vital session for user 361004934184828928: 1608 seconds",
+  "2026-12-23 15:52:54,804 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for snow3976: 0h 26m",
+  "2026-12-23 15:52:54,804 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-23 15:52:54,804 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
