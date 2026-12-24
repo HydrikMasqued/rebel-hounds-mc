@@ -1,9 +1,4 @@
 [
-  "2026-12-23 15:31:05,364 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-23 15:31:54,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 15:36:54,934 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 15:41:54,923 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-23 15:46:54,844 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-23 15:48:18,371 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 1033 seconds",
   "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 17m",
   "2026-12-23 15:48:18,372 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
@@ -198,5 +193,10 @@
   "2026-12-24 02:06:54,816 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 02:11:54,816 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 02:14:42,241 - cogs.membership - INFO - Updated member Denis Mack with rank Prospect",
-  "2026-12-24 02:14:47,102 - cogs.membership - INFO - Updated member Denis Mack with rank Prospect"
+  "2026-12-24 02:14:47,102 - cogs.membership - INFO - Updated member Denis Mack with rank Prospect",
+  "2026-12-24 02:16:45,599 - utils.playtime_database - INFO - Ended vital session for user 391042658912567296: 8003 seconds",
+  "2026-12-24 02:16:45,599 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 2h 13m",
+  "2026-12-24 02:16:45,599 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-24 02:16:45,600 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-24 02:16:54,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
