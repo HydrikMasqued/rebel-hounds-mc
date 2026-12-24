@@ -1,7 +1,4 @@
 [
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
-  "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-  "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
@@ -198,5 +195,8 @@
   "2026-12-23 23:56:55,211 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 00:01:54,991 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 00:03:22,444 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
-  "2026-12-24 00:03:22,444 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
+  "2026-12-24 00:03:22,444 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-24 00:06:54,936 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-24 00:07:57,878 - utils.playtime_database - INFO - Started vital session for user 361004934184828928 in guild 889005510286786601",
+  "2026-12-24 00:07:57,878 - cogs.playtime_tracker - INFO - Started vital playtime tracking for snow3976 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
