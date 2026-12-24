@@ -1,9 +1,4 @@
 [
-  "2026-12-24 05:02:12,484 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-24 05:02:13,817 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
-  "2026-12-24 05:06:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-24 05:11:54,794 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-24 05:14:22,814 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-24 05:16:54,833 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 05:21:54,839 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 05:26:54,996 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-24 17:11:54,867 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 17:16:14,169 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-24 17:16:54,825 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-24 17:21:54,760 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-24 17:21:54,760 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-24 17:26:54,840 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-24 17:27:48,835 - utils.playtime_database - INFO - Ended vital session for user 361004934184828928: 13496 seconds",
+  "2026-12-24 17:27:48,836 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for snow3976: 3h 44m",
+  "2026-12-24 17:27:48,836 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-24 17:27:48,836 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
