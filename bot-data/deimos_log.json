@@ -1,5 +1,4 @@
 [
-  "2026-12-24 03:29:27,351 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-24 03:29:27,351 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-24 03:29:27,352 - utils.playtime_database - INFO - Recorded weekly notification for user 1045815013614559313 in guild 889005510286786601 (week 2026-52)",
   "2026-12-24 03:29:27,352 - cogs.playtime_tracker - INFO - User bdillon97 reached 4h weekly requirement!",
@@ -198,5 +197,6 @@
   "2026-12-24 14:01:55,133 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 14:06:55,053 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-24 14:11:54,887 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-24 14:16:54,834 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-24 14:16:54,834 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-24 14:21:54,823 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
