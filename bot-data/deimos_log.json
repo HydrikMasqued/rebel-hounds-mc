@@ -1,8 +1,4 @@
 [
-  "2026-12-25 21:31:15,317 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 44m",
-  "2026-12-25 21:31:15,317 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-25 21:31:15,317 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-25 21:31:35,243 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
   "2026-12-25 21:31:54,774 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-25 21:36:54,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-25 21:41:54,684 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +194,9 @@
   "2026-12-26 09:51:54,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-26 09:56:54,813 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-26 10:01:54,799 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 10:06:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-26 10:06:54,734 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-26 10:09:19,111 - aiohttp.access - INFO - 91.196.152.53 [26/Dec/2026:10:09:19 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2026-12-26 10:09:23,391 - aiohttp.access - INFO - 91.196.152.50 [26/Dec/2026:10:09:23 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0\"",
+  "2026-12-26 10:11:54,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-26 10:12:15,932 - aiohttp.access - INFO - 91.231.89.87 [26/Dec/2026:10:12:15 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:134.0) Gecko/20100101 Firefox/134.0\""
 ]
