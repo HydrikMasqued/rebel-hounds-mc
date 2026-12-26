@@ -1,6 +1,4 @@
 [
-  "2026-12-25 19:09:39,756 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-25 19:11:54,752 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-25 19:16:54,773 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-25 19:21:54,757 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-25 19:26:54,735 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-26 07:01:54,955 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-26 07:06:54,919 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-26 07:11:54,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 07:16:54,816 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-26 07:16:54,816 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-26 07:20:03,325 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
+  "2026-12-26 07:21:54,692 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
