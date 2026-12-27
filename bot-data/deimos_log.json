@@ -1,9 +1,4 @@
 [
-  "2026-12-27 10:30:19,326 - aiohttp.access - INFO - 104.152.52.210 [27/Dec/2026:10:30:19 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
-  "2026-12-27 10:30:19,601 - aiohttp.access - INFO - 104.152.52.210 [27/Dec/2026:10:30:19 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
-  "2026-12-27 10:31:54,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 10:36:54,670 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 10:41:54,704 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 10:46:54,759 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 10:51:54,736 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 10:56:55,501 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2026-12-27 22:31:07,995 - cogs.playtime_tracker - INFO - Started vital playtime tracking for serpxntt_ in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-27 22:31:54,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 22:33:05,277 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
-  "2026-12-27 22:33:05,277 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
+  "2026-12-27 22:33:05,277 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-27 22:36:43,037 - utils.playtime_database - INFO - Ended vital session for user 1360830106335187024: 335 seconds",
+  "2026-12-27 22:36:43,038 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for serpxntt_: 0h 5m",
+  "2026-12-27 22:36:43,038 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-27 22:36:43,038 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-27 22:36:54,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
