@@ -1,5 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
   "    await item.callback(interaction)",
   "  File \"/home/container/cogs/meetings.py\", line 511, in close_btn",
   "    await interaction.response.send_message(\"Meeting closed.\",",
@@ -198,5 +197,6 @@
   "2026-12-27 04:16:28,275 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-27 04:16:28,275 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-27 04:16:54,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 04:21:54,709 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-27 04:21:54,709 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-27 04:26:54,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
