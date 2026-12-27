@@ -1,9 +1,4 @@
 [
-  "2026-12-26 14:51:54,739 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 14:56:54,761 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 15:01:54,811 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 15:06:54,724 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-26 15:08:52,793 - discord.ui.view - ERROR - Ignoring exception in view <MeetingActionsView timeout=None children=8> for item <Button style=<ButtonStyle.danger: 4> url=None disabled=False label='Close' emoji=None row=1 sku_id=None id=None>",
   "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
   "    await item.callback(interaction)",
@@ -198,5 +193,10 @@
   "2026-12-27 03:56:54,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 04:01:54,762 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 04:06:55,036 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 04:11:54,820 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-27 04:11:54,820 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-27 04:16:28,274 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 7386 seconds",
+  "2026-12-27 04:16:28,275 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 2h 3m",
+  "2026-12-27 04:16:28,275 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-27 04:16:28,275 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-27 04:16:54,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
