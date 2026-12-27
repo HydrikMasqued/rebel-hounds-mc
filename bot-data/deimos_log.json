@@ -1,5 +1,4 @@
 [
-  "2026-12-26 15:13:54,108 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
   "2026-12-26 15:13:54,574 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-12-26 15:16:54,798 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-26 15:21:54,828 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-27 05:01:55,069 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 05:06:54,900 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 05:10:14,716 - discord.gateway - INFO - Shard ID None has successfully RESUMED session b260d2f3ede1dc67984ff0d6d242b2d9.",
-  "2026-12-27 05:11:54,687 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-27 05:11:54,687 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-27 05:16:54,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
