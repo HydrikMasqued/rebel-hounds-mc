@@ -1,7 +1,4 @@
 [
-  "2026-12-27 06:51:54,906 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 06:56:54,685 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-27 07:01:54,828 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 07:06:54,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 07:11:54,762 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 07:16:54,706 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-27 20:01:56,577 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-27 20:01:57,568 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
   "2026-12-27 20:01:58,390 - cogs.treasury - INFO - Treasury: no rates set — no obligations created",
-  "2026-12-27 20:06:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-27 20:06:54,802 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-27 20:11:29,471 - utils.playtime_database - INFO - Started vital session for user 361004934184828928 in guild 889005510286786601",
+  "2026-12-27 20:11:29,471 - cogs.playtime_tracker - INFO - Started vital playtime tracking for snow3976 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-27 20:11:54,781 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
