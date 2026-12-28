@@ -1,6 +1,4 @@
 [
-  "2026-12-28 02:57:26,414 - cogs.web_dashboard - INFO - Dashboard web server listening on port 5028",
-  "2026-12-28 02:57:26,415 - utils.tunnel - INFO - cloudflared tunnel starting",
   "2026-12-28 02:57:26,415 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
   "2026-12-28 02:57:26,420 - utils.checkin_database - INFO - Checkin database initialized",
   "2026-12-28 02:57:26,420 - __main__ - INFO - Successfully loaded cogs.events",
@@ -198,5 +196,7 @@
   "2026-12-28 12:02:31,080 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 12:07:31,112 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 12:12:31,121 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 12:17:30,980 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 12:17:30,980 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 12:22:30,992 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 12:24:09,605 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 9cc2f14b9835407b2f91e9b267b23736."
 ]
