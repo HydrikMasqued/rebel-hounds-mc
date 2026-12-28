@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:57:29,847 - __main__ - INFO - Bot is ready and connected to 6 guild(s)",
   "2026-12-28 02:57:29,847 - utils.database - INFO - Initializing database tables",
   "2026-12-28 02:57:29,852 - utils.jobs - INFO - job 1798426649-c4c6 started: maintenance nightly backup + export retention",
   "2026-12-28 02:57:29,926 - utils.backup - INFO - backup written: gatekeeper-2026-12-28-nightly.zip (477.8 KB, 12 database(s))",
@@ -198,5 +197,6 @@
   "2026-12-28 12:52:31,199 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 12:57:31,037 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 13:02:31,198 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 13:07:31,027 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 13:07:31,027 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 13:12:31,869 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
