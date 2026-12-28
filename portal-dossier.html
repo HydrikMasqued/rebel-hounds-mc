@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Club Dossier - Rebel Hounds MC</title>
+  <link rel="stylesheet" href="styles.css?v=15">
+  <link rel="stylesheet" href="fonts/inline-fonts.css">
+  <link rel="stylesheet" href="dossier-styles.css?v=1">
+</head>
+<body class="portal-page">
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="/" class="brand">
+        <img src="rebel-hounds-patch.png" alt="Rebel Hounds MC patch" class="brand-logo">
+        <span class="brand-text">REBEL<span class="accent">HOUNDS</span>MC</span>
+      </a>
+      <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li data-min-role="prospect"><a href="portal">Dashboard</a></li>
+        <li data-min-role="prospect"><a href="portal-map">Map</a></li>
+        <li data-min-role="patched"><a href="portal-inventory">Inventory</a></li>
+        <li data-min-role="patched"><a href="portal-finance">Finance</a></li>
+        <li data-min-role="prospect"><a href="portal-bylaws">Bylaws</a></li>
+        <li data-min-role="prospect"><a href="portal-prospect-progress">My Progress</a></li>
+        <li data-min-role="patched"><a href="portal-roster">Roster</a></li>
+        <li data-min-role="patched"><a href="portal-dossier" class="active">Dossier</a></li>
+        <li data-min-role="prospect"><a href="blog">Blog</a></li>
+        <li data-min-role="owner"><a href="portal-owner">Owner Overview</a></li>
+      </ul>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
+  </nav>
+
+  <div class="portal-login-bg" id="patchLoginBg">
+    <div class="patch-gate" id="patchGate">
+      <div class="patch-gate-card">
+        <img src="rebel-hounds-patch.png" alt="Rebel Hounds MC patch" class="patch-gate-logo">
+        <h3>MEMBERS ONLY</h3>
+        <p class="patch-gate-sub">Enter your issued credentials to access the Patch Holders Hub.</p>
+        <hr class="portal-login-divider">
+        <form id="patchForm" class="patch-form" autocomplete="off">
+          <div class="form-group"><label for="patchUser">Username</label><input type="text" id="patchUser" name="patchUser" required placeholder="Username"></div>
+          <div class="form-group"><label for="patchPass">Password</label><input type="password" id="patchPass" name="patchPass" required placeholder="Password"></div>
+          <button type="submit" class="btn btn-primary btn-block">Enter Portal</button>
+        </form>
+        <p class="form-msg" id="patchMsg"></p>
+      </div>
+    </div>
+  </div>
+
+  <div class="patch-area hidden" id="patchArea">
+    <div class="portal-sub-nav">
+      <div class="portal-sub-nav-inner">
+        <a href="portal" data-min-role="prospect">Dashboard</a>
+        <a href="portal-map" data-min-role="prospect">Map</a>
+        <a href="portal-inventory" data-min-role="patched">Inventory</a>
+        <a href="portal-finance" data-min-role="patched">Finance</a>
+        <a href="portal-bylaws" data-min-role="prospect">Bylaws</a>
+        <a href="portal-prospect-progress" data-min-role="prospect">My Progress</a>
+        <a href="portal-prospects" data-min-role="patched">Prospects</a>
+        <a href="portal-badges" data-min-role="prospect">Flashes</a>
+        <a href="portal-roster" data-min-role="patched">Roster</a>
+        <a href="portal-dossier" class="active" data-min-role="patched">Dossier</a>
+        <a href="blog" data-min-role="prospect">Blog</a>
+        <a href="portal-owner" data-min-role="owner">Owner Overview</a>
+      </div>
+    </div>
+
+    <section class="section">
+      <div class="ds-app" id="dsApp" data-motion="on">
+
+        <!-- Masthead -->
+        <div class="ds-masthead">
+          <div class="ds-mark" id="dsMark" aria-hidden="true">RH</div>
+          <div class="ds-masthead-copy">
+            <h2 class="section-title" id="dsClubName">Rebel Hounds MC</h2>
+            <p class="section-sub" id="dsSubtitle">Club Dossier</p>
+          </div>
+          <div class="ds-masthead-actions">
+            <button class="btn btn-outline btn-sm" id="dsAddLinkBtn" data-edit-role="officer" type="button">Add connection</button>
+            <button class="btn btn-primary btn-sm" id="dsAddEntryBtn" data-edit-role="officer" type="button">Add entry</button>
+            <button class="btn btn-outline btn-sm" id="dsSettingsBtn" data-edit-role="officer" type="button">Settings</button>
+            <button class="btn btn-outline btn-sm" id="dsExportBtn" type="button">Export</button>
+            <button class="btn btn-outline btn-sm" id="dsImportBtn" data-edit-role="officer" type="button">Import</button>
+            <input type="file" id="dsImportFile" accept="application/json,.json" hidden>
+          </div>
+        </div>
+
+        <!-- Toolbar -->
+        <div class="ds-toolbar">
+          <div class="ds-tabs" role="tablist" aria-label="Dossier views">
+            <button class="ds-tab" type="button" role="tab" aria-selected="true" data-view="network">Network Map</button>
+            <button class="ds-tab" type="button" role="tab" aria-selected="false" data-view="entities">Directory</button>
+            <button class="ds-tab" type="button" role="tab" aria-selected="false" data-view="ledger">Connection Ledger</button>
+          </div>
+          <label class="ds-search"><span aria-hidden="true">&#128269;</span><input id="dsSearch" type="search" placeholder="Search dossier..." autocomplete="off" aria-label="Search dossier"></label>
+        </div>
+
+        <!-- Stats -->
+        <div class="ds-stats" id="dsStats">
+          <div class="ds-stat"><span class="ds-stat-label">Entries</span><strong id="dsStatEntries">0</strong><small>In the directory</small></div>
+          <div class="ds-stat"><span class="ds-stat-label">Connections</span><strong id="dsStatLinks">0</strong><small>Tracked relationships</small></div>
+          <div class="ds-stat positive"><span class="ds-stat-label">Revenue</span><strong id="dsStatRevenue">$0</strong><small>Recorded income</small></div>
+          <div class="ds-stat negative"><span class="ds-stat-label">Losses</span><strong id="dsStatLosses">$0</strong><small>Recorded losses</small></div>
+          <div class="ds-stat"><span class="ds-stat-label">Net Position</span><strong id="dsStatNet">$0</strong><small>Across the ledger</small></div>
+        </div>
+
+        <!-- Network Map -->
+        <section class="ds-panel" id="dsNetworkPanel" role="tabpanel" aria-label="Relationship Map">
+          <div class="ds-panel-toolbar">
+            <div><h3 class="ds-panel-title">Relationship Map</h3><span class="ds-panel-sub">Select an entry to open its details.</span></div>
+            <div class="ds-map-tools">
+              <span class="ds-legend" id="dsLegend"></span>
+              <button class="ds-icon-btn" id="dsZoomOut" type="button" aria-label="Zoom out" title="Zoom out">&#8722;</button>
+              <span class="ds-zoom-label" id="dsZoomLabel">100%</span>
+              <button class="ds-icon-btn" id="dsZoomIn" type="button" aria-label="Zoom in" title="Zoom in">&#43;</button>
+              <button class="ds-icon-btn" id="dsZoomFit" type="button" aria-label="Fit map" title="Fit map">&#8862;</button>
+            </div>
+          </div>
+          <div class="ds-map-viewport" id="dsMapViewport" tabindex="0" aria-label="Relationship map canvas. Use arrow keys to pan.">
+            <div class="ds-map-canvas" id="dsMapCanvas">
+              <svg class="ds-edges" id="dsEdges" aria-hidden="true"></svg>
+              <div id="dsNodes"></div>
+              <div class="ds-map-empty" id="dsMapEmpty">
+                <span class="ds-eyebrow" aria-hidden="true">&#10022;</span>
+                <div class="ds-empty-title">Your Network Starts Here.</div>
+                <p>Add an organization, business, or person to begin building the relationship map.</p>
+                <button class="btn btn-primary btn-sm" id="dsEmptyAddBtn" data-edit-role="officer" type="button">Add your first entry</button>
+              </div>
+            </div>
+          </div>
+          <div class="ds-map-footer">
+            <span><b id="dsMapCount">0 entries</b> on the map.</span>
+            <span>Changes save to the club record.</span>
+          </div>
+        </section>
+
+        <!-- Directory -->
+        <section class="ds-panel hidden" id="dsDirectoryPanel" role="tabpanel" aria-label="Directory">
+          <div class="ds-panel-toolbar">
+            <div><h3 class="ds-panel-title">Directory</h3><span class="ds-panel-sub">Every entry in this dossier.</span></div>
+            <span class="ds-panel-sub" id="dsDirectoryTotal">0 entries</span>
+          </div>
+          <div class="ds-table-wrap">
+            <table class="ds-table">
+              <thead><tr><th>Name</th><th>Type</th><th>Role / Details</th><th>Status</th><th>Contact</th><th>Links</th><th></th></tr></thead>
+              <tbody id="dsDirectoryBody"></tbody>
+            </table>
+          </div>
+          <div class="ds-empty-row hidden" id="dsDirectoryEmpty">No entries match your search.</div>
+        </section>
+
+        <!-- Connection Ledger -->
+        <section class="ds-panel hidden" id="dsLedgerPanel" role="tabpanel" aria-label="Connection Ledger">
+          <div class="ds-panel-toolbar">
+            <div><h3 class="ds-panel-title">Connection Ledger</h3><span class="ds-panel-sub">Notes and recorded values attached to relationships.</span></div>
+            <span class="ds-panel-sub" id="dsLedgerTotal">0 connections</span>
+          </div>
+          <div class="ds-ledger-summary" id="dsLedgerSummary"></div>
+          <div class="ds-ledger-list" id="dsLedgerList"></div>
+          <div class="ds-empty-row hidden" id="dsLedgerEmpty">No connections recorded yet. Add a connection to start the ledger.</div>
+        </section>
+
+        <p class="ds-note">Built for fictional FiveM roleplay. Keep real-world sensitive information out of this dossier.</p>
+        <p class="ds-officer-hint hidden" id="dsOfficerHint">You are viewing the dossier in read-only mode. Officers can add and edit entries.</p>
+      </div>
+
+      <div class="patch-area-foot">
+        <button type="button" class="btn btn-outline btn-sm" id="patchLogout">Log Out</button>
+      </div>
+    </section>
+  </div>
+
+  <!-- Detail drawer -->
+  <aside class="ds-detail hidden" id="dsDetail" role="dialog" aria-label="Entry details" aria-modal="false">
+    <div class="ds-detail-head">
+      <div class="ds-eyebrow">Entry Details</div>
+      <button class="ds-icon-btn" id="dsCloseDetail" type="button" aria-label="Close details">&#10005;</button>
+    </div>
+    <div id="dsDetailContent"></div>
+  </aside>
+
+  <!-- Add / edit entry -->
+  <dialog class="ds-modal" id="dsEntryDialog" aria-labelledby="dsEntryTitle">
+    <form id="dsEntryForm" class="ds-modal-form">
+      <div class="ds-modal-head">
+        <div><div class="ds-eyebrow">Dossier Entry</div><h2 id="dsEntryTitle">Add entry</h2></div>
+        <button class="ds-icon-btn" type="button" data-close aria-label="Close">&#10005;</button>
+      </div>
+      <label class="ds-field">Entry Type</label>
+      <div class="ds-type-picker" id="dsTypePicker" role="group" aria-label="Entry type"></div>
+      <input type="hidden" id="dsEntryType" value="organization">
+      <label class="ds-field" for="dsEntryName">Name <em>*</em></label>
+      <input class="ds-input" id="dsEntryName" required maxlength="70" placeholder="E.g., Final Chapter MC">
+      <div class="ds-two">
+        <div>
+          <label class="ds-field" for="dsEntryRole">Role / Title</label>
+          <input class="ds-input" id="dsEntryRole" maxlength="70" placeholder="E.g., Allied chapter">
+        </div>
+        <div>
+          <label class="ds-field" for="dsEntryStatus">Status</label>
+          <select class="ds-input" id="dsEntryStatus">
+            <option>Active</option>
+            <option>On Hold</option>
+            <option>Inactive</option>
+          </select>
+        </div>
+      </div>
+      <label class="ds-field" for="dsEntryContact">Contact (RP)</label>
+      <input class="ds-input" id="dsEntryContact" maxlength="100" placeholder="Character name, radio call sign, etc.">
+      <label class="ds-field" for="dsEntryNotes">Notes</label>
+      <textarea class="ds-input" id="dsEntryNotes" maxlength="500" rows="3" placeholder="Add context for your roleplay dossier."></textarea>
+      <div id="dsCustomFields"></div>
+      <div class="ds-modal-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary btn-sm" id="dsEntrySave">Add to dossier</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Add / edit connection -->
+  <dialog class="ds-modal" id="dsLinkDialog" aria-labelledby="dsLinkTitle">
+    <form id="dsLinkForm" class="ds-modal-form">
+      <div class="ds-modal-head">
+        <div><div class="ds-eyebrow">Relationship</div><h2 id="dsLinkTitle">Add connection</h2></div>
+        <button class="ds-icon-btn" type="button" data-close aria-label="Close">&#10005;</button>
+      </div>
+      <div class="ds-two">
+        <div>
+          <label class="ds-field" for="dsLinkFrom">From</label>
+          <select class="ds-input" id="dsLinkFrom" required></select>
+        </div>
+        <div>
+          <label class="ds-field" for="dsLinkTo">Connected to</label>
+          <select class="ds-input" id="dsLinkTo" required></select>
+        </div>
+      </div>
+      <label class="ds-field" for="dsLinkKind">Relationship Type</label>
+      <select class="ds-input" id="dsLinkKind"></select>
+      <label class="ds-field" for="dsLinkLabel">Short Label</label>
+      <input class="ds-input" id="dsLinkLabel" maxlength="70" placeholder="E.g., Shared event venue">
+      <div class="ds-two">
+        <div>
+          <label class="ds-field" for="dsLinkAmount">Recorded Amount</label>
+          <input class="ds-input" id="dsLinkAmount" type="number" step="0.01" placeholder="0.00">
+          <small class="ds-help">Positive amounts are revenue; negative amounts are losses.</small>
+        </div>
+        <div>
+          <label class="ds-field" for="dsLinkDate">Date</label>
+          <input class="ds-input" id="dsLinkDate" type="date">
+        </div>
+      </div>
+      <label class="ds-field" for="dsLinkNotes">Notes</label>
+      <textarea class="ds-input" id="dsLinkNotes" maxlength="500" rows="3" placeholder="Add optional roleplay context."></textarea>
+      <div class="ds-modal-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary btn-sm">Add connection</button>
+      </div>
+    </form>
+  </dialog>
+
+  <!-- Settings -->
+  <dialog class="ds-modal ds-wide" id="dsSettingsDialog" aria-labelledby="dsSettingsTitle">
+    <form id="dsSettingsForm" class="ds-modal-form">
+      <div class="ds-modal-head">
+        <div><div class="ds-eyebrow">Personalize Your Workspace</div><h2 id="dsSettingsTitle">Dossier Settings</h2></div>
+        <button class="ds-icon-btn" type="button" data-close aria-label="Close settings">&#10005;</button>
+      </div>
+      <div class="ds-settings-grid">
+        <section class="ds-settings-card">
+          <h3>Club Identity</h3>
+          <label class="ds-field" for="dsSetName">Club / Organization Name</label>
+          <input class="ds-input" id="dsSetName" maxlength="50">
+          <div class="ds-two">
+            <div>
+              <label class="ds-field" for="dsSetMark">Short Mark</label>
+              <input class="ds-input" id="dsSetMark" maxlength="4" placeholder="RH">
+            </div>
+            <div>
+              <label class="ds-field" for="dsSetSubtitle">Dossier Subtitle</label>
+              <input class="ds-input" id="dsSetSubtitle" maxlength="32" placeholder="Club Dossier">
+            </div>
+          </div>
+        </section>
+        <section class="ds-settings-card">
+          <h3>Appearance</h3>
+          <div class="ds-two">
+            <div>
+              <label class="ds-field" for="dsSetAccent">Accent Color</label>
+              <div class="ds-color-field">
+                <input id="dsSetAccent" type="color" aria-label="Accent color">
+                <span class="ds-help">Used for the map and highlights.</span>
+              </div>
+            </div>
+            <div>
+              <label class="ds-field" for="dsSetCurrency">Ledger Currency</label>
+              <select class="ds-input" id="dsSetCurrency">
+                <option value="USD">USD - US Dollar</option>
+                <option value="CAD">CAD - Canadian Dollar</option>
+                <option value="EUR">EUR - Euro</option>
+                <option value="GBP">GBP - Pound Sterling</option>
+                <option value="GTC">GTC - Server Currency</option>
+              </select>
+            </div>
+          </div>
+          <label class="ds-motion-row">
+            <input id="dsSetMotion" type="checkbox">
+            <span class="ds-motion-copy"><strong>Enable interface animations</strong><small>Personal to this browser. Reduced-motion preferences are always respected.</small></span>
+          </label>
+        </section>
+        <section class="ds-settings-card ds-settings-wide">
+          <h3>Custom Categories</h3>
+          <p>Separate category names with commas. Existing entries keep their saved category if you remove it here.</p>
+          <label class="ds-field" for="dsSetEntryTypes">Entry Types</label>
+          <input class="ds-input" id="dsSetEntryTypes" maxlength="240" placeholder="Organization, Business, Person">
+          <label class="ds-field" for="dsSetRelTypes">Relationship Types</label>
+          <input class="ds-input" id="dsSetRelTypes" maxlength="240" placeholder="Business, Alliance, Conflict/War, Affiliated, Other">
+          <label class="ds-field" for="dsSetCustomFields">Additional Entry Fields</label>
+          <input class="ds-input" id="dsSetCustomFields" maxlength="240" placeholder="Territory, Preferred Contact, Notes">
+          <small class="ds-help">These custom text fields appear on every entry form and detail card.</small>
+        </section>
+      </div>
+      <div class="ds-modal-actions">
+        <button type="button" class="btn btn-outline btn-sm" data-close>Cancel</button>
+        <button type="submit" class="btn btn-primary btn-sm">Save settings</button>
+      </div>
+    </form>
+  </dialog>
+
+  <div class="ds-toast" id="dsToast" role="status" aria-live="polite"></div>
+
+  <footer class="footer">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <span class="brand-text">REBEL<span class="accent">HOUNDS</span>MC</span>
+        <p>&copy; 2026 Rebel Hounds MC. Not affiliated with Rockstar Games or Take-Two Interactive.</p>
+      </div>
+      <ul class="footer-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#rules">Rules</a></li>
+        <li><a href="recruitment">Recruitment</a></li>
+      </ul>
+    </div>
+  </footer>
+
+  <script src="auth-widget.js"></script>
+  <script src="theme.js?v=1"></script>
+  <script src="portal.js?v=6"></script>
+  <script src="track.js"></script>
+  <script src="portal-dossier.js?v=1"></script>
+</body>
+</html>

@@ -6,7 +6,7 @@ if ($_SERVER['REQUEST_METHOD'] === 'OPTIONS') { http_response_code(204); exit; }
 
 if (!isLoggedIn()) { http_response_code(401); echo json_encode(['error'=>'Not logged in']); exit; }
 
-$KEYS = ['badges', 'roster', 'prospects', 'finance'];
+$KEYS = ['badges', 'roster', 'prospects', 'finance', 'dossier'];
 $key = isset($_GET['key']) ? $_GET['key'] : '';
 if (!in_array($key, $KEYS, true)) { http_response_code(400); echo json_encode(['error'=>'Unknown key']); exit; }
 
