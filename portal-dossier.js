@@ -372,8 +372,11 @@
 
     var maxR = 320;
     Object.keys(radius).forEach(function (k) { maxR = Math.max(maxR, radius[k]); });
-    var W = Math.max(w, 2 * (maxR + NODE_W / 2 + 70));
-    var H = Math.max(h, 2 * (maxR + NODE_H / 2 + 70));
+    // When the map is empty (only the core seed), fit the canvas to the
+    // viewport so the onboarding message is centered without scrollbars.
+    var hasRings = Object.keys(rings).length > 0;
+    var W = hasRings ? Math.max(w, 2 * (maxR + NODE_W / 2 + 70)) : w;
+    var H = hasRings ? Math.max(h, 2 * (maxR + NODE_H / 2 + 70)) : h;
     var cx = W / 2, cy = H / 2;
 
     var positions = new Map();
@@ -421,7 +424,9 @@
     canvas.style.height = layout.height + 'px';
     canvas.style.transform = 'scale(' + (zoom / 100) + ')';
     $('#dsZoomLabel').textContent = zoom + '%';
-    $('#dsMapEmpty').classList.toggle('hidden', state.entities.length > 1);
+    var isEmptyMap = state.entities.length <= 1;
+    $('#dsMapEmpty').classList.toggle('hidden', !isEmptyMap);
+    layer.classList.toggle('hidden', isEmptyMap);
 
     svg.setAttribute('viewBox', '0 0 ' + layout.width + ' ' + layout.height);
     svg.setAttribute('width', layout.width);
