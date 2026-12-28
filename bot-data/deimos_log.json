@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:57:26,415 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
   "2026-12-28 02:57:26,420 - utils.checkin_database - INFO - Checkin database initialized",
   "2026-12-28 02:57:26,420 - __main__ - INFO - Successfully loaded cogs.events",
   "2026-12-28 02:57:26,420 - __main__ - INFO - LOA expiration check task started",
@@ -198,5 +197,6 @@
   "2026-12-28 12:12:31,121 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 12:17:30,980 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 12:22:30,992 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 12:24:09,605 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 9cc2f14b9835407b2f91e9b267b23736."
+  "2026-12-28 12:24:09,605 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 9cc2f14b9835407b2f91e9b267b23736.",
+  "2026-12-28 12:27:31,131 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
