@@ -1,8 +1,4 @@
 [
-  "2026-12-28 02:57:26,278 - utils.playtime_database - INFO - Initializing playtime database tables",
-  "2026-12-28 02:57:26,281 - utils.playtime_database - INFO - Shared playtime database connection established",
-  "2026-12-28 02:57:26,283 - utils.playtime_database - INFO - Database migration check complete",
-  "2026-12-28 02:57:26,284 - utils.playtime_database - INFO - Playtime database tables initialized successfully",
   "2026-12-28 02:57:26,284 - cogs.playtime_tracker - INFO - Playtime database initialized",
   "2026-12-28 02:57:26,285 - cogs.playtime_tracker - INFO - Monthly reset task started",
   "2026-12-28 02:57:26,286 - __main__ - INFO - Successfully loaded cogs.playtime_tracker",
@@ -198,5 +194,9 @@
   "2026-12-28 09:06:19,763 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:06:19 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-12-28 09:07:30,920 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 09:12:30,970 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 09:17:30,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 09:17:30,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 09:20:35,111 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:20:35 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-12-28 09:20:36,363 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:20:36 +0000] \"GET /api/me HTTP/1.1\" 401 195 \"https://seq-precision-clone-performing.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-12-28 09:20:36,432 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:20:36 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"https://seq-precision-clone-performing.trycloudflare.com/\" \"Mozilla/5.0 (X11; Linux aarch64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36\"",
+  "2026-12-28 09:22:31,056 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
