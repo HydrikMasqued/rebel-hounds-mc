@@ -1,11 +1,4 @@
 [
-  "2026-12-28 14:47:31,304 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 14:52:31,224 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 14:57:31,031 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:02:30,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:07:31,024 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:12:31,010 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:17:30,989 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 15:22:31,068 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 15:27:31,112 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 15:32:30,967 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +191,12 @@
   "2026-12-28 18:37:05,795 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 18:38:02,507 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
   "2026-12-28 18:38:02,508 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-28 18:42:05,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 18:42:05,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 18:45:02,251 - utils.playtime_database - INFO - Ended vital session for user 391042658912567296: 419 seconds",
+  "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 0h 6m",
+  "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-28 18:46:52,315 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
+  "2026-12-28 18:46:52,315 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-28 18:47:05,750 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
