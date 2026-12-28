@@ -415,8 +415,9 @@
 }
 
 .ds-node-core {
-  border-color: color-mix(in srgb, var(--ds-accent, var(--primary)) 55%, var(--border));
-  background: color-mix(in srgb, var(--ds-accent, var(--primary)) 12%, var(--dark-3));
+  border-color: color-mix(in srgb, var(--ds-accent, var(--primary)) 65%, var(--border));
+  background: color-mix(in srgb, var(--ds-accent, var(--primary)) 15%, var(--dark-3));
+  box-shadow: 0 10px 34px rgba(0, 0, 0, 0.5), 0 0 0 1px color-mix(in srgb, var(--ds-accent, var(--primary)) 30%, transparent);
 }
 
 .ds-node-top {

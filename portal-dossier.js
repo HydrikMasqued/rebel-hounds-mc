@@ -45,6 +45,8 @@
   var editingLinkId = null;
   var zoom = 100;
   var toastTimer = null;
+  var NODE_W = 232;
+  var NODE_H = 106;
 
   /* ---------- helpers ---------- */
   function $(s, root) { return (root || document).querySelector(s); }
@@ -243,6 +245,7 @@
     state = normalize(doc);
     applySettings();
     renderAll();
+    centerMap();
     if (selectedId && entityById(selectedId)) showDetails(selectedId);
     else { selectedId = null; $('#dsDetail').classList.add('hidden'); }
   }
@@ -318,47 +321,93 @@
   }
 
   /* ---------- relationship map ---------- */
+  // Approximate the node's rounded card as an ellipse and return how far
+  // a line from its center exits the card edge toward (ux, uy).
+  function nodeEdgeRadius(ux, uy) {
+    var hw = NODE_W / 2, hh = NODE_H / 2;
+    return 1 / Math.sqrt((ux * ux) / (hw * hw) + (uy * uy) / (hh * hh));
+  }
+
+  // Concentric layout: the core organization sits at the center of the
+  // canvas and each ring of connected entries radiates out around it.
   function layoutPositions() {
     var vp = $('#dsMapViewport');
-    var w = Math.max(vp.clientWidth, 700);
-    var h = Math.max(vp.clientHeight, 450);
-    var positions = new Map();
-    positions.set(CORE_ID, { x: 52, y: Math.round(h / 2 - 53) });
-    var nonCore = state.entities.filter(function (e) { return e.id !== CORE_ID; });
-    if (!nonCore.length) return { positions: positions, width: w, height: h };
+    var w = Math.max(vp.clientWidth, 900);
+    var h = Math.max(vp.clientHeight, 620);
 
-    var colWidth = 310, rowHeight = 150, left = 330, top = 40;
+    var adjacency = {};
+    state.links.forEach(function (l) {
+      if (!adjacency[l.from]) adjacency[l.from] = [];
+      if (!adjacency[l.to]) adjacency[l.to] = [];
+      if (adjacency[l.from].indexOf(l.to) < 0) adjacency[l.from].push(l.to);
+      if (adjacency[l.to].indexOf(l.from) < 0) adjacency[l.to].push(l.from);
+    });
+
+    // Ring distance from the core; loose entries join the first ring.
     var depth = new Map();
     depth.set(CORE_ID, 0);
     var queue = [CORE_ID];
     while (queue.length) {
       var current = queue.shift();
-      state.links.forEach(function (l) {
-        var next = null;
-        if (l.from === current) next = l.to;
-        else if (l.to === current) next = l.from;
-        if (next && !depth.has(next)) { depth.set(next, depth.get(current) + 1); queue.push(next); }
+      (adjacency[current] || []).forEach(function (n) {
+        if (!depth.has(n)) { depth.set(n, depth.get(current) + 1); queue.push(n); }
       });
     }
-    var layers = {};
-    nonCore.forEach(function (item) {
-      var layer = Math.max(1, depth.get(item.id) || 1);
-      if (!layers[layer]) layers[layer] = [];
-      layers[layer].push(item);
+    var rings = {};
+    state.entities.forEach(function (item) {
+      if (item.id === CORE_ID) return;
+      var d = depth.has(item.id) ? depth.get(item.id) : 1;
+      if (!rings[d]) rings[d] = [];
+      rings[d].push(item);
     });
-    Object.keys(layers).map(Number).sort(function (a, b) { return a - b; }).forEach(function (layer) {
-      var items = layers[layer];
-      items.forEach(function (item, index) {
+
+    // Radius per ring: far enough out that neighbouring cards never touch.
+    var NODE_GAP = NODE_W + 46;
+    var radius = { 0: 0 };
+    Object.keys(rings).map(Number).sort(function (a, b) { return a - b; }).forEach(function (d) {
+      var n = rings[d].length;
+      var needed = n > 2 ? NODE_GAP / (2 * Math.sin(Math.PI / n)) : NODE_GAP;
+      radius[d] = Math.max(320 + (d - 1) * 260, needed);
+    });
+
+    var maxR = 320;
+    Object.keys(radius).forEach(function (k) { maxR = Math.max(maxR, radius[k]); });
+    var W = Math.max(w, 2 * (maxR + NODE_W / 2 + 70));
+    var H = Math.max(h, 2 * (maxR + NODE_H / 2 + 70));
+    var cx = W / 2, cy = H / 2;
+
+    var positions = new Map();
+    positions.set(CORE_ID, { x: cx - NODE_W / 2, y: cy - NODE_H / 2 });
+
+    function anchorAngle(item, ringIndex) {
+      var links = adjacency[item.id] || [];
+      for (var i = 0; i < links.length; i++) {
+        if ((depth.get(links[i]) || 0) < ringIndex) {
+          var p = positions.get(links[i]);
+          if (p) return Math.atan2(p.y + NODE_H / 2 - cy, p.x + NODE_W / 2 - cx);
+        }
+      }
+      return 0;
+    }
+
+    Object.keys(rings).map(Number).sort(function (a, b) { return a - b; }).forEach(function (d) {
+      var items = rings[d].slice();
+      // Keep branches together: order each ring by the direction of the
+      // link back toward the core so related entries sit side by side.
+      if (d >= 2 && items.length > 1) {
+        items.sort(function (a, b) { return anchorAngle(a, d) - anchorAngle(b, d); });
+      }
+      var step = (Math.PI * 2) / items.length;
+      items.forEach(function (item, i) {
+        var angle = -Math.PI / 2 + i * step;
         positions.set(item.id, {
-          x: left + (layer - 1) * colWidth,
-          y: top + index * rowHeight + Math.max(0, (h - (items.length * rowHeight - 28)) / 2 - 45)
+          x: cx + Math.cos(angle) * radius[d] - NODE_W / 2,
+          y: cy + Math.sin(angle) * radius[d] - NODE_H / 2
         });
       });
     });
 
-    var maxX = w, maxY = h;
-    positions.forEach(function (p) { maxX = Math.max(maxX, p.x + 250); maxY = Math.max(maxY, p.y + 130); });
-    return { positions: positions, width: maxX + 30, height: maxY + 25 };
+    return { positions: positions, width: W, height: H, coreX: cx, coreY: cy };
   }
 
   function renderNetwork() {
@@ -381,12 +430,17 @@
     var edges = state.links.map(function (link) {
       var a = positions.get(link.from), b = positions.get(link.to);
       if (!a || !b) return '';
-      var forward = a.x <= b.x;
-      var x1 = forward ? a.x + 232 : a.x, y1 = a.y + 53;
-      var x2 = forward ? b.x : b.x + 232, y2 = b.y + 53;
-      var bend = Math.max(34, Math.abs(x2 - x1) * 0.45);
-      var d = 'M ' + x1 + ' ' + y1 + ' C ' + (x1 + bend) + ' ' + y1 + ', ' + (x2 - bend) + ' ' + y2 + ', ' + x2 + ' ' + y2;
-      var mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - 9;
+      var acx = a.x + NODE_W / 2, acy = a.y + NODE_H / 2;
+      var bcx = b.x + NODE_W / 2, bcy = b.y + NODE_H / 2;
+      var vx = bcx - acx, vy = bcy - acy;
+      var dist = Math.sqrt(vx * vx + vy * vy) || 1;
+      var ux = vx / dist, uy = vy / dist;
+      var x1 = acx + ux * nodeEdgeRadius(ux, uy), y1 = acy + uy * nodeEdgeRadius(ux, uy);
+      var x2 = bcx - ux * nodeEdgeRadius(ux, uy), y2 = bcy - uy * nodeEdgeRadius(ux, uy);
+      var mx = (x1 + x2) / 2, my = (y1 + y2) / 2;
+      var bow = 22;
+      mx += -uy * bow; my += ux * bow;
+      var d = 'M ' + x1 + ' ' + y1 + ' Q ' + mx + ' ' + my + ', ' + x2 + ' ' + y2;
       var relation = link.label || relationLabel(link.kind);
       var amount = (link.amount !== '' && link.amount != null) ? money(link.amount) : '';
       var plateW = Math.max(62, relation.length * 8.4);
@@ -811,10 +865,17 @@
   $('#dsZoomFit').addEventListener('click', function () {
     zoom = 100;
     renderNetwork();
-    var vp = $('#dsMapViewport');
-    if (vp.scrollTo) vp.scrollTo({ left: 0, top: 0, behavior: motionEnabled() ? 'smooth' : 'auto' });
-    else { vp.scrollLeft = 0; vp.scrollTop = 0; }
+    centerMap();
   });
+
+  // Scroll the viewport so the core node sits in the middle of the window.
+  function centerMap() {
+    var vp = $('#dsMapViewport');
+    var left = Math.max(0, (vp.scrollWidth - vp.clientWidth) / 2);
+    var top = Math.max(0, (vp.scrollHeight - vp.clientHeight) / 2);
+    if (vp.scrollTo) vp.scrollTo({ left: left, top: top, behavior: motionEnabled() ? 'smooth' : 'auto' });
+    else { vp.scrollLeft = left; vp.scrollTop = top; }
+  }
 
   // Drag to pan the map.
   (function () {
