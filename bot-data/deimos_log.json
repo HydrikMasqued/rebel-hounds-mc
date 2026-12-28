@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:50:00,814 - utils.church_database - INFO - Church database connection closed",
   "2026-12-28 02:50:00,814 - cogs.church_tracker - INFO - Church tracker unloaded",
   "2026-12-28 02:50:00,817 - utils.church_database - INFO - Church database connection closed",
   "2026-12-28 02:50:00,820 - utils.loa_database - INFO - LOA database connection closed",
@@ -198,5 +197,6 @@
   "2026-12-28 06:32:30,899 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 06:37:30,937 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 06:42:30,989 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 06:47:30,986 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 06:47:30,986 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 06:52:31,077 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
