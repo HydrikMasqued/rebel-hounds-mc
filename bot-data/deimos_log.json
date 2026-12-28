@@ -1,7 +1,4 @@
 [
-  "2026-12-28 13:32:31,060 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 13:37:31,051 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 13:42:31,122 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 13:47:31,148 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 13:52:31,065 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 13:57:31,008 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-28 17:47:11,345 - cogs.action_panel - INFO - Action panel (loa) refreshed",
   "2026-12-28 17:47:12,331 - cogs.action_panel - INFO - Action panel (reports) refreshed",
   "2026-12-28 17:47:13,389 - cogs.action_panel - INFO - Action panel (tasks) refreshed",
-  "2026-12-28 17:47:14,484 - cogs.action_panel - INFO - Action panel (setup) refreshed"
+  "2026-12-28 17:47:14,484 - cogs.action_panel - INFO - Action panel (setup) refreshed",
+  "2026-12-28 17:49:26,686 - discord.ext.commands.bot - ERROR - Ignoring exception in command None",
+  "discord.ext.commands.errors.CommandNotFound: Command \"sync\" is not found",
+  "2026-12-28 17:52:05,596 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
