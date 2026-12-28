@@ -1,5 +1,4 @@
 [
-  "2026-12-27 14:49:43,468 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-27 14:51:54,732 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 14:56:54,806 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-27 15:01:54,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-28 01:36:54,750 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 01:41:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 01:42:36,591 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:01:42:36 +0000] \"HEAD / HTTP/1.1\" 200 155 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
-  "2026-12-28 01:42:36,620 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:01:42:36 +0000] \"HEAD / HTTP/1.1\" 200 155 \"http://engineers-assisted-robust-invitations.trycloudflare.com\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\""
+  "2026-12-28 01:42:36,620 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:01:42:36 +0000] \"HEAD / HTTP/1.1\" 200 155 \"http://engineers-assisted-robust-invitations.trycloudflare.com\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
+  "2026-12-28 01:46:54,721 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
