@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:57:26,278 - cogs.playtime_tracker - INFO - Playtime tracker initialized with dual-channel support",
   "2026-12-28 02:57:26,278 - utils.playtime_database - INFO - Initializing playtime database tables",
   "2026-12-28 02:57:26,281 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-28 02:57:26,283 - utils.playtime_database - INFO - Database migration check complete",
@@ -198,5 +197,6 @@
   "2026-12-28 09:05:33,870 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:05:33 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\"",
   "2026-12-28 09:06:19,763 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:09:06:19 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-12-28 09:07:30,920 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 09:12:30,970 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 09:12:30,970 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 09:17:30,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
