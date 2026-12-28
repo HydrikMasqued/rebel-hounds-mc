@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:00,363 - utils.api - INFO - API key loaded: th3ZzxMX...",
   "2026-12-28 17:47:00,364 - __main__ - INFO - Starting Gatekeeper Bot...",
   "2026-12-28 17:47:00,364 - discord.client - INFO - logging in using static token",
   "2026-12-28 17:47:00,842 - utils.database - INFO - Initializing database tables",
@@ -198,5 +197,6 @@
   "2026-12-28 22:02:07,482 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:07:05,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:12:05,620 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:17:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 22:17:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 22:22:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
