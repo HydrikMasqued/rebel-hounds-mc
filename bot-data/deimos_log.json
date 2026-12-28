@@ -1,9 +1,4 @@
 [
-  "2026-12-28 17:47:00,901 - cogs.playtime_tracker - INFO - Playtime database initialized",
-  "2026-12-28 17:47:00,902 - cogs.playtime_tracker - INFO - Monthly reset task started",
-  "2026-12-28 17:47:00,902 - __main__ - INFO - Successfully loaded cogs.playtime_tracker",
-  "2026-12-28 17:47:00,903 - cogs.contribution_verification - INFO - Contribution verification cog initialized",
-  "2026-12-28 17:47:00,903 - cogs.contribution_verification - INFO - Contribution timeout check task started",
   "2026-12-28 17:47:00,904 - __main__ - INFO - Successfully loaded cogs.contribution_verification",
   "2026-12-28 17:47:00,908 - utils.church_database - INFO - Church database manager initialized with path: data/church.db",
   "2026-12-28 17:47:00,908 - cogs.church_tracker - INFO - Church tracker initialized",
@@ -198,5 +193,10 @@
   "2026-12-28 23:17:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 23:22:05,613 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 23:27:05,553 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 23:32:05,565 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 23:32:05,565 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 23:37:05,600 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 23:38:56,264 - utils.playtime_database - INFO - Ended vital session for user 287694223707340800: 4362 seconds",
+  "2026-12-28 23:38:56,265 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for gingerbean2112: 1h 12m",
+  "2026-12-28 23:38:56,265 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-28 23:38:56,265 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
