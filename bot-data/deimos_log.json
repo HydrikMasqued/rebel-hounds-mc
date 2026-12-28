@@ -1,7 +1,4 @@
 [
-  "2026-12-28 17:47:00,857 - utils.loa_database - INFO - LOA database tables initialized successfully",
-  "2026-12-28 17:47:00,857 - __main__ - INFO - Successfully loaded cogs.loa_system",
-  "2026-12-28 17:47:00,885 - __main__ - INFO - Successfully loaded cogs.membership",
   "2026-12-28 17:47:00,888 - __main__ - INFO - Successfully loaded cogs.configuration",
   "2026-12-28 17:47:00,891 - cogs.direct_messaging - INFO - Loaded 55 saved DM conversation(s)",
   "2026-12-28 17:47:00,891 - __main__ - INFO - Successfully loaded cogs.direct_messaging",
@@ -198,5 +195,8 @@
   "2026-12-28 22:37:05,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:38:30,099 - utils.playtime_database - INFO - Started vital session for user 181143017619587073 in guild 889005510286786601",
   "2026-12-28 22:38:30,099 - cogs.playtime_tracker - INFO - Started vital playtime tracking for jayreaper in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-28 22:42:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 22:42:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 22:47:05,580 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 22:52:05,338 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
+  "2026-12-28 22:52:05,570 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
