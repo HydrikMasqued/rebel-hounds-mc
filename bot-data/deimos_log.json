@@ -1,7 +1,4 @@
 [
-  "2026-12-28 17:07:31,054 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 17:12:31,115 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 17:17:31,054 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 17:22:31,336 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 17:27:30,945 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 17:32:31,114 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-28 20:17:05,730 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 20:22:05,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 20:27:05,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 20:27:50,163 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:20:27:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\""
+  "2026-12-28 20:27:50,163 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:20:27:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\"",
+  "2026-12-28 20:30:49,087 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:20:30:49 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
+  "2026-12-28 20:32:05,892 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 20:32:56,482 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:20:32:56 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\""
 ]
