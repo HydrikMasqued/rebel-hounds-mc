@@ -1,7 +1,4 @@
 [
-  "2026-12-28 17:47:00,364 - __main__ - INFO - Starting Gatekeeper Bot...",
-  "2026-12-28 17:47:00,364 - discord.client - INFO - logging in using static token",
-  "2026-12-28 17:47:00,842 - utils.database - INFO - Initializing database tables",
   "2026-12-28 17:47:00,845 - utils.database - INFO - Shared database connection established",
   "2026-12-28 17:47:00,850 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-28 17:47:00,850 - __main__ - INFO - Database initialized in setup hook",
@@ -198,5 +195,8 @@
   "2026-12-28 22:07:05,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:12:05,620 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:17:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:22:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 22:22:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 22:26:14,053 - utils.playtime_database - INFO - Started vital session for user 287694223707340800 in guild 889005510286786601",
+  "2026-12-28 22:26:14,053 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-28 22:27:05,570 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
