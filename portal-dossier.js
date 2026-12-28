@@ -551,6 +551,7 @@
   }
 
   function openEntry(entity) {
+    if (!state) return;
     editingId = entity ? entity.id : null;
     $('#dsEntryTitle').textContent = entity ? 'Edit entry' : 'Add entry';
     $('#dsEntrySave').textContent = entity ? 'Save changes' : 'Add to dossier';
@@ -586,6 +587,7 @@
 
   /* ---------- connection dialog ---------- */
   function openLink(fromId, linkId) {
+    if (!state) return;
     if (state.entities.length < 2 && !linkId) {
       notify('Add another entry before creating a connection.');
       return;
@@ -631,6 +633,7 @@
 
   /* ---------- settings dialog ---------- */
   function openSettings() {
+    if (!state) return;
     var s = state.settings;
     $('#dsSetName').value = s.clubName;
     $('#dsSetMark').value = s.shortMark;
@@ -646,6 +649,7 @@
 
   /* ---------- import / export ---------- */
   function exportBackup() {
+    if (!state) return;
     var payload = {
       app: 'Rebel Hounds Club Dossier',
       version: 1,
