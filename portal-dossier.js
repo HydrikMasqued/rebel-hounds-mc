@@ -278,9 +278,9 @@
     var app = $('#dsApp');
     app.style.setProperty('--ds-accent', s.accentColor);
     app.dataset.motion = motionEnabled() ? 'on' : 'off';
-    $('#dsMark').textContent = s.shortMark || 'RH';
-    $('#dsClubName').textContent = s.clubName || defaultSettings.clubName;
-    $('#dsSubtitle').textContent = s.subtitle || defaultSettings.subtitle;
+    var mark = $('#dsMark'); if (mark) mark.textContent = s.shortMark || 'RH';
+    var nameEl = $('#dsClubName'); if (nameEl) nameEl.textContent = s.clubName || defaultSettings.clubName;
+    var subEl = $('#dsSubtitle'); if (subEl) subEl.textContent = s.subtitle || defaultSettings.subtitle;
     renderLegend();
   }
 

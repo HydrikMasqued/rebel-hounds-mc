@@ -13,6 +13,7 @@
 .ds-masthead {
   display: flex;
   align-items: center;
+  justify-content: flex-end;
   gap: 1.1rem;
   flex-wrap: wrap;
   margin-bottom: 1.6rem;
