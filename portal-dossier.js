@@ -323,11 +323,11 @@
     var w = Math.max(vp.clientWidth, 700);
     var h = Math.max(vp.clientHeight, 450);
     var positions = new Map();
-    positions.set(CORE_ID, { x: 52, y: Math.round(h / 2 - 41) });
+    positions.set(CORE_ID, { x: 52, y: Math.round(h / 2 - 53) });
     var nonCore = state.entities.filter(function (e) { return e.id !== CORE_ID; });
     if (!nonCore.length) return { positions: positions, width: w, height: h };
 
-    var colWidth = 250, rowHeight = 122, left = 300, top = 40;
+    var colWidth = 310, rowHeight = 150, left = 330, top = 40;
     var depth = new Map();
     depth.set(CORE_ID, 0);
     var queue = [CORE_ID];
@@ -357,7 +357,7 @@
     });
 
     var maxX = w, maxY = h;
-    positions.forEach(function (p) { maxX = Math.max(maxX, p.x + 195); maxY = Math.max(maxY, p.y + 105); });
+    positions.forEach(function (p) { maxX = Math.max(maxX, p.x + 250); maxY = Math.max(maxY, p.y + 130); });
     return { positions: positions, width: maxX + 30, height: maxY + 25 };
   }
 
@@ -382,20 +382,20 @@
       var a = positions.get(link.from), b = positions.get(link.to);
       if (!a || !b) return '';
       var forward = a.x <= b.x;
-      var x1 = forward ? a.x + 184 : a.x, y1 = a.y + 41;
-      var x2 = forward ? b.x : b.x + 184, y2 = b.y + 41;
+      var x1 = forward ? a.x + 232 : a.x, y1 = a.y + 53;
+      var x2 = forward ? b.x : b.x + 232, y2 = b.y + 53;
       var bend = Math.max(34, Math.abs(x2 - x1) * 0.45);
       var d = 'M ' + x1 + ' ' + y1 + ' C ' + (x1 + bend) + ' ' + y1 + ', ' + (x2 - bend) + ' ' + y2 + ', ' + x2 + ' ' + y2;
       var mx = (x1 + x2) / 2, my = (y1 + y2) / 2 - 9;
       var relation = link.label || relationLabel(link.kind);
       var amount = (link.amount !== '' && link.amount != null) ? money(link.amount) : '';
-      var plateW = Math.max(46, relation.length * 6.4);
+      var plateW = Math.max(62, relation.length * 8.4);
       var label = esc(relation);
       return '<g>' +
         '<path class="ds-edge-line ' + kindClass(link.kind) + '" pathLength="1000" d="' + d + '"/>' +
-        '<rect class="ds-edge-plate" x="' + (mx - plateW / 2) + '" y="' + (my - 11) + '" width="' + plateW + '" height="18" rx="3"/>' +
-        '<text class="ds-edge-label" x="' + mx + '" y="' + (my + 2) + '" text-anchor="middle">' + label + '</text>' +
-        (amount ? '<text class="ds-edge-value" x="' + mx + '" y="' + (my + 19) + '" text-anchor="middle">' + esc(amount) + '</text>' : '') +
+        '<rect class="ds-edge-plate" x="' + (mx - plateW / 2) + '" y="' + (my - 13) + '" width="' + plateW + '" height="22" rx="3"/>' +
+        '<text class="ds-edge-label" x="' + mx + '" y="' + (my + 3) + '" text-anchor="middle">' + label + '</text>' +
+        (amount ? '<text class="ds-edge-value" x="' + mx + '" y="' + (my + 26) + '" text-anchor="middle">' + esc(amount) + '</text>' : '') +
         '</g>';
     }).join('');
     svg.innerHTML = edges;

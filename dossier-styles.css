@@ -5,6 +5,11 @@
  */
 
 /* ---------- Masthead & toolbar ---------- */
+/* Wider workspace than the site's standard 1000px reading column. */
+.ds-wide {
+  max-width: 1420px;
+}
+
 .ds-masthead {
   display: flex;
   align-items: center;
@@ -14,15 +19,15 @@
 }
 
 .ds-mark {
-  width: 58px;
-  height: 58px;
+  width: 72px;
+  height: 72px;
   flex-shrink: 0;
   border: 1px solid color-mix(in srgb, var(--ds-accent, var(--primary)) 55%, var(--border));
   background: color-mix(in srgb, var(--ds-accent, var(--primary)) 12%, var(--dark-3));
   display: grid;
   place-items: center;
   font-family: var(--font-display);
-  font-size: 1.25rem;
+  font-size: 1.7rem;
   letter-spacing: 2px;
   color: color-mix(in srgb, var(--ds-accent, var(--primary)) 82%, white);
   transform: rotate(-3deg);
@@ -46,7 +51,7 @@
 .ds-masthead-copy .section-title {
   display: block;
   text-align: left;
-  font-size: clamp(1.5rem, 3.4vw, 2.1rem);
+  font-size: clamp(1.9rem, 3.6vw, 2.6rem);
   margin: 0;
 }
 
@@ -58,7 +63,7 @@
 
 .ds-masthead-copy .section-sub {
   margin-top: 0.55rem;
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   letter-spacing: 1.4px;
   text-transform: uppercase;
 }
@@ -93,10 +98,10 @@
   color: var(--muted);
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.82rem;
+  font-size: 1rem;
   letter-spacing: 1.4px;
   text-transform: uppercase;
-  padding: 0.5rem 1rem;
+  padding: 0.7rem 1.35rem;
   border-radius: 2px;
   cursor: pointer;
   transition: color 0.2s ease, border-color 0.2s ease, background 0.2s ease;
@@ -120,8 +125,8 @@
   border: 1px solid var(--border);
   background: var(--dark-2);
   border-radius: 3px;
-  padding: 0.3rem 0.75rem;
-  min-width: 210px;
+  padding: 0.45rem 0.75rem;
+  min-width: 260px;
 }
 
 .ds-search input {
@@ -130,7 +135,7 @@
   background: transparent;
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 0.92rem;
+  font-size: 1.05rem;
   width: 100%;
 }
 
@@ -150,7 +155,7 @@
   border: 1px solid var(--border);
   background: var(--dark-2);
   border-radius: 6px;
-  padding: 1.1rem 1.25rem;
+  padding: 1.35rem 1.5rem;
   position: relative;
   overflow: hidden;
   opacity: 0;
@@ -180,16 +185,16 @@
 
 .ds-stat-label {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   letter-spacing: 1.4px;
   text-transform: uppercase;
   color: var(--muted);
-  margin-bottom: 0.3rem;
+  margin-bottom: 0.35rem;
 }
 
 .ds-stat strong {
   font-family: var(--font-display);
-  font-size: 1.75rem;
+  font-size: 2.35rem;
   letter-spacing: 1.5px;
   font-weight: 400;
   color: var(--text);
@@ -197,9 +202,9 @@
 
 .ds-stat small {
   display: block;
-  margin-top: 0.25rem;
+  margin-top: 0.3rem;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.85rem;
 }
 
 .ds-stat.positive strong { color: var(--ds-green, #76a281); }
@@ -222,13 +227,13 @@
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
-  padding: 0.9rem 1.15rem;
+  padding: 1.15rem 1.4rem;
   border-bottom: 1px solid var(--border);
 }
 
 .ds-panel-title {
   font-family: var(--font-display);
-  font-size: 1.15rem;
+  font-size: 1.55rem;
   letter-spacing: 2px;
   color: var(--text);
   margin: 0;
@@ -236,7 +241,7 @@
 
 .ds-panel-sub {
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 1rem;
   margin-left: 0.75rem;
 }
 
@@ -259,14 +264,14 @@
   align-items: center;
   gap: 0.35rem;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   letter-spacing: 0.6px;
   text-transform: uppercase;
 }
 
 .ds-legend-dot {
-  width: 8px;
-  height: 8px;
+  width: 10px;
+  height: 10px;
   border-radius: 50%;
   background: var(--muted);
 }
@@ -277,8 +282,8 @@
 .ds-legend-dot.affiliated { background: #6b7f8c; }
 
 .ds-icon-btn {
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   display: grid;
   place-items: center;
   border: 1px solid var(--border);
@@ -287,7 +292,7 @@
   border-radius: 3px;
   cursor: pointer;
   font-family: var(--font-body);
-  font-size: 0.9rem;
+  font-size: 1.15rem;
   line-height: 1;
   transition: color 0.16s ease, background 0.16s ease, border-color 0.16s ease, transform 0.18s ease;
 }
@@ -299,16 +304,16 @@
 }
 
 .ds-zoom-label {
-  min-width: 44px;
+  min-width: 52px;
   text-align: center;
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   letter-spacing: 1px;
 }
 
 /* ---------- Relationship map ---------- */
 .ds-map-viewport {
-  height: 470px;
+  height: 620px;
   overflow: auto;
   position: relative;
   background-color: var(--dark);
@@ -361,14 +366,14 @@
 
 .ds-edge-label {
   font-family: var(--font-body);
-  font-size: 9px;
+  font-size: 12px;
   letter-spacing: 0.4px;
   fill: var(--text);
 }
 
 .ds-edge-value {
   font-family: var(--font-body);
-  font-size: 9px;
+  font-size: 12px;
   fill: #8cb492;
 }
 
@@ -381,9 +386,9 @@
 /* ---------- Map nodes ---------- */
 .ds-node {
   position: absolute;
-  width: 184px;
-  min-height: 84px;
-  padding: 0.85rem 0.9rem 0.8rem;
+  width: 232px;
+  min-height: 106px;
+  padding: 1.05rem 1.15rem 1rem;
   background: var(--dark-3);
   border: 1px solid var(--border);
   border-radius: 5px;
@@ -422,14 +427,14 @@
 }
 
 .ds-node-mark {
-  width: 20px;
-  height: 20px;
+  width: 26px;
+  height: 26px;
   display: grid;
   place-items: center;
   border: 1px solid var(--border);
   border-radius: 2px;
   font-family: var(--font-display);
-  font-size: 0.72rem;
+  font-size: 0.95rem;
   letter-spacing: 0.5px;
   color: var(--muted);
   background: var(--dark-2);
@@ -441,7 +446,7 @@
 .ds-node-core .ds-node-mark { color: color-mix(in srgb, var(--ds-accent, var(--primary)) 85%, white); border-color: color-mix(in srgb, var(--ds-accent, var(--primary)) 55%, var(--border)); }
 
 .ds-node-kind {
-  font-size: 0.62rem;
+  font-size: 0.8rem;
   letter-spacing: 1.1px;
   text-transform: uppercase;
   color: var(--muted);
@@ -465,7 +470,7 @@
   display: block;
   font-family: var(--font-body);
   font-weight: 700;
-  font-size: 0.95rem;
+  font-size: 1.15rem;
   color: var(--text);
   white-space: nowrap;
   overflow: hidden;
@@ -474,9 +479,9 @@
 
 .ds-node-caption {
   display: block;
-  font-size: 0.72rem;
+  font-size: 0.9rem;
   color: var(--muted);
-  margin-top: 0.2rem;
+  margin-top: 0.25rem;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -498,14 +503,14 @@
 
 .ds-map-empty .ds-empty-title {
   font-family: var(--font-display);
-  font-size: 1.35rem;
+  font-size: 1.85rem;
   letter-spacing: 2px;
   color: var(--text);
 }
 
 .ds-map-empty p {
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   line-height: 1.65;
 }
 
@@ -515,10 +520,10 @@
   justify-content: space-between;
   gap: 1rem;
   flex-wrap: wrap;
-  padding: 0.7rem 1.15rem;
+  padding: 0.85rem 1.4rem;
   border-top: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.92rem;
 }
 
 .ds-map-footer b {
@@ -539,8 +544,8 @@
 }
 
 .ds-table th {
-  padding: 0.75rem 1.15rem;
-  font-size: 0.7rem;
+  padding: 0.95rem 1.4rem;
+  font-size: 0.85rem;
   letter-spacing: 1.2px;
   text-transform: uppercase;
   color: var(--muted);
@@ -550,9 +555,9 @@
 }
 
 .ds-table td {
-  padding: 0.85rem 1.15rem;
+  padding: 1.05rem 1.4rem;
   border-bottom: 1px solid color-mix(in srgb, var(--border) 70%, transparent);
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   color: color-mix(in srgb, var(--text) 82%, var(--muted));
   vertical-align: middle;
 }
@@ -577,16 +582,16 @@
   display: inline-block;
   border: 1px solid var(--border);
   border-radius: 2px;
-  padding: 0.18rem 0.55rem;
-  font-size: 0.72rem;
+  padding: 0.22rem 0.65rem;
+  font-size: 0.85rem;
   letter-spacing: 0.6px;
   color: var(--muted);
   white-space: nowrap;
 }
 
 .ds-open-btn {
-  width: 28px;
-  height: 28px;
+  width: 34px;
+  height: 34px;
   display: grid;
   place-items: center;
   border: 1px solid var(--border);
@@ -594,6 +599,7 @@
   color: var(--muted);
   border-radius: 3px;
   cursor: pointer;
+  font-size: 1.05rem;
   transition: color 0.16s ease, border-color 0.16s ease;
 }
 
@@ -606,7 +612,7 @@
   text-align: center;
   color: var(--muted);
   padding: 2.5rem 1rem !important;
-  font-size: 0.88rem;
+  font-size: 1.05rem;
 }
 
 /* ---------- Ledger ---------- */
@@ -614,15 +620,15 @@
   display: flex;
   gap: 1.75rem;
   flex-wrap: wrap;
-  padding: 0.85rem 1.15rem;
+  padding: 1rem 1.4rem;
   border-bottom: 1px solid var(--border);
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 1rem;
 }
 
 .ds-ledger-summary b {
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.45rem;
   letter-spacing: 1px;
   font-weight: 400;
 }
@@ -648,7 +654,7 @@
 }
 
 .ds-pair {
-  font-size: 0.92rem;
+  font-size: 1.1rem;
   color: var(--text);
   font-weight: 600;
 }
@@ -661,10 +667,10 @@
 
 .ds-chip {
   display: inline-block;
-  font-size: 0.72rem;
+  font-size: 0.85rem;
   letter-spacing: 0.8px;
   text-transform: uppercase;
-  padding: 0.22rem 0.6rem;
+  padding: 0.28rem 0.7rem;
   border: 1px solid var(--border);
   border-radius: 2px;
   color: var(--muted);
@@ -680,7 +686,7 @@
 .ds-amount {
   font-family: var(--font-body);
   font-weight: 600;
-  font-size: 0.92rem;
+  font-size: 1.15rem;
   text-align: right;
   white-space: nowrap;
 }
@@ -690,7 +696,7 @@
 
 .ds-ledger-notes {
   color: var(--muted);
-  font-size: 0.82rem;
+  font-size: 0.95rem;
   line-height: 1.55;
   overflow-wrap: anywhere;
 }
@@ -706,12 +712,12 @@
   position: fixed;
   top: 0;
   right: 0;
-  width: 330px;
+  width: 390px;
   max-width: 100vw;
   height: 100vh;
   background: var(--dark-2);
   border-left: 1px solid var(--border);
-  padding: 1.5rem 1.4rem;
+  padding: 1.8rem 1.7rem;
   overflow-y: auto;
   z-index: 1200;
   box-shadow: -18px 0 50px rgba(0, 0, 0, 0.55);
@@ -726,14 +732,14 @@
 }
 
 .ds-eyebrow {
-  font-size: 0.68rem;
+  font-size: 0.82rem;
   letter-spacing: 1.4px;
   text-transform: uppercase;
   color: color-mix(in srgb, var(--ds-accent, var(--primary)) 80%, white);
 }
 
 .ds-detail-type {
-  font-size: 0.68rem;
+  font-size: 0.85rem;
   letter-spacing: 1.4px;
   text-transform: uppercase;
   color: var(--muted);
@@ -741,7 +747,7 @@
 
 .ds-detail-title {
   font-family: var(--font-display);
-  font-size: 1.65rem;
+  font-size: 2.15rem;
   letter-spacing: 1.5px;
   color: var(--text);
   margin: 0.55rem 0 0.3rem;
@@ -749,7 +755,7 @@
 
 .ds-detail-sub {
   color: var(--muted);
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   margin-bottom: 0.25rem;
 }
 
@@ -760,7 +766,7 @@
 }
 
 .ds-detail-label {
-  font-size: 0.68rem;
+  font-size: 0.82rem;
   letter-spacing: 1.2px;
   text-transform: uppercase;
   color: var(--muted);
@@ -769,7 +775,7 @@
 
 .ds-detail-value {
   color: color-mix(in srgb, var(--text) 82%, var(--muted));
-  font-size: 0.92rem;
+  font-size: 1.05rem;
   line-height: 1.65;
   overflow-wrap: anywhere;
 }
@@ -778,13 +784,13 @@
   border: 1px solid var(--border);
   background: var(--dark-3);
   border-radius: 4px;
-  padding: 0.75rem 0.85rem;
+  padding: 0.85rem 1rem;
   margin-top: 0.55rem;
 }
 
 .ds-link-card strong {
   display: block;
-  font-size: 0.82rem;
+  font-size: 1rem;
   color: var(--text);
 }
 
@@ -792,7 +798,7 @@
   display: block;
   color: var(--muted);
   margin-top: 0.25rem;
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   line-height: 1.55;
 }
 
@@ -811,7 +817,7 @@
 
 /* ---------- Modals (native dialog) ---------- */
 .ds-modal {
-  width: min(560px, calc(100vw - 32px));
+  width: min(680px, calc(100vw - 32px));
   border: 1px solid var(--border);
   border-radius: 6px;
   background: var(--dark-2);
@@ -821,7 +827,7 @@
 }
 
 .ds-modal.ds-wide {
-  width: min(880px, calc(100vw - 32px));
+  width: min(1040px, calc(100vw - 32px));
 }
 
 .ds-modal::backdrop {
@@ -834,7 +840,7 @@
 }
 
 .ds-modal-form {
-  padding: 1.6rem;
+  padding: 2rem;
   max-height: calc(100vh - 60px);
   overflow-y: auto;
 }
@@ -849,7 +855,7 @@
 
 .ds-modal-head h2 {
   font-family: var(--font-display);
-  font-size: 1.65rem;
+  font-size: 2.05rem;
   letter-spacing: 2px;
   margin: 0.35rem 0 0;
   color: var(--text);
@@ -858,7 +864,7 @@
 .ds-field {
   display: block;
   margin: 1.05rem 0 0.45rem;
-  font-size: 0.75rem;
+  font-size: 0.9rem;
   font-weight: 600;
   letter-spacing: 1.1px;
   text-transform: uppercase;
@@ -877,8 +883,8 @@
   border-radius: 3px;
   color: var(--text);
   font-family: var(--font-body);
-  font-size: 0.95rem;
-  padding: 0.65rem 0.85rem;
+  font-size: 1.15rem;
+  padding: 0.85rem 1rem;
   outline: none;
   transition: border-color 0.16s ease, box-shadow 0.16s ease;
 }
@@ -911,7 +917,7 @@ select.ds-input option {
 .ds-help {
   display: block;
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.88rem;
   margin-top: 0.4rem;
   line-height: 1.55;
   text-transform: none;
@@ -921,7 +927,7 @@ select.ds-input option {
 
 .ds-type-picker {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
   gap: 0.5rem;
   margin-top: 0.55rem;
 }
@@ -931,9 +937,9 @@ select.ds-input option {
   background: var(--dark-3);
   color: var(--muted);
   border-radius: 3px;
-  padding: 0.65rem 0.75rem;
+  padding: 0.85rem 0.95rem;
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 1.05rem;
   font-weight: 600;
   letter-spacing: 0.4px;
   cursor: pointer;
@@ -976,7 +982,7 @@ select.ds-input option {
 
 .ds-settings-card h3 {
   font-family: var(--font-display);
-  font-size: 1.05rem;
+  font-size: 1.4rem;
   letter-spacing: 1.5px;
   margin: 0 0 0.75rem;
   color: var(--text);
@@ -984,7 +990,7 @@ select.ds-input option {
 
 .ds-settings-card p {
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.92rem;
   line-height: 1.65;
   margin: -0.35rem 0 0.85rem;
 }
@@ -1025,13 +1031,13 @@ select.ds-input option {
 
 .ds-motion-copy strong {
   display: block;
-  font-size: 0.82rem;
+  font-size: 1rem;
   color: var(--text);
 }
 
 .ds-motion-copy small {
   color: var(--muted);
-  font-size: 0.75rem;
+  font-size: 0.88rem;
 }
 
 /* ---------- Toast & notes ---------- */
@@ -1040,11 +1046,11 @@ select.ds-input option {
   bottom: 22px;
   left: 50%;
   transform: translate(-50%, 16px);
-  padding: 0.75rem 1.15rem;
+  padding: 0.85rem 1.35rem;
   background: var(--dark-3);
   border: 1px solid var(--ds-green, #76a281);
   color: var(--text);
-  font-size: 0.88rem;
+  font-size: 1.05rem;
   border-radius: 4px;
   opacity: 0;
   pointer-events: none;
@@ -1060,14 +1066,14 @@ select.ds-input option {
 
 .ds-note {
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   margin: 1.25rem 0 0;
   letter-spacing: 0.3px;
 }
 
 .ds-officer-hint {
   color: var(--muted);
-  font-size: 0.78rem;
+  font-size: 0.95rem;
   margin: 0.85rem 0 0;
 }
 
