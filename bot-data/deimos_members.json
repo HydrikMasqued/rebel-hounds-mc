@@ -9,7 +9,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-05 07:48:14.095998"
+    "updated_at": "2026-12-26 15:59:27.479013"
   },
   {
     "id": 4,
@@ -21,7 +21,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-10 14:54:38.976699"
+    "updated_at": "2026-12-26 15:59:27.465238"
   },
   {
     "id": 5,
@@ -33,7 +33,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-05 07:48:14.098055"
+    "updated_at": "2026-12-26 15:59:27.462213"
   },
   {
     "id": 6,
@@ -45,7 +45,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-05 07:48:14.096623"
+    "updated_at": "2026-12-26 15:59:27.463055"
   },
   {
     "id": 10,
@@ -57,7 +57,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-10 17:14:19.629997"
+    "updated_at": "2026-12-26 15:59:27.469617"
   },
   {
     "id": 14,
@@ -69,7 +69,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-05 07:48:14.110300"
+    "updated_at": "2026-12-26 15:59:27.474680"
   },
   {
     "id": 17,
@@ -81,7 +81,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-09-01 01:16:57",
-    "updated_at": "2026-12-05 07:48:14.097412"
+    "updated_at": "2026-12-26 15:59:27.478307"
   },
   {
     "id": 365,
@@ -93,7 +93,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-11-25 02:34:30",
-    "updated_at": "2026-12-09 01:48:47.281453"
+    "updated_at": "2026-12-26 15:59:27.464500"
   },
   {
     "id": 436,
@@ -105,31 +105,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2025-12-08 23:39:53",
-    "updated_at": "2026-12-05 07:48:14.112967"
-  },
-  {
-    "id": 782,
-    "guild_id": 889005510286786600,
-    "user_id": 420309961931751400,
-    "discord_name": "Alexi Hoxha",
-    "discord_username": "mr_maximus",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-02-09 09:58:45",
-    "updated_at": "2026-12-05 07:48:14.102495"
-  },
-  {
-    "id": 1000,
-    "guild_id": 889005510286786600,
-    "user_id": 747599206247694300,
-    "discord_name": "Oboth",
-    "discord_username": "obothclef",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-03-22 05:15:09",
-    "updated_at": "2026-12-05 07:48:14.099311"
+    "updated_at": "2026-12-26 15:59:27.476889"
   },
   {
     "id": 1175,
@@ -141,7 +117,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-10 00:01:39",
-    "updated_at": "2026-12-05 07:48:14.095169"
+    "updated_at": "2026-12-26 15:59:27.477619"
   },
   {
     "id": 1178,
@@ -153,43 +129,19 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-06-14 03:21:03",
-    "updated_at": "2026-12-05 07:48:14.101854"
-  },
-  {
-    "id": 1188,
-    "guild_id": 889005510286786600,
-    "user_id": 220192531520946180,
-    "discord_name": "Riku",
-    "discord_username": "gotled",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-06-18 11:14:05",
-    "updated_at": "2026-12-05 07:48:14.103758"
-  },
-  {
-    "id": 1189,
-    "guild_id": 889005510286786600,
-    "user_id": 1170506248106541000,
-    "discord_name": "Jamal Whitlock (Warlock)",
-    "discord_username": "dreamlucifer",
-    "rank": "Nomad",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-06-18 11:14:23",
-    "updated_at": "2026-12-05 07:48:14.106913"
+    "updated_at": "2026-12-26 15:59:27.466654"
   },
   {
     "id": 1209,
     "guild_id": 889005510286786600,
     "user_id": 1360830106335187000,
-    "discord_name": "Serpent",
+    "discord_name": "serp",
     "discord_username": "serpxntt_",
     "rank": "Enforcer",
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-02 07:27:53",
-    "updated_at": "2026-12-05 07:48:14.108954"
+    "updated_at": "2026-12-26 15:59:27.472693"
   },
   {
     "id": 1237,
@@ -197,11 +149,11 @@
     "user_id": 1182410319667150800,
     "discord_name": "Zeus livin",
     "discord_username": "charlie07766",
-    "rank": "Full Patch",
+    "rank": "Life Member",
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-05 00:35:46",
-    "updated_at": "2026-12-10 17:00:00.976739"
+    "updated_at": "2026-12-26 16:01:22.177652"
   },
   {
     "id": 1297,
@@ -213,19 +165,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-07-18 22:03:24",
-    "updated_at": "2026-12-10 15:43:00.081293"
-  },
-  {
-    "id": 1321,
-    "guild_id": 889005510286786600,
-    "user_id": 237044103991263230,
-    "discord_name": "Jesco",
-    "discord_username": "jescoblack",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-07-20 06:50:39",
-    "updated_at": "2026-12-05 07:48:14.111036"
+    "updated_at": "2026-12-26 15:59:27.463731"
   },
   {
     "id": 1413,
@@ -237,7 +177,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-12 16:20:30",
-    "updated_at": "2026-12-10 16:19:48.700922"
+    "updated_at": "2026-12-26 15:59:27.474016"
   },
   {
     "id": 1416,
@@ -249,7 +189,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-16 12:07:57",
-    "updated_at": "2026-12-05 07:48:14.103121"
+    "updated_at": "2026-12-26 15:59:27.468083"
   },
   {
     "id": 1420,
@@ -261,19 +201,7 @@
     "status": "LOA",
     "is_on_loa": 1,
     "created_at": "2026-08-19 20:39:46",
-    "updated_at": "2026-12-10 15:29:14.564963"
-  },
-  {
-    "id": 1452,
-    "guild_id": 889005510286786600,
-    "user_id": 361581703355039740,
-    "discord_name": "JokerB",
-    "discord_username": "jokerb",
-    "rank": "Nomad",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-08-25 18:59:35",
-    "updated_at": "2026-12-05 07:48:14.106325"
+    "updated_at": "2026-12-26 15:59:27.470368"
   },
   {
     "id": 1453,
@@ -285,7 +213,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-08-26 22:15:07",
-    "updated_at": "2026-12-05 07:48:14.111647"
+    "updated_at": "2026-12-26 15:59:27.475471"
   },
   {
     "id": 1525,
@@ -297,7 +225,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-09-05 13:44:18",
-    "updated_at": "2026-12-10 14:52:28.668665"
+    "updated_at": "2026-12-26 15:59:27.465992"
   },
   {
     "id": 1526,
@@ -309,19 +237,7 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-09-05 13:44:27",
-    "updated_at": "2026-12-10 15:58:35.216823"
-  },
-  {
-    "id": 1567,
-    "guild_id": 889005510286786600,
-    "user_id": 727297663355191300,
-    "discord_name": "Chris Myers",
-    "discord_username": "ghostt4920",
-    "rank": "Full Patch",
-    "status": "Active",
-    "is_on_loa": 0,
-    "created_at": "2026-09-06 16:37:50",
-    "updated_at": "2026-12-05 07:48:14.105030"
+    "updated_at": "2026-12-26 15:59:27.471232"
   },
   {
     "id": 1656,
@@ -333,7 +249,7 @@
     "status": "LOA",
     "is_on_loa": 1,
     "created_at": "2026-09-26 03:35:54",
-    "updated_at": "2026-12-10 14:54:24.924682"
+    "updated_at": "2026-12-26 15:59:27.471975"
   },
   {
     "id": 1953,
@@ -345,6 +261,30 @@
     "status": "Active",
     "is_on_loa": 0,
     "created_at": "2026-12-06 01:23:14",
-    "updated_at": "2026-12-06 17:27:47.875749"
+    "updated_at": "2026-12-26 15:59:27.468841"
+  },
+  {
+    "id": 1968,
+    "guild_id": 889005510286786600,
+    "user_id": 613414403131310100,
+    "discord_name": "Denis Mack",
+    "discord_username": "twistedjay98",
+    "rank": "Prospect",
+    "status": "Active",
+    "is_on_loa": 0,
+    "created_at": "2026-12-13 16:17:19",
+    "updated_at": "2026-12-26 15:59:27.473357"
+  },
+  {
+    "id": 2018,
+    "guild_id": 889005510286786600,
+    "user_id": 420309961931751400,
+    "discord_name": "Alexi Hoxha",
+    "discord_username": "mr_maximus",
+    "rank": "Life Member",
+    "status": null,
+    "is_on_loa": 0,
+    "created_at": "2026-12-26 16:02:17",
+    "updated_at": "2026-12-26 16:02:17.491292"
   }
 ]
