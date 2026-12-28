@@ -1,15 +1,4 @@
 [
-  "2026-12-27 12:59:49,475 - aiohttp.access - INFO - 66.132.195.43 [27/Dec/2026:12:59:49 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-27 12:59:51,771 - aiohttp.server - ERROR - Error handling request from 66.132.195.43",
-  "Traceback (most recent call last):",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
-  "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
-  "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
-  "  Pause on PRI/Upgrade:",
-  "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
-  "      ^",
   "2026-12-27 12:59:51,772 - aiohttp.access - INFO - 66.132.195.43 [27/Dec/2026:12:59:51 +0000] \"UNKNOWN / HTTP/1.0\" 400 321 \"-\" \"-\"",
   "2026-12-27 12:59:53,723 - aiohttp.access - INFO - 66.132.195.43 [27/Dec/2026:12:59:53 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
   "2026-12-27 13:01:55,120 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +187,16 @@
   "2026-12-27 23:53:23,997 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for crxwnofthxrns: 1h 11m",
   "2026-12-27 23:53:23,997 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-27 23:53:23,998 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-27 23:56:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-27 23:56:54,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-27 23:59:36,099 - utils.playtime_database - INFO - Ended vital session for user 181143017619587073: 15660 seconds",
+  "2026-12-27 23:59:36,100 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for jayreaper: 4h 21m",
+  "2026-12-27 23:59:36,100 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-27 23:59:36,100 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-27 23:59:36,101 - utils.playtime_database - INFO - Recorded weekly notification for user 181143017619587073 in guild 889005510286786601 (week 2026-52)",
+  "2026-12-27 23:59:36,101 - cogs.playtime_tracker - INFO - User jayreaper reached 4h weekly requirement!",
+  "2026-12-27 23:59:36,332 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-27 23:59:36,333 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-27 23:59:37,747 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
+  "2026-12-28 00:01:53,691 - cogs.city_checkin - INFO - Weekly check-in reset - new week calendars posted (old weeks archived in DB) — reset weekday 0, 00:00 UTC",
+  "2026-12-28 00:01:54,834 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
