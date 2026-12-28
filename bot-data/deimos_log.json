@@ -1,6 +1,4 @@
 [
-  "2026-12-28 02:57:26,207 - utils.database - INFO - Shared database connection established",
-  "2026-12-28 02:57:26,212 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-28 02:57:26,212 - __main__ - INFO - Database initialized in setup hook",
   "2026-12-28 02:57:26,226 - utils.loa_database - INFO - LOA database manager initialized with path: /home/container/data/loa.db",
   "2026-12-28 02:57:26,226 - cogs.loa_system - INFO - LOASystem cog initialized",
@@ -198,5 +196,7 @@
   "2026-12-28 07:47:31,104 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 07:52:31,100 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 07:57:30,982 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 08:02:30,941 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 08:02:30,941 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 08:05:17,621 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 9cc2f14b9835407b2f91e9b267b23736.",
+  "2026-12-28 08:07:30,988 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
