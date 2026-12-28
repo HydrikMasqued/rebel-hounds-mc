@@ -871,10 +871,16 @@
   // Scroll the viewport so the core node sits in the middle of the window.
   function centerMap() {
     var vp = $('#dsMapViewport');
-    var left = Math.max(0, (vp.scrollWidth - vp.clientWidth) / 2);
-    var top = Math.max(0, (vp.scrollHeight - vp.clientHeight) / 2);
-    if (vp.scrollTo) vp.scrollTo({ left: left, top: top, behavior: motionEnabled() ? 'smooth' : 'auto' });
-    else { vp.scrollLeft = left; vp.scrollTop = top; }
+    function apply() {
+      var left = Math.max(0, (vp.scrollWidth - vp.clientWidth) / 2);
+      var top = Math.max(0, (vp.scrollHeight - vp.clientHeight) / 2);
+      if (vp.scrollTo) vp.scrollTo({ left: left, top: top, behavior: motionEnabled() ? 'smooth' : 'auto' });
+      else { vp.scrollLeft = left; vp.scrollTop = top; }
+    }
+    apply();
+    // Re-center once more after layout settles so late styles/fonts don't
+    // leave the core node off-center.
+    requestAnimationFrame(function () { setTimeout(apply, 120); });
   }
 
   // Drag to pan the map.
