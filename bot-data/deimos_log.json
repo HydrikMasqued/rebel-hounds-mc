@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:57:29,986 - __main__ - INFO - Database initialized for guild: RHMC Primer Inter Pares (ID: 1566034199066968136)",
   "2026-12-28 02:57:30,703 - cogs.committees - INFO - Committee panel live in #𝐑𝐎𝐋𝐄𝐒",
   "2026-12-28 02:57:31,027 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 02:57:31,753 - utils.tunnel - INFO - panel tunnel is live: https://seq-precision-clone-performing.trycloudflare.com",
@@ -198,5 +197,6 @@
   "2026-12-28 14:47:31,304 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 14:52:31,224 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 14:57:31,031 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:02:30,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 15:02:30,977 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 15:07:31,024 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
