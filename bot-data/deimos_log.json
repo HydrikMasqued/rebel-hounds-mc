@@ -1,5 +1,4 @@
 [
-  "2026-12-28 02:57:35,624 - utils.panels - WARNING - panel edit failed (400 Bad Request (error code: 50083): Thread is archived); reposting cleanly",
   "2026-12-28 02:57:35,865 - cogs.action_panel - INFO - Action panel (loa) refreshed",
   "2026-12-28 02:57:36,430 - cogs.command_menu - INFO - Command menu panel refreshed",
   "2026-12-28 02:57:36,851 - cogs.action_panel - INFO - Action panel (reports) refreshed",
@@ -198,5 +197,6 @@
   "2026-12-28 15:27:31,112 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 15:32:30,967 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 15:37:31,051 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 15:42:31,078 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 15:42:31,078 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-28 15:47:31,297 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
