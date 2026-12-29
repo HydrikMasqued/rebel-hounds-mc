@@ -1,9 +1,4 @@
 [
-  "2026-12-29 09:32:05,889 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 09:37:05,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 09:42:05,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 09:47:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 09:52:05,808 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 09:57:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 10:02:05,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 10:04:09,917 - utils.playtime_database - INFO - Ended vital session for user 287694223707340800: 24922 seconds",
@@ -198,5 +193,10 @@
   "2026-12-29 22:42:05,555 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 22:44:32,896 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
   "2026-12-29 22:44:32,896 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-29 22:47:05,924 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 22:47:05,924 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 22:48:51,271 - utils.playtime_database - INFO - Ended vital session for user 391042658912567296: 258 seconds",
+  "2026-12-29 22:48:51,272 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 0h 4m",
+  "2026-12-29 22:48:51,272 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-29 22:48:51,272 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-29 22:52:05,834 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
