@@ -857,3 +857,133 @@
   background: transparent;
   padding: 0.2rem;
 }
+
+/* ============================================================
+   DEBTS OWED
+   ============================================================ */
+
+.fin-debt-section {
+  background: var(--dark-2);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 1.5rem;
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+}
+
+.fin-section-note {
+  color: var(--muted);
+  font-size: 0.85rem;
+  margin: 0.25rem 0 0;
+}
+
+.fin-debt-summary {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  margin: 1.25rem 0;
+}
+
+.fin-debt-sum {
+  flex: 1;
+  min-width: 160px;
+  background: var(--dark);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 1rem 1.25rem;
+}
+
+.fin-debt-sum span {
+  display: block;
+  color: var(--muted);
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.35rem;
+}
+
+.fin-debt-sum strong {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--text);
+}
+
+.fin-debt-sum-outstanding {
+  border-color: rgba(192, 57, 43, 0.5);
+}
+
+.fin-debt-sum-outstanding strong {
+  color: #e74c3c;
+}
+
+.fin-debt-table {
+  width: 100%;
+}
+
+.fin-debt-table th {
+  font-size: 0.75rem;
+}
+
+.fin-debt-table td {
+  padding: 0.75rem;
+  vertical-align: middle;
+}
+
+.fin-debt-who {
+  font-weight: 600;
+  color: var(--text);
+}
+
+.fin-debt-reason {
+  color: var(--muted);
+  font-size: 0.85rem;
+  max-width: 220px;
+}
+
+.fin-debt-amount-pos {
+  color: #e74c3c;
+  font-weight: 600;
+}
+
+.fin-debt-amount-zero {
+  color: var(--muted);
+}
+
+.fin-debt-status {
+  display: inline-block;
+  padding: 0.2rem 0.6rem;
+  border-radius: 20px;
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+}
+
+.fin-debt-outstanding {
+  background: rgba(192, 57, 43, 0.15);
+  color: #e74c3c;
+}
+
+.fin-debt-partial {
+  background: rgba(230, 126, 34, 0.15);
+  color: #e67e22;
+}
+
+.fin-debt-settled {
+  background: rgba(39, 174, 96, 0.15);
+  color: #27ae60;
+}
+
+.fin-debt-add {
+  margin-top: 1.5rem;
+}
+
+.fin-debt-add h4 {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 1.5px;
+  color: var(--text);
+  margin: 0 0 1.25rem 0;
+  text-transform: uppercase;
+}

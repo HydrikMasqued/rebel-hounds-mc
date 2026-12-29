@@ -8,6 +8,7 @@ let financeData = {
   transactions: [],
   budgets: [],
   cities: [],
+  debts: [],
   summary: {}
 };
 
@@ -28,6 +29,9 @@ const DEFAULT_CATEGORIES = ['Dues & Fees', 'Events & Activities', 'Equipment & G
 
 // Default cities (chapters) - rename or add more in the UI
 const DEFAULT_CITIES = ['Vital', 'All Pro'];
+
+// Debt types: who the club owes money to
+const DEBT_TYPES = ['Person', 'Gang', 'Business', 'Club Member'];
 
 // ============================================================
 // INITIALIZATION
@@ -53,7 +57,7 @@ function initFinanceDashboard() {
 function cleanupFinanceDashboard() {
   if (incomeExpenseChart) { incomeExpenseChart.destroy(); incomeExpenseChart = null; }
   if (categoryChart) { categoryChart.destroy(); categoryChart = null; }
-  financeData = { categories: [], transactions: [], budgets: [], cities: [], summary: {} };
+  financeData = { categories: [], transactions: [], budgets: [], cities: [], debts: [], summary: {} };
   activeCity = 'all';
   const dashboard = document.getElementById('finDashboard');
   if (dashboard) dashboard.classList.add('hidden');
@@ -104,7 +108,8 @@ function saveFinanceToServer() {
       categories: financeData.categories,
       transactions: financeData.transactions,
       budgets: financeData.budgets,
-      cities: financeData.cities
+      cities: financeData.cities,
+      debts: financeData.debts
     }
   };
   writeLocalFinance(env);
@@ -138,11 +143,13 @@ function loadData() {
       financeData.transactions = merged.transactions || [];
       financeData.budgets = merged.budgets || [];
       financeData.cities = merged.cities && merged.cities.length ? merged.cities : [...DEFAULT_CITIES];
+      financeData.debts = merged.debts || [];
     } else {
       financeData.categories = [...DEFAULT_CATEGORIES];
       financeData.transactions = [];
       financeData.budgets = [];
       financeData.cities = [...DEFAULT_CITIES];
+      financeData.debts = [];
     }
 
     recalcSummary();
@@ -165,6 +172,7 @@ function resetAllData() {
   financeData.transactions = [];
   financeData.budgets = [];
   financeData.cities = [...DEFAULT_CITIES];
+  financeData.debts = [];
   activeCity = 'all';
   financeData.summary = calculateSummary([], []);
   saveFinanceToServer();
@@ -550,6 +558,7 @@ function renderDashboard() {
   renderCharts();
   renderBudgetProgress();
   renderTransactions();
+  renderDebts();
   renderCategoryManager();
   const dashboard = document.getElementById('finDashboard');
   if (dashboard) dashboard.classList.remove('hidden');
@@ -761,6 +770,138 @@ function deleteTransaction(id) {
 }
 
 // ============================================================
+// DEBT CRUD (who the club owes money to)
+// ============================================================
+
+function debtRemaining(d) {
+  return (parseFloat(d.amount) || 0) - (parseFloat(d.paid) || 0);
+}
+
+function debtStatus(d) {
+  const remaining = debtRemaining(d);
+  if (remaining <= 0.009) return 'Settled';
+  if ((parseFloat(d.paid) || 0) > 0) return 'Partial';
+  return 'Outstanding';
+}
+
+function renderDebts() {
+  const tbody = document.getElementById('finDebtBody');
+  if (!tbody) return;
+
+  const debts = [...financeData.debts].sort((a, b) => {
+    const ra = debtRemaining(a), rb = debtRemaining(b);
+    if (ra !== rb) return rb - ra;
+    return new Date(b.date || 0) - new Date(a.date || 0);
+  });
+
+  let totalOwed = 0, totalPaid = 0, outstanding = 0;
+  debts.forEach(d => {
+    totalOwed += parseFloat(d.amount) || 0;
+    totalPaid += parseFloat(d.paid) || 0;
+    outstanding += Math.max(0, debtRemaining(d));
+  });
+
+  updateElement('finDebtTotal', formatCurrency(totalOwed));
+  updateElement('finDebtPaid', formatCurrency(totalPaid));
+  updateElement('finDebtOutstanding', formatCurrency(outstanding));
+
+  if (debts.length === 0) {
+    tbody.innerHTML = '<tr><td colspan="8" class="fin-no-data">No debts recorded</td></tr>';
+    return;
+  }
+
+  tbody.innerHTML = debts.map(d => {
+    const remaining = debtRemaining(d);
+    const status = debtStatus(d);
+    const statusClass = status === 'Settled' ? 'fin-debt-settled' : (status === 'Partial' ? 'fin-debt-partial' : 'fin-debt-outstanding');
+    const remainingClass = remaining <= 0.009 ? 'fin-debt-amount-zero' : 'fin-debt-amount-pos';
+    return `
+      <tr>
+        <td class="fin-debt-who">${escapeHtml(d.name)}</td>
+        <td>${escapeHtml(d.type || 'Person')}</td>
+        <td class="fin-debt-amount-pos">${formatCurrency(d.amount)}</td>
+        <td>${formatCurrency(d.paid)}</td>
+        <td class="${remainingClass}">${formatCurrency(remaining)}</td>
+        <td class="fin-debt-reason">${escapeHtml(d.reason)}</td>
+        <td><span class="fin-debt-status ${statusClass}">${status}</span></td>
+        <td class="fin-actions">
+          <button class="fin-action-btn fin-edit-btn" onclick="editDebt('${d.id}')" title="Edit">Edit</button>
+          <button class="fin-action-btn fin-delete-btn" onclick="deleteDebt('${d.id}')" title="Delete">Del</button>
+        </td>
+      </tr>
+    `;
+  }).join('');
+}
+
+function addDebt(data) {
+  financeData.debts.unshift({ id: Date.now().toString(), ...data });
+  saveFinanceToServer();
+  renderDebts();
+}
+
+function editDebt(id) {
+  const d = financeData.debts.find(x => x.id === id);
+  if (!d) return;
+  document.getElementById('editDebtId').value = d.id;
+  document.getElementById('editDebtName').value = d.name || '';
+  document.getElementById('editDebtType').value = d.type || 'Person';
+  document.getElementById('editDebtAmount').value = d.amount || '';
+  document.getElementById('editDebtPaid').value = d.paid || '';
+  document.getElementById('editDebtDate').value = d.date || '';
+  document.getElementById('editDebtReason').value = d.reason || '';
+  document.getElementById('editDebtNotes').value = d.notes || '';
+  document.getElementById('editDebtModal').classList.add('active');
+}
+
+function saveEditedDebt() {
+  const id = document.getElementById('editDebtId').value;
+  const d = financeData.debts.find(x => x.id === id);
+  if (!d) return;
+  d.name = document.getElementById('editDebtName').value.trim();
+  d.type = document.getElementById('editDebtType').value;
+  d.amount = parseFloat(document.getElementById('editDebtAmount').value) || 0;
+  d.paid = parseFloat(document.getElementById('editDebtPaid').value) || 0;
+  d.date = document.getElementById('editDebtDate').value;
+  d.reason = document.getElementById('editDebtReason').value.trim();
+  d.notes = document.getElementById('editDebtNotes').value.trim();
+  saveFinanceToServer();
+  renderDebts();
+  document.getElementById('editDebtModal').classList.remove('active');
+}
+
+function deleteDebt(id) {
+  if (!confirm('Delete this debt record?')) return;
+  financeData.debts = financeData.debts.filter(d => d.id !== id);
+  saveFinanceToServer();
+  renderDebts();
+}
+
+function handleDebtSubmit(e) {
+  e.preventDefault();
+  const form = e.target;
+  const submitBtn = form.querySelector('button[type="submit"]');
+  submitBtn.disabled = true;
+  submitBtn.textContent = 'Adding...';
+
+  addDebt({
+    name: document.getElementById('finDebtName').value.trim(),
+    type: document.getElementById('finDebtType').value,
+    amount: parseFloat(document.getElementById('finDebtAmount').value) || 0,
+    paid: parseFloat(document.getElementById('finDebtPaidInput').value) || 0,
+    date: document.getElementById('finDebtDate').value,
+    reason: document.getElementById('finDebtReason').value.trim(),
+    notes: document.getElementById('finDebtNotes').value.trim()
+  });
+
+  form.reset();
+  document.getElementById('finDebtPaidInput').value = '0';
+  submitBtn.disabled = false;
+  submitBtn.textContent = 'Add Debt';
+  const msg = document.getElementById('finDebtFormMsg');
+  if (msg) msg.textContent = 'Debt added.';
+}
+
+// ============================================================
 // BUDGET CRUD
 // ============================================================
 
@@ -845,6 +986,7 @@ function setupEventListeners() {
   document.getElementById('finFilterCategory')?.addEventListener('change', applyFilters);
   document.getElementById('finFilterType')?.addEventListener('change', applyFilters);
   document.getElementById('finTransactionForm')?.addEventListener('submit', handleTransactionSubmit);
+  document.getElementById('finDebtForm')?.addEventListener('submit', handleDebtSubmit);
   document.getElementById('finResetBtn')?.addEventListener('click', resetAllData);
   document.getElementById('finAddCategory')?.addEventListener('click', addCategory);
   document.getElementById('finAddBudget')?.addEventListener('click', addBudget);
@@ -890,6 +1032,7 @@ function setupEventListeners() {
   // Modal save buttons
   document.getElementById('saveEditTransaction')?.addEventListener('click', saveEditedTransaction);
   document.getElementById('saveEditBudget')?.addEventListener('click', saveEditedBudget);
+  document.getElementById('saveEditDebt')?.addEventListener('click', saveEditedDebt);
   
   // Close modals on backdrop click
   document.querySelectorAll('.fin-modal').forEach(modal => {
