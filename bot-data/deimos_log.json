@@ -1,12 +1,4 @@
 [
-  "2026-12-28 17:47:04,659 - __main__ - INFO - Database initialized for guild: RHMC Primer Inter Pares (ID: 1566034199066968136)",
-  "2026-12-28 17:47:05,308 - utils.tunnel - INFO - panel tunnel is live: https://hudson-ebony-pollution-fashion.trycloudflare.com",
-  "2026-12-28 17:47:05,309 - cogs.web_dashboard - INFO - dashboard address is now https://hudson-ebony-pollution-fashion.trycloudflare.com",
-  "2026-12-28 17:47:05,795 - cogs.committees - INFO - Committee panel live in #𝐑𝐎𝐋𝐄𝐒",
-  "2026-12-28 17:47:05,942 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 17:47:06,713 - cogs.contribution_verification - ERROR - Error scanning contribution channel 1469837549416485015: 404 Not Found (error code: 10003): Unknown Channel",
-  "2026-12-28 17:47:06,904 - cogs.contribution_verification - ERROR - Error scanning contribution channel 1549242981637423134: 404 Not Found (error code: 10003): Unknown Channel",
-  "2026-12-28 17:47:06,904 - cogs.contribution_verification - INFO - Found 0 pending contributions",
   "2026-12-28 17:47:11,213 - cogs.command_menu - INFO - Command menu panel refreshed",
   "2026-12-28 17:47:11,345 - cogs.action_panel - INFO - Action panel (loa) refreshed",
   "2026-12-28 17:47:12,331 - cogs.action_panel - INFO - Action panel (reports) refreshed",
@@ -198,5 +190,13 @@
   "2026-12-29 04:11:41,284 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-29 04:12:05,597 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 04:16:21,148 - aiohttp.access - INFO - 200.138.46.169 [29/Dec/2026:04:16:21 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-29 04:17:05,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 04:17:05,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 04:19:37,232 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:37,696 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:37,970 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:37,992 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:37,996 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:38,009 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:19:38,285 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-29 04:22:05,588 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
