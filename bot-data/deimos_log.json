@@ -1,14 +1,4 @@
 [
-  "2026-12-28 21:42:05,651 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 21:47:05,705 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 21:52:05,646 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 21:57:05,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:02:07,482 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:07:05,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:12:05,620 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:17:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:22:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 22:26:14,053 - utils.playtime_database - INFO - Started vital session for user 287694223707340800 in guild 889005510286786601",
   "2026-12-28 22:26:14,053 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-28 22:27:05,570 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 22:32:05,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +188,15 @@
   "2026-12-29 09:42:05,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 09:47:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 09:52:05,808 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 09:57:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 09:57:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 10:02:05,733 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 10:04:09,917 - utils.playtime_database - INFO - Ended vital session for user 287694223707340800: 24922 seconds",
+  "2026-12-29 10:04:09,918 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for gingerbean2112: 6h 55m",
+  "2026-12-29 10:04:09,918 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-29 10:04:09,918 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-29 10:04:09,919 - utils.playtime_database - INFO - Recorded weekly notification for user 287694223707340800 in guild 889005510286786601 (week 2026-53)",
+  "2026-12-29 10:04:09,919 - cogs.playtime_tracker - INFO - User gingerbean2112 reached 4h weekly requirement!",
+  "2026-12-29 10:04:10,143 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-29 10:04:10,143 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-29 10:04:12,929 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073"
 ]
