@@ -451,13 +451,22 @@
       var plateW = Math.max(62, relation.length * 8.4);
       var label = esc(relation);
       return '<g>' +
+        '<path class="ds-edge-hit" data-link-id="' + escAttr(link.id) + '" d="' + d + '"/>' +
         '<path class="ds-edge-line ' + kindClass(link.kind) + '" pathLength="1000" d="' + d + '"/>' +
         '<rect class="ds-edge-plate" x="' + (mx - plateW / 2) + '" y="' + (my - 13) + '" width="' + plateW + '" height="22" rx="3"/>' +
         '<text class="ds-edge-label" x="' + mx + '" y="' + (my + 3) + '" text-anchor="middle">' + label + '</text>' +
         (amount ? '<text class="ds-edge-value" x="' + mx + '" y="' + (my + 26) + '" text-anchor="middle">' + esc(amount) + '</text>' : '') +
+        '<rect class="ds-edge-hit ds-edge-hit-area" data-link-id="' + escAttr(link.id) + '" x="' + (mx - plateW / 2 - 8) + '" y="' + (my - 18) + '" width="' + (plateW + 16) + '" height="' + (amount ? 52 : 32) + '" rx="4"/>' +
         '</g>';
     }).join('');
     svg.innerHTML = edges;
+
+    // Clicking a connection line (or its label) opens the connection editor.
+    $$('#dsEdges [data-link-id]').forEach(function (hit) {
+      hit.addEventListener('click', function () {
+        if (canEdit()) openLink(null, hit.getAttribute('data-link-id'));
+      });
+    });
 
     layer.innerHTML = '';
     state.entities.forEach(function (entity) {
@@ -565,9 +574,16 @@
       ? links.map(function (l) {
           var other = entityById(l.from === id ? l.to : l.from);
           var amount = (l.amount !== '' && l.amount != null) ? '  -  ' + money(l.amount) : '';
-          return '<div class="ds-link-card"><strong>' + esc(other ? other.name : 'Unknown') + '</strong>' +
+          return '<div class="ds-link-card"><div class="ds-link-card-main"><strong>' + esc(other ? other.name : 'Unknown') + '</strong>' +
             '<small>' + esc(l.label || relationLabel(l.kind)) + esc(amount) +
-            (l.notes ? '<br>' + esc(l.notes) : '') + '</small></div>';
+            (l.notes ? '<br>' + esc(l.notes) : '') + '</small></div>' +
+            (canEdit()
+              ? '<div class="ds-link-card-actions">' +
+                  '<button type="button" class="ds-open-btn" data-edit-link="' + escAttr(l.id) + '" aria-label="Edit connection" title="Edit connection">&#9998;</button>' +
+                  '<button type="button" class="ds-open-btn" data-del-link="' + escAttr(l.id) + '" aria-label="Remove connection" title="Remove connection">&#10005;</button>' +
+                '</div>'
+              : '') +
+            '</div>';
         }).join('')
       : '<div class="ds-detail-value">No connections recorded.</div>';
 
@@ -592,6 +608,12 @@
     $('#dsDetailEdit') && $('#dsDetailEdit').addEventListener('click', function () { openEntry(entity); });
     $('#dsDetailRemove') && $('#dsDetailRemove').addEventListener('click', function () { removeEntity(entity.id); });
     $('#dsDetailConnect') && $('#dsDetailConnect').addEventListener('click', function () { openLink(entity.id); });
+    $$('#dsDetailContent [data-edit-link]').forEach(function (btn) {
+      btn.addEventListener('click', function () { openLink(null, btn.getAttribute('data-edit-link')); });
+    });
+    $$('#dsDetailContent [data-del-link]').forEach(function (btn) {
+      btn.addEventListener('click', function () { removeLink(btn.getAttribute('data-del-link')); });
+    });
   }
 
   /* ---------- entry dialog ---------- */
@@ -682,11 +704,17 @@
     $('#dsLinkDialog').showModal();
   }
 
+  // Re-render the open detail drawer so connection edits reflect immediately.
+  function refreshDetail() {
+    if (selectedId && !$('#dsDetail').classList.contains('hidden')) showDetails(selectedId);
+  }
+
   function removeLink(id) {
     if (!confirm('Remove this connection from the ledger?')) return;
     state.links = state.links.filter(function (l) { return l.id !== id; });
     save(true);
     renderAll();
+    refreshDetail();
     notify('Connection removed.');
   }
 
@@ -813,6 +841,7 @@
     $('#dsLinkDialog').close();
     save(true);
     renderAll();
+    refreshDetail();
     notify(editingLinkId ? 'Connection updated.' : 'Connection added to the ledger.');
   });
 
@@ -893,7 +922,7 @@
     var vp = $('#dsMapViewport');
     var dragging = false, sx = 0, sy = 0, sl = 0, st = 0;
     vp.addEventListener('mousedown', function (e) {
-      if (e.target.closest('.ds-node')) return;
+      if (e.target.closest('.ds-node') || e.target.closest('.ds-edge-hit')) return;
       dragging = true;
       vp.classList.add('ds-dragging');
       sx = e.clientX; sy = e.clientY; sl = vp.scrollLeft; st = vp.scrollTop;

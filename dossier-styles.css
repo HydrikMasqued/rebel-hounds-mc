@@ -384,6 +384,21 @@
   stroke-width: 0.5;
 }
 
+/* Transparent click targets so a connection (line or label) opens the editor. */
+.ds-edge-hit {
+  fill: none;
+  stroke: transparent;
+  stroke-width: 22;
+  pointer-events: stroke;
+  cursor: pointer;
+}
+
+.ds-edge-hit.ds-edge-hit-area {
+  fill: transparent;
+  stroke: none;
+  pointer-events: all;
+}
+
 /* ---------- Map nodes ---------- */
 .ds-node {
   position: absolute;
@@ -783,11 +798,26 @@
 }
 
 .ds-link-card {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 0.65rem;
   border: 1px solid var(--border);
   background: var(--dark-3);
   border-radius: 4px;
   padding: 0.85rem 1rem;
   margin-top: 0.55rem;
+}
+
+.ds-link-card-main {
+  flex: 1;
+  min-width: 0;
+}
+
+.ds-link-card-actions {
+  display: flex;
+  gap: 0.35rem;
+  flex-shrink: 0;
 }
 
 .ds-link-card strong {
