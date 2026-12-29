@@ -5,8 +5,10 @@
  */
 
 /* ---------- Masthead & toolbar ---------- */
-/* Full-bleed workspace: use the whole page width. */
-.ds-wide {
+/* Full-bleed workspace: use the whole page width. Scoped to the dossier
+   section and its wrapper so it never touches the wide settings dialog. */
+section.ds-wide,
+.patch-area.ds-wide {
   max-width: none;
   width: 100%;
   padding-left: 0.75rem;
