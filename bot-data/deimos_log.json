@@ -1,9 +1,4 @@
 [
-  "2026-12-28 17:47:01,046 - utils.api - INFO - Thanatos API running on port 8080",
-  "2026-12-28 17:47:01,046 - __main__ - INFO - API server started",
-  "2026-12-28 17:47:01,423 - __main__ - INFO - Force synced 50 global slash command(s)",
-  "2026-12-28 17:47:01,894 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 77adee2ab503209db21e8c24f6c8da04).",
-  "2026-12-28 17:47:04,505 - __main__ - INFO - Gatekeeper#9516 has landed! (ID: 1408590443608019035)",
   "2026-12-28 17:47:04,505 - __main__ - INFO - Bot is ready and connected to 6 guild(s)",
   "2026-12-28 17:47:04,505 - utils.database - INFO - Initializing database tables",
   "2026-12-28 17:47:04,510 - utils.jobs - INFO - job 1798480024-a9fc started: maintenance nightly backup + export retention",
@@ -198,5 +193,10 @@
   "2026-12-29 02:51:25,209 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-29 02:52:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:57:05,673 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 03:02:05,601 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 03:02:05,601 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:07:05,859 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:08:47,209 - utils.playtime_database - INFO - Started vital session for user 287694223707340800 in guild 889005510286786601",
+  "2026-12-29 03:08:47,210 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-29 03:09:17,864 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-29 03:09:17,864 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
