@@ -27,6 +27,10 @@
     // CSS zoom reflows content and scales everything, like browser zoom.
     root.style.zoom = (z / 100);
     root.setAttribute('data-page-zoom', z);
+    // Zooming can leak a few px of horizontal overflow (wide widgets like the
+    // ticker). Clip it so it never adds a horizontal scrollbar. "clip" keeps
+    // vertical scroll and nested scroll containers intact.
+    root.style.overflowX = z > 100 ? 'clip' : '';
     var label = document.getElementById('pzValue');
     if (label) label.textContent = z + '%';
     // Keep the control itself a constant, readable size as the page scales.
