@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:00,960 - utils.loa_database - INFO - Shared LOA database connection established",
   "2026-12-28 17:47:00,961 - utils.loa_database - INFO - LOA database tables initialized successfully",
   "2026-12-28 17:47:00,961 - __main__ - INFO - Successfully loaded cogs.treasury",
   "2026-12-28 17:47:00,963 - __main__ - INFO - Successfully loaded cogs.committees",
@@ -198,5 +197,6 @@
   "2026-12-29 00:27:05,657 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 00:32:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 00:37:05,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 00:42:05,658 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 00:42:05,658 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 00:47:05,812 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
