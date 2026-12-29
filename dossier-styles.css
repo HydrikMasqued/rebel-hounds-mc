@@ -5,9 +5,12 @@
  */
 
 /* ---------- Masthead & toolbar ---------- */
-/* Wider workspace than the site's standard 1000px reading column. */
+/* Full-bleed workspace: use the whole page width. */
 .ds-wide {
-  max-width: 1420px;
+  max-width: none;
+  width: 100%;
+  padding-left: 0.75rem;
+  padding-right: 0.75rem;
 }
 
 .ds-masthead {
@@ -314,7 +317,8 @@
 
 /* ---------- Relationship map ---------- */
 .ds-map-viewport {
-  height: 620px;
+  height: calc(100vh - 170px);
+  min-height: 560px;
   overflow: auto;
   position: relative;
   background-color: var(--dark);
@@ -1167,7 +1171,7 @@ select.ds-input option {
 }
 
 @media (max-width: 560px) {
-  .ds-map-viewport { height: 400px; }
+  .ds-map-viewport { height: 60vh; min-height: 320px; }
   .ds-tab { padding: 0.45rem 0.75rem; font-size: 0.75rem; }
   .ds-search { min-width: 100%; }
 }
