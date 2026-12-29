@@ -1,7 +1,4 @@
 [
-  "2026-12-28 17:47:04,505 - utils.database - INFO - Initializing database tables",
-  "2026-12-28 17:47:04,510 - utils.jobs - INFO - job 1798480024-a9fc started: maintenance nightly backup + export retention",
-  "2026-12-28 17:47:04,599 - utils.backup - INFO - backup written: gatekeeper-2026-12-28-nightly.zip (478.0 KB, 12 database(s))",
   "2026-12-28 17:47:04,633 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-28 17:47:04,634 - __main__ - INFO - Database initialized for guild: 𝐑𝐞𝐛𝐞𝐥 𝐇𝐨𝐮𝐧𝐝𝐬 𝐌𝐨𝐭𝐨𝐫𝐜𝐲𝐜𝐥𝐞 𝐂𝐥𝐮𝐛 (ID: 889005510286786601)",
   "2026-12-28 17:47:04,635 - utils.database - INFO - Initializing database tables",
@@ -198,5 +195,8 @@
   "2026-12-29 03:08:47,210 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-29 03:09:17,864 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-29 03:09:17,864 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-29 03:12:05,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 03:12:05,531 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:17:05,806 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:19:13,894 - aiohttp.access - INFO - 85.217.140.27 [29/Dec/2026:03:19:13 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-29 03:19:14,072 - aiohttp.access - INFO - 85.217.140.27 [29/Dec/2026:03:19:14 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\""
 ]
