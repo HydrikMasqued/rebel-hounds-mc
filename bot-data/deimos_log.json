@@ -1,6 +1,4 @@
 [
-  "2026-12-28 17:47:00,971 - __main__ - INFO - Successfully loaded cogs.city_checkin",
-  "2026-12-28 17:47:00,972 - utils.playtime_database - INFO - Playtime database manager initialized with path: data/playtime.db",
   "2026-12-28 17:47:00,972 - utils.playtime_database - INFO - Initializing playtime database tables",
   "2026-12-28 17:47:00,974 - utils.playtime_database - INFO - Shared playtime database connection established",
   "2026-12-28 17:47:00,977 - utils.playtime_database - INFO - Database migration check complete",
@@ -198,5 +196,7 @@
   "2026-12-29 01:12:05,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 01:17:05,693 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 01:22:05,526 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 01:27:05,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 01:27:05,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 01:32:05,693 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 01:37:05,917 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
