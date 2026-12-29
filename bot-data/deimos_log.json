@@ -1,6 +1,4 @@
 [
-  "2026-12-28 18:45:02,251 - utils.playtime_database - INFO - Ended vital session for user 391042658912567296: 419 seconds",
-  "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 0h 6m",
   "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-28 18:45:02,252 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-28 18:46:52,315 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
@@ -198,5 +196,7 @@
   "2026-12-29 05:22:05,551 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 05:27:05,606 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 05:32:05,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 05:37:05,644 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 05:37:05,644 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 05:42:05,544 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 05:47:05,583 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
