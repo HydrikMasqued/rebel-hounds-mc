@@ -1,6 +1,4 @@
 [
-  "2026-12-28 17:47:01,045 - __main__ - INFO - Successfully loaded cogs.events",
-  "2026-12-28 17:47:01,045 - __main__ - INFO - LOA expiration check task started",
   "2026-12-28 17:47:01,046 - utils.api - INFO - Thanatos API running on port 8080",
   "2026-12-28 17:47:01,046 - __main__ - INFO - API server started",
   "2026-12-28 17:47:01,423 - __main__ - INFO - Force synced 50 global slash command(s)",
@@ -198,5 +196,7 @@
   "2026-12-29 02:51:25,208 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 8m",
   "2026-12-29 02:51:25,208 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-29 02:51:25,209 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-29 02:52:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 02:52:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 02:57:05,673 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:02:05,601 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
