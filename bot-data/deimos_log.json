@@ -1,6 +1,4 @@
 [
-  "2026-12-28 17:47:04,635 - utils.database - INFO - Initializing database tables",
-  "2026-12-28 17:47:04,641 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-28 17:47:04,642 - __main__ - INFO - Database initialized for guild: Test Server 3 (ID: 1396144378271109221)",
   "2026-12-28 17:47:04,642 - utils.database - INFO - Initializing database tables",
   "2026-12-28 17:47:04,646 - utils.database - INFO - Database tables initialized successfully",
@@ -198,5 +196,7 @@
   "2026-12-29 03:19:13,894 - aiohttp.access - INFO - 85.217.140.27 [29/Dec/2026:03:19:13 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-29 03:19:14,072 - aiohttp.access - INFO - 85.217.140.27 [29/Dec/2026:03:19:14 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
   "2026-12-29 03:22:05,814 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 03:27:05,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 03:27:05,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:32:05,614 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 03:32:28,393 - aiohttp.access - INFO - 127.0.0.1 [29/Dec/2026:03:32:28 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\""
 ]
