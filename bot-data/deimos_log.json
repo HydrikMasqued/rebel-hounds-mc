@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:00,985 - cogs.tasks - INFO - Task persistent views registered",
   "2026-12-28 17:47:00,986 - __main__ - INFO - Successfully loaded cogs.tasks",
   "2026-12-28 17:47:00,988 - __main__ - INFO - Successfully loaded cogs.prospect_vote",
   "2026-12-28 17:47:00,994 - __main__ - INFO - Successfully loaded cogs.reports",
@@ -198,5 +197,6 @@
   "2026-12-29 02:02:05,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:07:05,672 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:12:05,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 02:13:34,303 - aiohttp.access - INFO - 127.0.0.1 [29/Dec/2026:02:13:34 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible)\""
+  "2026-12-29 02:13:34,303 - aiohttp.access - INFO - 127.0.0.1 [29/Dec/2026:02:13:34 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible)\"",
+  "2026-12-29 02:17:05,605 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
