@@ -1,8 +1,4 @@
 [
-  "2026-12-28 17:47:00,986 - __main__ - INFO - Successfully loaded cogs.tasks",
-  "2026-12-28 17:47:00,988 - __main__ - INFO - Successfully loaded cogs.prospect_vote",
-  "2026-12-28 17:47:00,994 - __main__ - INFO - Successfully loaded cogs.reports",
-  "2026-12-28 17:47:00,997 - cogs.board - INFO - Board cog initialized",
   "2026-12-28 17:47:00,999 - utils.tasks_database - INFO - Tasks database initialized",
   "2026-12-28 17:47:01,002 - __main__ - INFO - Successfully loaded cogs.board",
   "2026-12-28 17:47:01,010 - cogs.command_menu - INFO - Command menu cog initialized",
@@ -198,5 +194,9 @@
   "2026-12-29 02:07:05,672 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:12:05,564 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:13:34,303 - aiohttp.access - INFO - 127.0.0.1 [29/Dec/2026:02:13:34 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible)\"",
-  "2026-12-29 02:17:05,605 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 02:17:05,605 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 02:22:05,562 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 02:26:25,769 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
+  "2026-12-29 02:27:05,576 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 02:32:05,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
