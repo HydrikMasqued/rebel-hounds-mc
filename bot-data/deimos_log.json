@@ -1,5 +1,4 @@
 [
-  "2026-12-28 20:17:05,730 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 20:22:05,780 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 20:27:05,946 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 20:27:50,163 - aiohttp.access - INFO - 127.0.0.1 [28/Dec/2026:20:27:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"RecordedFuture Global Inventory Crawler\"",
@@ -198,5 +197,6 @@
   "2026-12-29 07:47:05,580 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 07:52:05,788 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 07:57:05,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 08:02:05,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 08:02:05,782 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 08:07:05,786 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
