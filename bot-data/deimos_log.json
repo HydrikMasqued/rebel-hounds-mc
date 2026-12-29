@@ -1,9 +1,4 @@
 [
-  "2026-12-28 17:47:01,032 - __main__ - INFO - Successfully loaded cogs.chat_archive",
-  "2026-12-28 17:47:01,036 - cogs.web_dashboard - INFO - Dashboard web server listening on port 5028",
-  "2026-12-28 17:47:01,038 - utils.tunnel - INFO - cloudflared tunnel starting",
-  "2026-12-28 17:47:01,038 - __main__ - INFO - Successfully loaded cogs.web_dashboard",
-  "2026-12-28 17:47:01,044 - utils.checkin_database - INFO - Checkin database initialized",
   "2026-12-28 17:47:01,045 - __main__ - INFO - Successfully loaded cogs.events",
   "2026-12-28 17:47:01,045 - __main__ - INFO - LOA expiration check task started",
   "2026-12-28 17:47:01,046 - utils.api - INFO - Thanatos API running on port 8080",
@@ -198,5 +193,10 @@
   "2026-12-29 02:42:05,555 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 02:43:19,480 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2026-12-29 02:43:19,480 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-29 02:47:05,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 02:47:05,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 02:51:25,208 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 485 seconds",
+  "2026-12-29 02:51:25,208 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 8m",
+  "2026-12-29 02:51:25,208 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-29 02:51:25,209 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-29 02:52:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
