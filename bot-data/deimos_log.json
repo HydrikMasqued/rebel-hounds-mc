@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:11,213 - cogs.command_menu - INFO - Command menu panel refreshed",
   "2026-12-28 17:47:11,345 - cogs.action_panel - INFO - Action panel (loa) refreshed",
   "2026-12-28 17:47:12,331 - cogs.action_panel - INFO - Action panel (reports) refreshed",
   "2026-12-28 17:47:13,389 - cogs.action_panel - INFO - Action panel (tasks) refreshed",
@@ -198,5 +197,6 @@
   "2026-12-29 04:19:37,996 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:37 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-29 04:19:38,009 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-29 04:19:38,285 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-29 04:22:05,588 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 04:22:05,588 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 04:27:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
