@@ -160,16 +160,30 @@
     } catch (e) { return null; }
   }
 
+  function isEmptyDoc(data) {
+    if (!data) return true;
+    var ents = (data.entities || []).filter(function (e) { return e && e.id !== CORE_ID; });
+    return ents.length === 0 && (data.links || []).length === 0;
+  }
+
   function writeLocal(env) {
-    try { localStorage.setItem(LS_KEY, JSON.stringify(env)); return true; }
-    catch (e) { return false; }
+    try {
+      // Safety net: keep the previous (different) record before overwriting so a
+      // bad sync can never silently destroy entries - it can be restored.
+      var prev = readLocal();
+      if (prev && !isEmptyDoc(prev.data) && JSON.stringify(prev.data) !== JSON.stringify(env.data)) {
+        try { localStorage.setItem(LS_KEY + '_backup', JSON.stringify(prev)); } catch (e) {}
+      }
+      localStorage.setItem(LS_KEY, JSON.stringify(env));
+      return true;
+    } catch (e) { return false; }
   }
 
   function pullServer(cb) {
     fetch('api-store.php?key=' + DOC_KEY + '&t=' + Date.now())
       .then(function (r) { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
-      .then(function (d) { cb(d && !d.empty ? d : null); })
-      .catch(function () { cb(null); });
+      .then(function (d) { cb(d && !d.empty ? d : null, true); })
+      .catch(function () { cb(null, false); });
   }
 
   function pushServer(env, cb) {
@@ -183,18 +197,31 @@
       .catch(function () { cb(false); });
   }
 
+  function setSaveStatus(text, cls) {
+    var el = $('#dsSaveStatus');
+    if (!el) return;
+    el.textContent = text;
+    el.className = 'ds-save-status' + (cls ? ' ' + cls : '');
+  }
+
   function save(explicit) {
     var env;
     try {
       env = { updated: Date.now(), data: state };
       localStorage.setItem(LS_KEY, JSON.stringify(env));
     } catch (e) {
+      setSaveStatus('Storage full - not saved', 'warn');
       toast('Browser storage is full - changes were not saved.');
       return false;
     }
+    setSaveStatus('Saved', 'ok');
     pushServer(env, function (ok) {
-      if (!ok && explicit) toast('Saved in this browser, but the club record did not update.');
-      else if (!ok && window.console) console.warn('[dossier] server sync failed, will retry on next change');
+      if (ok) { setSaveStatus('Saved', 'ok'); }
+      else {
+        setSaveStatus('Saved in this browser', 'warn');
+        if (explicit) toast('Saved in this browser, but the club record did not update.');
+        else if (window.console) console.warn('[dossier] server sync failed, will retry on next change');
+      }
     });
     return true;
   }
@@ -252,18 +279,27 @@
 
   function load() {
     var local = readLocal();
-    pullServer(function (server) {
+    pullServer(function (server, fetchOk) {
+      var localHas = !!(local && !isEmptyDoc(local.data));
+      var serverHas = !!(server && !isEmptyDoc(server.data));
       if (server && local) {
-        if (server.updated >= local.updated) { writeLocal(server); adopt(server.data); }
+        // Never let an empty record clobber real entries: prefer the side
+        // that actually has content, whatever its timestamp.
+        if (localHas && !serverHas) { adopt(local.data); pushServer(local, function () {}); }
+        else if (serverHas && !localHas) { writeLocal(server); adopt(server.data); }
+        else if (server.updated >= local.updated) { writeLocal(server); adopt(server.data); }
         else { adopt(local.data); pushServer(local, function () {}); }
       } else if (server) {
         writeLocal(server); adopt(server.data);
       } else if (local) {
-        adopt(local.data); pushServer(local, function () {});
+        adopt(local.data);
+        // Only push back if we actually reached the server - never overwrite a
+        // record we couldn't read (it might hold newer entries).
+        if (fetchOk) pushServer(local, function () {});
       } else {
         var seed = { entities: [coreEntry], links: [], settings: Object.assign({}, defaultSettings) };
         adopt(seed);
-        save(false);
+        if (fetchOk) save(false);
       }
     });
   }

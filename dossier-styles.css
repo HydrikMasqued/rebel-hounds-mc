@@ -76,8 +76,30 @@ section.ds-wide,
 
 .ds-masthead-actions {
   display: flex;
+  align-items: center;
   gap: 0.5rem;
   flex-wrap: wrap;
+}
+
+.ds-save-status {
+  font-size: 0.78rem;
+  letter-spacing: 0.4px;
+  color: var(--muted);
+  padding: 0.25rem 0.65rem;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  white-space: nowrap;
+  opacity: 0.85;
+}
+
+.ds-save-status.ok {
+  color: var(--ds-green, #76a281);
+  border-color: color-mix(in srgb, var(--ds-green, #76a281) 45%, var(--border));
+}
+
+.ds-save-status.warn {
+  color: var(--ds-red, #dc8278);
+  border-color: color-mix(in srgb, var(--ds-red, #dc8278) 45%, var(--border));
 }
 
 .ds-toolbar {
