@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:00,916 - cogs.church_tracker - INFO - Church confirmation expiry task started",
   "2026-12-28 17:47:00,917 - __main__ - INFO - Successfully loaded cogs.church_tracker",
   "2026-12-28 17:47:00,942 - utils.church_database - INFO - Church database manager initialized with path: data/church.db",
   "2026-12-28 17:47:00,942 - utils.church_database - INFO - Initializing church database tables",
@@ -198,5 +197,6 @@
   "2026-12-28 23:42:05,703 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 23:47:05,851 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-28 23:52:05,637 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-28 23:57:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-28 23:57:05,701 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 00:02:05,670 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
