@@ -1,7 +1,4 @@
 [
-  "2026-12-29 04:19:38,009 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-29 04:19:38,285 - aiohttp.access - INFO - 200.138.46.43 [29/Dec/2026:04:19:38 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
-  "2026-12-29 04:22:05,588 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 04:27:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 04:32:05,641 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 04:33:34,520 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 5056 seconds",
@@ -198,5 +195,8 @@
   "2026-12-29 17:31:26,038 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-29 17:32:05,746 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 17:37:05,750 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 17:42:05,684 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 17:42:05,684 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 17:47:04,529 - utils.jobs - INFO - job 1798566424-476a started: maintenance nightly backup + export retention",
+  "2026-12-29 17:47:04,620 - utils.backup - INFO - backup written: gatekeeper-2026-12-29-nightly.zip (517.0 KB, 12 database(s))",
+  "2026-12-29 17:47:05,787 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
