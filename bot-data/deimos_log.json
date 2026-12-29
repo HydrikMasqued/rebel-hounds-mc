@@ -1,5 +1,4 @@
 [
-  "2026-12-28 17:47:04,650 - utils.database - INFO - Initializing database tables",
   "2026-12-28 17:47:04,654 - utils.database - INFO - Database tables initialized successfully",
   "2026-12-28 17:47:04,654 - __main__ - INFO - Database initialized for guild: RHMC Deathsquad (ID: 1564959749676597258)",
   "2026-12-28 17:47:04,654 - utils.database - INFO - Initializing database tables",
@@ -198,5 +197,6 @@
   "2026-12-29 03:47:05,585 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 03:52:05,630 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 03:57:05,538 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 04:02:05,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-29 04:02:05,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-29 04:07:05,677 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
