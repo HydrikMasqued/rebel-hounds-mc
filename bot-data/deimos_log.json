@@ -1,11 +1,4 @@
 [
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
-  "  Pause on PRI/Upgrade:",
-  "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
-  "      ^",
-  "2026-12-29 10:52:01,921 - aiohttp.access - INFO - 66.132.172.33 [29/Dec/2026:10:52:01 +0000] \"UNKNOWN / HTTP/1.0\" 400 321 \"-\" \"-\"",
-  "2026-12-29 10:52:05,681 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 10:52:06,688 - aiohttp.access - INFO - 66.132.172.33 [29/Dec/2026:10:52:06 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
   "2026-12-29 10:53:14,438 - aiohttp.access - INFO - 66.132.172.33 [29/Dec/2026:10:53:14 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
   "2026-12-29 10:53:30,535 - aiohttp.access - INFO - 66.132.172.33 [29/Dec/2026:10:53:30 +0000] \"GET /phpinfo.php HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
   "2026-12-29 10:57:05,681 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +191,12 @@
   "2026-12-30 00:12:05,700 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 00:17:05,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 00:22:05,565 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 00:27:05,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 00:27:05,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 00:29:11,984 - utils.playtime_database - INFO - Ended vital session for user 287694223707340800: 9094 seconds",
+  "2026-12-30 00:29:11,985 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for gingerbean2112: 2h 31m",
+  "2026-12-30 00:29:11,985 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-30 00:29:11,985 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-30 00:29:17,880 - utils.playtime_database - INFO - Started vital session for user 287694223707340800 in guild 889005510286786601",
+  "2026-12-30 00:29:17,881 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-30 00:32:05,889 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
