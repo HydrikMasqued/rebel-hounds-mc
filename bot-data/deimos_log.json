@@ -1,5 +1,4 @@
 [
-  "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
@@ -198,5 +197,6 @@
   "2026-12-29 23:57:05,576 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 00:02:05,621 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 00:02:59,806 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
-  "2026-12-30 00:02:59,806 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
+  "2026-12-30 00:02:59,806 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-30 00:07:05,688 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
