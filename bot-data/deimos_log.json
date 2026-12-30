@@ -1,7 +1,4 @@
 [
-  "2026-12-30 10:23:18,793 - aiohttp.access - INFO - 66.132.172.138 [30/Dec/2026:10:23:18 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
-  "2026-12-30 10:23:19,109 - aiohttp.access - INFO - 66.132.172.138 [30/Dec/2026:10:23:19 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-30 10:23:19,528 - aiohttp.server - ERROR - Error handling request from 66.132.172.138",
   "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
@@ -198,5 +195,8 @@
   "2026-12-30 20:28:34,508 - cogs.loa_system - INFO - Expiring 1 LOA(s)",
   "2026-12-30 20:28:34,512 - utils.loa_notifications - INFO - Updated membership status for [𝐑𝐇𝐌𝐂] Kano (ID: 1537997564950089800) - LOA: False",
   "2026-12-30 20:28:35,181 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
-  "2026-12-30 20:28:36,672 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073"
+  "2026-12-30 20:28:36,672 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
+  "2026-12-30 20:30:21,493 - aiohttp.access - INFO - 127.0.0.1 [30/Dec/2026:20:30:21 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
+  "2026-12-30 20:32:05,654 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 20:32:50,058 - aiohttp.access - INFO - 127.0.0.1 [30/Dec/2026:20:32:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\""
 ]
