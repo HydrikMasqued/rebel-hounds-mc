@@ -1,7 +1,4 @@
 [
-  "2026-12-30 04:37:05,617 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:42:05,676 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:47:05,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 04:50:25,750 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-30 04:52:05,646 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 04:57:06,120 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2026-12-30 16:02:47,377 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 18m",
   "2026-12-30 16:02:47,378 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2026-12-30 16:02:47,378 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-30 16:07:05,671 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 16:07:05,671 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 16:09:49,419 - aiohttp.access - INFO - 104.152.52.62 [30/Dec/2026:16:09:49 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
+  "2026-12-30 16:09:49,692 - aiohttp.access - INFO - 104.152.52.62 [30/Dec/2026:16:09:49 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
+  "2026-12-30 16:12:05,761 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
