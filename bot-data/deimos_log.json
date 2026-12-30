@@ -1,5 +1,4 @@
 [
-  "Traceback (most recent call last):",
   "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
   "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
@@ -198,5 +197,6 @@
   "2026-12-30 20:28:36,672 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
   "2026-12-30 20:30:21,493 - aiohttp.access - INFO - 127.0.0.1 [30/Dec/2026:20:30:21 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2026-12-30 20:32:05,654 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 20:32:50,058 - aiohttp.access - INFO - 127.0.0.1 [30/Dec/2026:20:32:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\""
+  "2026-12-30 20:32:50,058 - aiohttp.access - INFO - 127.0.0.1 [30/Dec/2026:20:32:50 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
+  "2026-12-30 20:37:05,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
