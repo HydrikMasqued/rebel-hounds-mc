@@ -1,11 +1,4 @@
 [
-  "2026-12-30 04:02:05,581 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:07:05,619 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:12:05,641 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:17:05,711 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:22:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 04:25:27,642 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
-  "2026-12-30 04:27:05,540 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 04:27:17,437 - aiohttp.access - INFO - 86.38.187.76 [30/Dec/2026:04:27:17 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-30 04:27:17,478 - aiohttp.access - INFO - 86.38.187.76 [30/Dec/2026:04:27:17 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-30 04:27:17,508 - aiohttp.access - INFO - 86.38.187.76 [30/Dec/2026:04:27:17 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
@@ -198,5 +191,12 @@
   "2026-12-30 15:27:05,653 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 15:32:05,727 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 15:37:07,217 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 15:42:05,842 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 15:42:05,842 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 15:44:12,628 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2026-12-30 15:44:12,628 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-30 15:44:28,823 - utils.playtime_database - INFO - Started vital session for user 743661253351702579 in guild 889005510286786601",
+  "2026-12-30 15:44:28,823 - cogs.playtime_tracker - INFO - Started vital playtime tracking for crxwnofthxrns in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-30 15:47:05,636 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 15:48:30,243 - utils.playtime_database - INFO - Started vital session for user 361004934184828928 in guild 889005510286786601",
+  "2026-12-30 15:48:30,243 - cogs.playtime_tracker - INFO - Started vital playtime tracking for snow3976 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
