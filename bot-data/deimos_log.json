@@ -1,8 +1,4 @@
 [
-  "2026-12-30 11:22:05,657 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 11:27:05,815 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 11:32:06,770 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 11:37:05,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 11:42:05,641 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 11:42:50,541 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-30 11:45:44,548 - aiohttp.access - INFO - 66.132.172.189 [30/Dec/2026:11:45:44 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
@@ -198,5 +194,9 @@
   "2026-12-30 22:14:45,976 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
   "2026-12-30 22:14:45,976 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
   "2026-12-30 22:17:05,657 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 22:22:05,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 22:22:05,652 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 22:27:05,675 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 22:29:23,423 - utils.loa_notifications - INFO - Updated membership status for James 'Jay' Guerrero (ID: 181143017619587073) - LOA: True",
+  "2026-12-30 22:29:23,845 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
+  "2026-12-30 22:29:24,507 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073"
 ]
