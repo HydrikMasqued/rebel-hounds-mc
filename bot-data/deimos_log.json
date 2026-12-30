@@ -1,5 +1,4 @@
 [
-  "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
   "    b'\\x00\\x00\\x18\\x04\\x00\\x00\\x00\\x00\\x00\\x00\\x02\\x00\\x00\\x00\\x00\\x00\\x04\\x00\\x00Bh\\x00\\x06\\x00\\x04\\x00\\x00\\x00\\x03\\x00\\x00\\x00\\n'",
   "      ^",
@@ -198,5 +197,6 @@
   "2026-12-30 20:42:05,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 20:47:05,688 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 20:52:05,793 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 20:57:05,695 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 20:57:05,695 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 21:02:06,046 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
