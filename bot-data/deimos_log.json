@@ -1,7 +1,4 @@
 [
-  "2026-12-29 14:32:05,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 14:37:05,707 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-29 14:42:05,697 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 14:47:05,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 14:52:05,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 14:53:02,461 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
@@ -198,5 +195,8 @@
   "2026-12-30 02:29:35,565 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2026-12-30 02:32:05,852 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 02:37:05,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 02:42:05,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 02:42:05,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 02:45:54,597 - aiohttp.access - INFO - 85.217.140.15 [30/Dec/2026:02:45:54 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-30 02:45:54,616 - aiohttp.access - INFO - 85.217.140.15 [30/Dec/2026:02:45:54 +0000] \"GET /favicon.ico HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
+  "2026-12-30 02:47:05,689 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
