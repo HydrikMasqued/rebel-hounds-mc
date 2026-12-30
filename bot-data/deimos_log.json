@@ -1,6 +1,4 @@
 [
-  "2026-12-30 11:46:05,725 - aiohttp.access - INFO - 66.132.172.189 [30/Dec/2026:11:46:05 +0000] \"GET /phpinfo.php HTTP/1.1\" 404 174 \"-\" \"Mozilla/5.0 (compatible; CensysInspect/1.1; +https://about.censys.io/)\"",
-  "2026-12-30 11:47:05,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 11:52:05,627 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 11:57:05,702 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 12:02:06,358 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/webhook/async_.py\", line 224, in request",
   "    raise NotFound(response, data)",
   "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
-  "2026-12-30 22:37:05,617 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 22:37:05,617 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 22:40:12,130 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
+  "2026-12-30 22:42:05,562 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
