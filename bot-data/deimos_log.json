@@ -1,9 +1,4 @@
 [
-  "2026-12-30 02:29:35,564 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 195 seconds",
-  "2026-12-30 02:29:35,565 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 3m",
-  "2026-12-30 02:29:35,565 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2026-12-30 02:29:35,565 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2026-12-30 02:32:05,852 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 02:37:05,661 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 02:42:05,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 02:45:54,597 - aiohttp.access - INFO - 85.217.140.15 [30/Dec/2026:02:45:54 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36 ModatScanner/1.2 (+https://modat.io/)\"",
@@ -198,5 +193,10 @@
   "2026-12-30 14:27:05,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 14:32:05,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 14:33:03,842 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
-  "2026-12-30 14:33:03,842 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
+  "2026-12-30 14:33:03,842 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2026-12-30 14:37:06,442 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 14:38:00,592 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 296 seconds",
+  "2026-12-30 14:38:00,593 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 4m",
+  "2026-12-30 14:38:00,593 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-30 14:38:00,593 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h"
 ]
