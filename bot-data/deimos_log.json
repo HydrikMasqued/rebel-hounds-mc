@@ -1,6 +1,4 @@
 [
-  "2026-12-29 21:57:37,007 - cogs.playtime_tracker - INFO - Started vital playtime tracking for gingerbean2112 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2026-12-29 22:02:05,655 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 22:07:05,645 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 22:12:05,863 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-29 22:17:05,698 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2026-12-30 09:32:05,974 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 09:37:05,722 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 09:42:05,706 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 09:47:05,884 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-30 09:47:05,884 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-30 09:49:20,015 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
+  "2026-12-30 09:52:05,725 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
