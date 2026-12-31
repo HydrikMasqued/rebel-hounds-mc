@@ -1,6 +1,4 @@
 [
-  "2026-12-31 06:07:05,599 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 06:12:05,605 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 06:17:05,731 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 06:19:42,324 - aiohttp.access - INFO - 217.146.80.124 [31/Dec/2026:06:19:42 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-31 06:19:42,345 - aiohttp.access - INFO - 217.146.80.124 [31/Dec/2026:06:19:42 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
@@ -198,5 +196,7 @@
   "2026-12-31 18:51:32,347 - utils.loa_notifications - INFO - Updated membership status for Olivia Reks (Newton) (ID: 1045815013614559313) - LOA: True",
   "2026-12-31 18:51:32,654 - utils.loa_notifications - INFO - Sent LOA notification to guild 889005510286786601, channel 1512987446483222639",
   "2026-12-31 18:51:33,228 - utils.loa_notifications - INFO - Sent LOA DM notification to user 181143017619587073",
-  "2026-12-31 18:52:05,714 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 18:52:05,714 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 18:57:04,867 - cogs.website_sync - WARNING - [website_sync] dispatch failed 500: {\"message\":\"Failed to run workflow dispatch\",\"documentation_url\":\"https://docs.github.com/rest/actions/workflows#create-a-workflow-dispatch-event\",\"status\":\"500\"}",
+  "2026-12-31 19:02:05,693 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
