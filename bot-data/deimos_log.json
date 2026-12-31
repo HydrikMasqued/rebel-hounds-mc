@@ -1,14 +1,4 @@
 [
-  "2026-12-31 07:22:05,719 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:27:05,728 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:32:05,666 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:37:05,600 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:42:05,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:47:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:52:05,634 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 07:57:05,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 08:02:05,614 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 08:07:05,672 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 08:12:05,658 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 08:17:05,748 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 08:22:05,656 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +188,15 @@
   "2026-12-31 20:52:05,705 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 20:57:05,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 21:02:05,658 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 21:07:05,648 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 21:07:05,648 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 21:10:24,494 - utils.playtime_database - INFO - Ended vital session for user 743661253351702579: 8428 seconds",
+  "2026-12-31 21:10:24,494 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for crxwnofthxrns: 2h 20m",
+  "2026-12-31 21:10:24,495 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-31 21:10:24,495 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-31 21:10:24,496 - utils.playtime_database - INFO - Recorded weekly notification for user 743661253351702579 in guild 889005510286786601 (week 2026-53)",
+  "2026-12-31 21:10:24,496 - cogs.playtime_tracker - INFO - User crxwnofthxrns reached 4h weekly requirement!",
+  "2026-12-31 21:10:24,753 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2026-12-31 21:10:24,753 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2026-12-31 21:10:26,279 - cogs.playtime_tracker - INFO - Sent activity notification to user 181143017619587073",
+  "2026-12-31 21:12:05,634 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
