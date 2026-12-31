@@ -1,5 +1,4 @@
 [
-  "discord.errors.NotFound: 404 Not Found (error code: 10062): Unknown interaction",
   "2026-12-30 22:37:05,617 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 22:40:12,130 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-30 22:42:05,562 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +197,6 @@
   "2026-12-31 10:37:05,633 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 10:42:05,613 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 10:47:05,552 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 10:52:05,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 10:52:05,742 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 10:57:05,882 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
