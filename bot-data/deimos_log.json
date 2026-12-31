@@ -1,12 +1,4 @@
 [
-  "2026-12-30 19:32:05,557 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 19:37:05,665 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 19:42:05,710 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 19:47:05,826 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 19:52:05,670 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 19:57:05,611 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 20:02:05,743 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-30 20:07:05,890 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 20:12:05,872 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 20:17:05,754 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-30 20:22:05,804 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +190,13 @@
   "2026-12-31 06:19:42,363 - aiohttp.access - INFO - 217.146.80.124 [31/Dec/2026:06:19:42 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-31 06:19:42,376 - aiohttp.access - INFO - 217.146.80.124 [31/Dec/2026:06:19:42 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
   "2026-12-31 06:22:05,569 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 06:27:05,679 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 06:27:05,679 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 06:32:05,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 06:33:23,415 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,453 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,481 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,482 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET /mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,483 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET /api/mcp HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,483 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET /mcp/ HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\"",
+  "2026-12-31 06:33:23,511 - aiohttp.access - INFO - 64.205.72.124 [31/Dec/2026:06:33:23 +0000] \"GET /sse HTTP/1.1\" 404 193 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\""
 ]
