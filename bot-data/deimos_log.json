@@ -1,5 +1,4 @@
 [
-  "  File \"/home/container/.local/lib/python3.12/site-packages/discord/ui/view.py\", line 598, in _scheduled_task",
   "    await item.callback(interaction)",
   "  File \"/home/container/cogs/loa_system.py\", line 202, in confirm_btn",
   "    await interaction.response.edit_message(embed=embed, view=self)",
@@ -198,5 +197,6 @@
   "2026-12-31 09:52:05,672 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 09:57:05,615 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 10:02:05,654 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 10:07:05,675 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 10:07:05,675 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 10:12:05,695 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
