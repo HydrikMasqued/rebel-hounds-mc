@@ -1,5 +1,4 @@
 [
-  "    await interaction.response.edit_message(embed=embed, view=self)",
   "  File \"/home/container/.local/lib/python3.12/site-packages/discord/interactions.py\", line 1234, in edit_message",
   "    data = await adapter.create_interaction_response(",
   "           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
@@ -198,5 +197,6 @@
   "2026-12-31 10:07:05,675 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 10:12:05,695 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 10:17:05,722 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 10:22:05,650 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2026-12-31 10:22:05,650 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2026-12-31 10:27:05,670 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
