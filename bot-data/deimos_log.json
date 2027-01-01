@@ -1,9 +1,4 @@
 [
-  "2027-01-01 08:54:11,774 - aiohttp.access - INFO - 104.152.52.128 [01/Jan/2027:08:54:11 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\"",
-  "2027-01-01 08:57:05,625 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 09:02:05,643 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 09:07:05,554 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 09:12:05,547 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 09:17:05,520 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 09:22:05,699 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 09:27:05,624 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2027-01-01 21:45:09,702 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for d.bennett31: 0h 51m",
   "2027-01-01 21:45:09,702 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2027-01-01 21:45:09,702 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2027-01-01 21:47:05,593 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 21:47:05,593 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 21:51:46,647 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 7069 seconds",
+  "2027-01-01 21:51:46,647 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 1h 57m",
+  "2027-01-01 21:51:46,647 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2027-01-01 21:51:46,648 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2027-01-01 21:52:05,623 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
