@@ -1,7 +1,4 @@
 [
-  "2027-01-01 07:32:05,654 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 07:37:05,642 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 07:42:05,680 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 07:47:05,524 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 07:52:05,520 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 07:57:05,561 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2027-01-01 20:34:42,849 - aiohttp.access - INFO - 127.0.0.1 [01/Jan/2027:20:34:42 +0000] \"GET / HTTP/1.1\" 200 29925 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36\"",
   "2027-01-01 20:37:05,608 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 20:42:05,833 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 20:47:05,543 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 20:47:05,543 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 20:52:05,508 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 20:53:39,225 - utils.playtime_database - INFO - Started vital session for user 391042658912567296 in guild 889005510286786601",
+  "2027-01-01 20:53:39,225 - cogs.playtime_tracker - INFO - Started vital playtime tracking for d.bennett31 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)"
 ]
