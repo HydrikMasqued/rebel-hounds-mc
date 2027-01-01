@@ -1,5 +1,4 @@
 [
-  "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
   "  Pause on PRI/Upgrade:",
@@ -198,5 +197,6 @@
   "2027-01-01 00:47:04,536 - utils.playtime_database - INFO - Reset monthly data for guild 1566034199066968136, month 2027-01",
   "2027-01-01 00:47:04,536 - cogs.playtime_tracker - INFO - Automatically reset monthly data for guild RHMC Primer Inter Pares",
   "2027-01-01 00:47:04,536 - cogs.playtime_tracker - INFO - Completed automatic monthly reset",
-  "2027-01-01 00:47:05,586 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 00:47:05,586 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 00:52:05,617 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
