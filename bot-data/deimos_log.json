@@ -1,9 +1,4 @@
 [
-  "2026-12-31 14:12:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 14:17:05,606 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 14:22:05,713 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 14:27:05,659 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 14:28:53,793 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2026-12-31 14:32:05,703 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 14:37:05,656 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 14:42:05,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +193,10 @@
   "2027-01-01 02:12:05,559 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 02:12:41,707 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
   "2027-01-01 02:12:41,707 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
-  "2027-01-01 02:17:05,646 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 02:17:05,646 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 02:21:37,647 - utils.playtime_database - INFO - Ended vital session for user 613414403131310092: 535 seconds",
+  "2027-01-01 02:21:37,648 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 0h 8m",
+  "2027-01-01 02:21:37,648 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
+  "2027-01-01 02:21:37,648 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
+  "2027-01-01 02:22:05,591 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
