@@ -1,6 +1,4 @@
 [
-  "2027-01-01 01:22:05,694 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 01:27:05,616 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 01:30:00,677 - aiohttp.access - INFO - 127.0.0.1 [01/Jan/2027:01:30:00 +0000] \"HEAD / HTTP/1.1\" 200 155 \"http://hudson-ebony-pollution-fashion.trycloudflare.com\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
   "2027-01-01 01:30:00,678 - aiohttp.access - INFO - 127.0.0.1 [01/Jan/2027:01:30:00 +0000] \"HEAD / HTTP/1.1\" 200 155 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
   "2027-01-01 01:32:05,567 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2027-01-01 14:12:05,631 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 14:17:05,523 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 14:22:05,784 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 14:27:05,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 14:27:05,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 14:29:32,834 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
+  "2027-01-01 14:32:05,632 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
