@@ -1,8 +1,4 @@
 [
-  "2026-12-31 20:47:05,632 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 20:52:05,705 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 20:57:05,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2026-12-31 21:02:05,658 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 21:07:05,648 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2026-12-31 21:10:24,494 - utils.playtime_database - INFO - Ended vital session for user 743661253351702579: 8428 seconds",
   "2026-12-31 21:10:24,494 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for crxwnofthxrns: 2h 20m",
@@ -198,5 +194,9 @@
   "2027-01-01 08:32:05,718 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 08:37:05,608 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 08:42:05,638 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 08:47:05,572 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-01 08:47:05,572 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 08:52:05,633 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-01 08:54:11,318 - aiohttp.access - INFO - 104.152.52.138 [01/Jan/2027:08:54:11 +0000] \"UNKNOWN / HTTP/1.0\" 400 200 \"-\" \"-\"",
+  "2027-01-01 08:54:11,501 - aiohttp.access - INFO - 104.152.52.128 [01/Jan/2027:08:54:11 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"curl/7.61.1\"",
+  "2027-01-01 08:54:11,774 - aiohttp.access - INFO - 104.152.52.128 [01/Jan/2027:08:54:11 +0000] \"GET /favicon.ico HTTP/1.1\" 404 193 \"-\" \"curl/7.61.1\""
 ]
