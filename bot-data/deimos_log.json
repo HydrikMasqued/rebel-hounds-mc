@@ -1,6 +1,4 @@
 [
-  "2027-01-01 19:35:53,867 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
-  "2027-01-01 19:35:53,867 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
   "2027-01-01 19:37:05,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 19:42:05,691 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 19:47:05,604 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +196,7 @@
   "2027-01-02 07:27:05,603 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 07:32:05,581 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 07:37:05,663 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 07:42:05,556 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-02 07:42:05,556 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 07:47:05,634 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 07:48:02,466 - aiohttp.access - INFO - 69.5.169.243 [02/Jan/2027:07:48:02 +0000] \"GET / HTTP/1.1\" 200 29944 \"-\" \"Mozilla/5.0 (compatible; Infrawatch/1.0; +https://infrawat.ch/)\""
 ]
