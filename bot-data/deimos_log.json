@@ -1,7 +1,4 @@
 [
-  "2027-01-01 12:27:05,612 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 12:32:05,686 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 12:37:05,871 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 12:42:05,629 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 12:47:05,666 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 12:52:05,867 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2027-01-02 00:36:24,864 - cogs.playtime_tracker - INFO - Ended vital playtime tracking for twistedjay98: 2h 14m",
   "2027-01-02 00:36:24,864 - cogs.playtime_tracker - INFO - Loaded playtime channel config - Vital: 1267079320564924486, All Pro: 1267079320564924486 (Elyxir retired)",
   "2027-01-02 00:36:24,864 - cogs.playtime_tracker - INFO - Playtime notifications enabled - Notify user: 181143017619587073, Requirement: 4h",
-  "2027-01-02 00:37:05,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-02 00:37:05,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 00:40:45,483 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2027-01-02 00:40:45,483 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2027-01-02 00:42:05,543 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
