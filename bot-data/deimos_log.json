@@ -1,7 +1,4 @@
 [
-  "Traceback (most recent call last):",
-  "  File \"/home/container/.local/lib/python3.12/site-packages/aiohttp/web_protocol.py\", line 446, in data_received",
-  "    messages, upgraded, tail = self._parser.feed_data(data)",
   "                               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^",
   "  File \"aiohttp/_http_parser.pyx\", line 723, in aiohttp._http_parser.HttpParser.feed_data",
   "aiohttp.http_exceptions.BadHttpMessage: 400, message:",
@@ -198,5 +195,8 @@
   "2027-01-02 01:37:05,580 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 01:42:05,596 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 01:47:05,582 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 01:52:05,514 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-02 01:52:05,514 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 01:55:56,081 - aiohttp.access - INFO - 127.0.0.1 [02/Jan/2027:01:55:56 +0000] \"HEAD / HTTP/1.1\" 200 155 \"-\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
+  "2027-01-02 01:55:56,257 - aiohttp.access - INFO - 127.0.0.1 [02/Jan/2027:01:55:56 +0000] \"HEAD / HTTP/1.1\" 200 155 \"http://hudson-ebony-pollution-fashion.trycloudflare.com\" \"Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/92.0.4515.107 Safari/537.36 (compatible; +https://developers.cloudflare.com/security-center/)\"",
+  "2027-01-02 01:57:05,649 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
