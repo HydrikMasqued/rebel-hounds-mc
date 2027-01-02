@@ -1,7 +1,4 @@
 [
-  "2027-01-02 02:12:05,626 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 02:17:06,255 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 02:22:05,030 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 77adee2ab503209db21e8c24f6c8da04.",
   "2027-01-02 02:22:05,738 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 02:27:05,512 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 02:32:05,592 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2027-01-02 13:57:05,558 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 14:02:05,579 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 14:07:05,674 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 14:12:05,597 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-02 14:12:05,597 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 14:16:12,874 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2027-01-02 14:16:12,874 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2027-01-02 14:17:05,704 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
