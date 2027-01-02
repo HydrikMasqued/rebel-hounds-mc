@@ -1,7 +1,4 @@
 [
-  "2027-01-01 15:07:05,603 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 15:12:05,548 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-01 15:17:05,668 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 15:22:05,717 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 15:27:05,678 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-01 15:32:05,904 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
@@ -198,5 +195,8 @@
   "2027-01-02 03:37:05,707 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 03:42:05,584 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
   "2027-01-02 03:47:05,640 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
-  "2027-01-02 03:52:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
+  "2027-01-02 03:52:05,635 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)",
+  "2027-01-02 03:56:47,260 - utils.playtime_database - INFO - Started vital session for user 613414403131310092 in guild 889005510286786601",
+  "2027-01-02 03:56:47,260 - cogs.playtime_tracker - INFO - Started vital playtime tracking for twistedjay98 in 𝐈𝐍 𝐂𝐈𝐓𝐘 𝐕𝐂 (𝐌𝐔𝐓𝐄 & 𝐃𝐄𝐀𝐅𝐄𝐍)",
+  "2027-01-02 03:57:05,686 - cogs.website_sync - INFO - [website_sync] sync dispatched (interval)"
 ]
